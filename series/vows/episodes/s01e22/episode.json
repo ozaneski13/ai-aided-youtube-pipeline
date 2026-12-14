@@ -1,0 +1,437 @@
+{
+ "id": "s01e22",
+ "number": 22,
+ "title": "White Lilies",
+ "next_title": "Next Saturday",
+ "title_i18n": {
+  "tr": "Beyaz Zambaklar"
+ },
+ "next_title_i18n": {
+  "tr": "Gelecek Cumartesi"
+ },
+ "youtube_i18n": {
+  "en": {
+   "line": "Someone left fresh white lilies where Clara's mother died, and Adrian knows who.",
+   "title": "Who leaves lilies where Mom died?"
+  },
+  "tr": {
+   "line": "Clara'nın annesinin öldüğü yere biri taze beyaz zambaklar bırakmış ve Adrian kim olduğunu biliyor.",
+   "title": "Annemin öldüğü yere kim zambak koyuyor?"
+  }
+ },
+ "opening": {"beat": "b19", "from": "end"},
+ "cover": {"loc": "coast_road", "refs": ["adrian@casual", "clara@coat"], "prompt": "fresh white lilies tied to a roadside railing in the foreground, {adrian@casual} pale and shaken behind them, {clara@coat} watching his face, grey sea", "hook": "Who left these?", "hook_i18n": {"tr": "Bunları kim bıraktı?"}},
+ "beats": [
+  {
+   "id": "b01",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "coast_road",
+   "text": "I stopped where my mother was supposed to have died. I do not know why. I just did.",
+   "text_i18n": {
+    "tr": "Annemin öldüğü söylenen yerde durdum. Nedenini bilmiyorum. Sadece durdum."
+   },
+   "shots": [
+    {
+     "id": "b01a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara@coat} stands at a metal railing on the bend of {loc}, the sea far below, seen from behind.",
+     "i2v": "The wind lifts her hair and the hem of her coat. The camera holds still.",
+     "i2v_rank": 1
+    }
+   ]
+  },
+  {
+   "id": "b02",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "coast_road",
+   "text": "Nora was still packing when I left. Thomas would read her paper at noon. I had two hours.",
+   "text_i18n": {
+    "tr": "Çıktığımda Nora hâlâ eşyalarını topluyordu. Thomas öğlen onun kâğıdını okuyacaktı. İki saatim vardı."
+   },
+   "shots": [
+    {
+     "id": "b02a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{clara@coat} stands at the railing of {loc}, seen in profile, looking out to sea, lips closed."
+    }
+   ]
+  },
+  {
+   "id": "b03",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "coast_road",
+   "text": "The sea below the bend was grey and calm, as if nothing had ever gone over the edge here.",
+   "text_i18n": {
+    "tr": "Virajın altındaki deniz gri ve durgundu, sanki buradan aşağı hiçbir şey düşmemiş gibi."
+   },
+   "shots": [
+    {
+     "id": "b03a",
+     "refs": [],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "A grey calm sea below a rocky cliff at the bend of {loc}, empty road and railing, overcast sky.",
+     "i2v": "Slow grey waves roll against the rocks below. The camera holds still.",
+     "i2v_rank": 2
+    }
+   ]
+  },
+  {
+   "id": "b04",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "coast_road",
+   "text": "A car pulled in behind mine. I knew the sound of that engine. I did not turn round.",
+   "text_i18n": {
+    "tr": "Arabamın arkasına bir araba yanaştı. O motorun sesini tanıyordum. Dönüp bakmadım."
+   },
+   "shots": [
+    {
+     "id": "b04a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "Close-up of {clara@coat} at {loc}, seen in profile, eyes on the sea, lips closed."
+    }
+   ]
+  },
+  {
+   "id": "b05",
+   "speaker": "adrian",
+   "kind": "dialogue",
+   "loc": "coast_road",
+   "text": "I went to your flat. Nora said you had gone to the mansion, so I guessed you would stop here.",
+   "text_i18n": {
+    "tr": "Evine gittim. Nora konağa gittiğini söyledi. Ben de burada duracağını tahmin ettim."
+   },
+   "shots": [
+    {
+     "id": "b05a",
+     "refs": [
+      "adrian@casual"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "{adrian@casual} stands on the roadside of {loc} a few steps back, the wind in his hair, tired eyes."
+    }
+   ]
+  },
+  {
+   "id": "b06",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "coast_road",
+   "text": "Did you know she signed? Tell me the truth, Adrian. Just once this week, tell me the plain truth.",
+   "text_i18n": {
+    "tr": "İmzaladığını biliyor muydun? Doğruyu söyle, Adrian. Bu hafta bir kez olsun, açık açık doğruyu söyle."
+   },
+   "shots": [
+    {
+     "id": "b06a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{clara@coat} at the railing of {loc}, turning her head over her shoulder, face hard."
+    }
+   ]
+  },
+  {
+   "id": "b07",
+   "speaker": "adrian",
+   "kind": "dialogue",
+   "loc": "coast_road",
+   "text": "No. I learned it last night from Thomas, after you left the library. I did not sleep at all.",
+   "text_i18n": {
+    "tr": "Hayır. Dün gece Thomas'tan öğrendim, sen kütüphaneden çıktıktan sonra. Gözümü bile kırpmadım."
+   },
+   "shots": [
+    {
+     "id": "b07a",
+     "refs": [
+      "adrian@casual"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "Close-up of {adrian@casual} at {loc}, unshaven, eyes red from no sleep."
+    }
+   ]
+  },
+  {
+   "id": "b08",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "coast_road",
+   "text": "Did you call your mother again? The way you called her from the hospital, without asking anyone?",
+   "text_i18n": {
+    "tr": "Yine anneni mi aradın, Adrian? Hastaneden aradığın gibi, kimseye sormadan?"
+   },
+   "shots": [
+    {
+     "id": "b08a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "Close-up of {clara@coat} at {loc}, a cold look, the sea behind her."
+    }
+   ]
+  },
+  {
+   "id": "b09",
+   "speaker": "adrian",
+   "kind": "dialogue",
+   "loc": "coast_road",
+   "text": "I called her and asked her to tear it up. She laughed. She has not laughed in years.",
+   "text_i18n": {
+    "tr": "Aradım ve o kâğıdı yırtmasını istedim. Güldü. Yıllardır onun güldüğünü duymamıştım."
+   },
+   "shots": [
+    {
+     "id": "b09a",
+     "refs": [
+      "adrian@casual"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{adrian@casual} at {loc}, looking down at the road, ashamed."
+    }
+   ]
+  },
+  {
+   "id": "b10",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "coast_road",
+   "text": "We stood side by side at the railing, like two strangers waiting for the same bus.",
+   "text_i18n": {
+    "tr": "Korkuluğun önünde yan yana durduk, aynı otobüsü bekleyen iki yabancı gibi."
+   },
+   "shots": [
+    {
+     "id": "b10a",
+     "refs": [
+      "clara@coat",
+      "adrian@casual"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara@coat} on the left and {adrian@casual} on the right stand side by side at the railing of {loc}, a gap between them, seen from behind.",
+     "i2v": "The wind moves their hair and clothes over the grey sea. The camera holds still.",
+     "i2v_rank": 3
+    }
+   ]
+  },
+  {
+   "id": "b11",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "coast_road",
+   "text": "Then tell me something true that costs you nothing. I need one thing I can stand on.",
+   "text_i18n": {
+    "tr": "O zaman bana bedeli olmayan doğru bir şey söyle. Ayağımı basacak tek bir yer lazım."
+   },
+   "shots": [
+    {
+     "id": "b11a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "Close-up of {clara@coat} at {loc}, seen in profile, eyes on the horizon."
+    }
+   ]
+  },
+  {
+   "id": "b12",
+   "speaker": "adrian",
+   "kind": "dialogue",
+   "loc": "coast_road",
+   "text": "I love you. I have never stopped, not at the gate, not on the terrace, not once.",
+   "text_i18n": {
+    "tr": "Seni seviyorum. Hiç vazgeçmedim; ne kapıda, ne terasta, bir an bile."
+   },
+   "shots": [
+    {
+     "id": "b12a",
+     "refs": [
+      "adrian@casual"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "Close-up of {adrian@casual} at {loc}, turned toward her, eyes soft and honest.",
+     "i2v": "He swallows and his eyes glisten. Slow camera push-in.",
+     "i2v_rank": 4
+    }
+   ]
+  },
+  {
+   "id": "b13",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "coast_road",
+   "text": "Then why does every answer stop at the same door? Who are you protecting, Adrian? Nora, or Leo?",
+   "text_i18n": {
+    "tr": "O zaman neden her cevap aynı kapıda duruyor? Kimi koruyorsun, Adrian? Nora'yı mı, Leo'yu mu?"
+   },
+   "shots": [
+    {
+     "id": "b13a",
+     "refs": [
+      "clara@coat",
+      "adrian@casual"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "{clara@coat} on the left and {adrian@casual} on the right at the railing of {loc}, facing each other."
+    }
+   ]
+  },
+  {
+   "id": "b14",
+   "speaker": "adrian",
+   "kind": "dialogue",
+   "loc": "coast_road",
+   "text": "Both of them. And you. I know how that sounds. But not yet, Clara. Not yet.",
+   "text_i18n": {
+    "tr": "İkisini de. Seni de. Kulağa nasıl geldiğini biliyorum. Ama daha değil, Clara. Daha değil."
+   },
+   "shots": [
+    {
+     "id": "b14a",
+     "refs": [
+      "adrian@casual"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "Close-up of {adrian@casual} at {loc}, pained, the grey sea behind him."
+    }
+   ]
+  },
+  {
+   "id": "b15",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "coast_road",
+   "text": "For the first time, he said it like a man who hated the words as much as I did.",
+   "text_i18n": {
+    "tr": "İlk kez bu sözleri, en az benim kadar nefret eden bir adam gibi söyledi."
+   },
+   "shots": [
+    {
+     "id": "b15a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "Close-up of {clara@coat} at {loc}, her anger softening into sorrow, lips closed.",
+     "i2v": "Her eyes lower and she lets out a slow breath. The camera holds still.",
+     "i2v_rank": 5
+    }
+   ]
+  },
+  {
+   "id": "b16",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "coast_road",
+   "text": "I turned to go. That was when I saw the flowers on the railing, half hidden by the post.",
+   "text_i18n": {
+    "tr": "Gitmek için döndüm. İşte o an korkuluktaki çiçekleri gördüm, direğin arkasında yarı gizlenmişti."
+   },
+   "shots": [
+    {
+     "id": "b16a",
+     "refs": [],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "A bunch of fresh white lilies tied to a metal roadside railing with a pale ribbon at {loc}, the grey sea behind.",
+     "i2v": "The white petals tremble in the sea wind. Slow camera push-in.",
+     "i2v_rank": 6
+    }
+   ]
+  },
+  {
+   "id": "b17",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "coast_road",
+   "text": "White lilies. Fresh ones, still wet. Somebody tied these here this morning, Adrian. Who comes here?",
+   "text_i18n": {
+    "tr": "Beyaz zambaklar. Taze, hâlâ ıslak. Biri bunları bu sabah buraya bağlamış, Adrian. Buraya kim gelir ki?"
+   },
+   "shots": [
+    {
+     "id": "b17a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara@coat} at the railing of {loc}, looking down at something beside her, startled."
+    }
+   ]
+  },
+  {
+   "id": "b18",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "coast_road",
+   "text": "He did not answer. The colour had left his face, the way it leaves a man who recognises something.",
+   "text_i18n": {
+    "tr": "Cevap vermedi. Yüzünün rengi çekilmişti, bir şeyi tanıyan bir adamın yüzünden nasıl çekilirse öyle."
+   },
+   "shots": [
+    {
+     "id": "b18a",
+     "refs": [
+      "adrian@casual"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "Close-up of {adrian@casual} at {loc}, pale and frozen, staring at the railing, lips closed.",
+     "i2v": "His face stays frozen as the wind moves his hair. Slow camera push-in.",
+     "i2v_rank": 7
+    }
+   ]
+  },
+  {
+   "id": "b19",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "coast_road",
+   "text": "You know who left them. I can see it on your face. Adrian, who brings lilies to my mother?",
+   "text_i18n": {
+    "tr": "Onları kimin bıraktığını biliyorsun. Yüzünden okunuyor. Adrian, anneme kim zambak getiriyor?"
+   },
+   "shots": [
+    {
+     "id": "b19a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "Close-up of {clara@coat} at {loc}, demanding, eyes fixed on him."
+    }
+   ]
+  }
+ ]
+}

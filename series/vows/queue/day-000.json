@@ -1,0 +1,9 @@
+{
+ "day": 0,
+ "status": "produced",
+ "episodes": [
+  "s01e01",
+  "s01e02"
+ ],
+ "note": "Episodes 1 and 2 were made before the story queue began (its day 1 is s01e03); this day puts them first in the upload order."
+}

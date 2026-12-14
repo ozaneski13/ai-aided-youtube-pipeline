@@ -1,0 +1,429 @@
+{
+ "id": "s01e13",
+ "number": 13,
+ "title": "Not Until She Is Safe",
+ "next_title": "The Missing Copy",
+ "title_i18n": {
+  "tr": "O Güvende Olana Kadar"
+ },
+ "next_title_i18n": {
+  "tr": "Kayıp Kopya"
+ },
+ "youtube_i18n": {
+  "en": {
+   "line": "He held her as if nothing had changed, then whispered on the phone that she must never see the certificate.",
+   "title": "Why can't I see the birth certificate?"
+  },
+  "tr": {
+   "line": "Ona hiçbir şey değişmemiş gibi sarıldı, sonra telefonda doğum belgesini asla görmemesi gerektiğini fısıldadı.",
+   "title": "Doğum belgesini neden göremiyorum?"
+  }
+ },
+ "opening": {"beat": "b18", "from": "end"},
+ "cover": {"loc": "corridor", "refs": ["adrian@casual", "clara@coat"], "prompt": "{adrian@casual} whispering urgently into a phone with wide eyes, {clara@coat} half hidden behind a pillar, listening, gilded portraits behind", "hook": "What is he hiding?", "hook_i18n": {"tr": "Ne saklıyor?"}},
+ "beats": [
+  {
+   "id": "b01",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "corridor",
+   "text": "He did not ask what I was doing in his father's desk. He asked if I was all right.",
+   "text_i18n": {
+    "tr": "Babasının masasında ne aradığımı sormadı. İyi olup olmadığımı sordu."
+   },
+   "shots": [
+    {
+     "id": "b01a",
+     "refs": [
+      "adrian@casual"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{adrian@casual} stands at the far end of {loc} between gilded portraits, lips closed.",
+     "i2v": "He takes a slow breath. The camera holds still.",
+     "i2v_rank": 1
+    }
+   ]
+  },
+  {
+   "id": "b02",
+   "speaker": "adrian",
+   "kind": "dialogue",
+   "loc": "corridor",
+   "text": "Clara, you're shaking. Come away from that door. My mother will be back by noon.",
+   "text_i18n": {
+    "tr": "Clara, titriyorsun. Çekil o kapının önünden. Annem öğlene kadar döner."
+   },
+   "shots": [
+    {
+     "id": "b02a",
+     "refs": [
+      "clara@coat",
+      "adrian@casual"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{clara@coat} on the left and {adrian@casual} on the right, facing each other in {loc}."
+    }
+   ]
+  },
+  {
+   "id": "b03",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "corridor",
+   "text": "I found her, Adrian. My mother. At the back of a drawer in your father's desk.",
+   "text_i18n": {
+    "tr": "Onu buldum, Adrian. Annemi. Babanın masasında, bir çekmecenin en dibinde."
+   },
+   "shots": [
+    {
+     "id": "b03a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara@coat} in {loc}, looking straight ahead, eyes bright."
+    }
+   ]
+  },
+  {
+   "id": "b04",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "corridor",
+   "text": "I held out the photograph. He looked at it for a long time, and the colour left his face.",
+   "text_i18n": {
+    "tr": "Fotoğrafı uzattım. Uzun uzun baktı, yüzünün rengi gitti."
+   },
+   "shots": [
+    {
+     "id": "b04a",
+     "refs": [
+      "adrian@casual"
+     ],
+     "move": "push_in",
+     "prompt": "{adrian@casual} in {loc} looking down at something below the frame, his face pale, lips closed.",
+     "i2v": "His eyes lower slowly. Slow camera push-in.",
+     "i2v_rank": 2
+    }
+   ]
+  },
+  {
+   "id": "b05",
+   "speaker": "adrian",
+   "kind": "dialogue",
+   "loc": "corridor",
+   "text": "I've never seen this picture. I swear to you, Clara. I didn't know my father had it.",
+   "text_i18n": {
+    "tr": "Bu fotoğrafı hiç görmedim. Yemin ederim, Clara. Babamda olduğunu bilmiyordum."
+   },
+   "shots": [
+    {
+     "id": "b05a",
+     "refs": [
+      "adrian@casual"
+     ],
+     "move": "hold",
+     "prompt": "{adrian@casual} close up in {loc}, looking up from the photograph."
+    }
+   ]
+  },
+  {
+   "id": "b06",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "corridor",
+   "text": "Look at her neck. Those are your mother's pearls. Tell me how that is possible.",
+   "text_i18n": {
+    "tr": "Boynuna bak. Onlar annenin incileri. Bunun nasıl mümkün olduğunu söyle bana."
+   },
+   "shots": [
+    {
+     "id": "b06a",
+     "refs": [
+      "clara@coat"
+     ],
+     "move": "drift",
+     "prompt": "{clara@coat} close up in {loc}, her chin raised."
+    }
+   ]
+  },
+  {
+   "id": "b07",
+   "speaker": "adrian",
+   "kind": "dialogue",
+   "loc": "corridor",
+   "text": "I don't know. She's worn them all my life. I always thought they were my grandmother's.",
+   "text_i18n": {
+    "tr": "Bilmiyorum. Kendimi bildim bileli takıyor onları. Hep büyükannemden kaldı sanırdım."
+   },
+   "shots": [
+    {
+     "id": "b07a",
+     "refs": [
+      "adrian@casual"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{adrian@casual} in {loc}, shaking his head slightly, a gilded portrait behind him."
+    }
+   ]
+  },
+  {
+   "id": "b08",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "corridor",
+   "text": "Then why did your father keep her picture hidden, Adrian? Men do not hide pictures of their secretaries.",
+   "text_i18n": {
+    "tr": "O zaman baban neden onun fotoğrafını saklamış, Adrian? Kimse sekreterinin fotoğrafını çekmecenin dibine saklamaz."
+   },
+   "shots": [
+    {
+     "id": "b08a",
+     "refs": [
+      "clara@coat"
+     ],
+     "move": "hold",
+     "prompt": "{clara@coat} close up in {loc}, her eyes fixed on someone off frame."
+    }
+   ]
+  },
+  {
+   "id": "b09",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "corridor",
+   "text": "He was telling the truth. In one week I had learned his lies, and this was not one of them.",
+   "text_i18n": {
+    "tr": "Doğruyu söylüyordu. Bir haftada yalanlarını öğrenmiştim, bu onlardan biri değildi."
+   },
+   "shots": [
+    {
+     "id": "b09a",
+     "refs": [
+      "clara@coat"
+     ],
+     "move": "drift",
+     "prompt": "{clara@coat} in {loc}, watching someone off frame, lips closed."
+    }
+   ]
+  },
+  {
+   "id": "b10",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "corridor",
+   "text": "For a moment we were just two people in a corridor, frightened of the same house.",
+   "text_i18n": {
+    "tr": "Bir an için koridorda duran iki insandık sadece, aynı evden korkan iki insan."
+   },
+   "shots": [
+    {
+     "id": "b10a",
+     "refs": [
+      "clara@coat",
+      "adrian@casual"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara@coat} on the left and {adrian@casual} on the right, both seen in profile in {loc}, lips closed.",
+     "i2v": "Light shifts slowly across the corridor. Slow camera push-in.",
+     "i2v_rank": 3
+    }
+   ]
+  },
+  {
+   "id": "b11",
+   "speaker": "adrian",
+   "kind": "dialogue",
+   "loc": "corridor",
+   "text": "Whatever she did to your mother, I will find out. I promise you that much.",
+   "text_i18n": {
+    "tr": "Annene ne yaptıysa öğreneceğim. Sana en azından bunun sözünü veriyorum."
+   },
+   "shots": [
+    {
+     "id": "b11a",
+     "refs": [
+      "adrian@casual"
+     ],
+     "move": "push_in",
+     "prompt": "{adrian@casual} close up in {loc}, his eyes steady."
+    }
+   ]
+  },
+  {
+   "id": "b12",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "corridor",
+   "text": "You keep making promises, Adrian. To me, to Nora, to someone I have never met. I need you to keep just one.",
+   "text_i18n": {
+    "tr": "Sürekli söz veriyorsun, Adrian. Bana, Nora'ya, hiç tanımadığım birine. Bir tanesini tutmana ihtiyacım var."
+   },
+   "shots": [
+    {
+     "id": "b12a",
+     "refs": [
+      "clara@coat"
+     ],
+     "move": "hold",
+     "prompt": "{clara@coat} close up in {loc}, a tired half smile."
+    }
+   ]
+  },
+  {
+   "id": "b13",
+   "speaker": "adrian",
+   "kind": "dialogue",
+   "loc": "corridor",
+   "text": "I'm trying. That's the trouble, Clara. I'm trying to keep all of them at once.",
+   "text_i18n": {
+    "tr": "Deniyorum. Bütün mesele de bu, Clara. Hepsini aynı anda tutmaya çalışıyorum."
+   },
+   "shots": [
+    {
+     "id": "b13a",
+     "refs": [
+      "adrian@casual"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{adrian@casual} in {loc}, lowering his eyes."
+    }
+   ]
+  },
+  {
+   "id": "b14",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "corridor",
+   "text": "He stepped closer. I did not step back. I hated how much I did not want to.",
+   "text_i18n": {
+    "tr": "Bir adım yaklaştı. Ben geri çekilmedim. Çekilmek istemediğim için kendimden nefret ettim."
+   },
+   "shots": [
+    {
+     "id": "b14a",
+     "refs": [
+      "clara@coat"
+     ],
+     "move": "push_in",
+     "prompt": "{clara@coat} close up in {loc}, eyes half closed, lips closed.",
+     "i2v": "Her eyes close slowly. The camera holds still.",
+     "i2v_rank": 4
+    }
+   ]
+  },
+  {
+   "id": "b15",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "corridor",
+   "text": "Then his phone rang. He looked at the name on the screen and turned away from me.",
+   "text_i18n": {
+    "tr": "Sonra telefonu çaldı. Ekrandaki isme baktı ve bana arkasını döndü."
+   },
+   "shots": [
+    {
+     "id": "b15a",
+     "refs": [
+      "adrian@casual"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{adrian@casual} seen from behind in {loc}, one hand holding a phone to his ear."
+    }
+   ]
+  },
+  {
+   "id": "b16",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "corridor",
+   "text": "I walked the other way. Slowly. Slowly enough to hear him say a name.",
+   "text_i18n": {
+    "tr": "Ters yöne yürüdüm. Yavaşça. Bir isim söylediğini duyacak kadar yavaş."
+   },
+   "shots": [
+    {
+     "id": "b16a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "{clara@coat} seen in profile in {loc}, listening, lips closed."
+    }
+   ]
+  },
+  {
+   "id": "b17",
+   "speaker": "adrian",
+   "kind": "dialogue",
+   "loc": "corridor",
+   "text": "Thomas. No, she was in the library. She found an old photograph, that's all.",
+   "text_i18n": {
+    "tr": "Thomas. Hayır, kütüphanedeydi. Eski bir fotoğraf bulmuş, o kadar."
+   },
+   "shots": [
+    {
+     "id": "b17a",
+     "refs": [
+      "adrian@casual"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{adrian@casual} seen in profile at the end of {loc}, a phone at his ear, his head bowed."
+    }
+   ]
+  },
+  {
+   "id": "b18",
+   "speaker": "adrian",
+   "kind": "dialogue",
+   "loc": "corridor",
+   "text": "Listen to me. She must not see the certificate. Not until Nora is safe.",
+   "text_i18n": {
+    "tr": "Beni dinle. Doğum belgesini görmemeli. Nora güvende olana kadar görmemeli."
+   },
+   "shots": [
+    {
+     "id": "b18a",
+     "refs": [
+      "adrian@casual"
+     ],
+     "move": "push_in",
+     "prompt": "{adrian@casual} close up in {loc}, speaking low, his eyes on the floor.",
+     "i2v": "He lowers his head a little further. The camera holds still.",
+     "i2v_rank": 5
+    }
+   ]
+  },
+  {
+   "id": "b19",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "corridor",
+   "text": "Not until Nora is safe. Safe from what, I wondered. Or from whom?",
+   "text_i18n": {
+    "tr": "Nora güvende olana kadar. Neyden güvende, diye düşündüm. Ya da kimden?"
+   },
+   "shots": [
+    {
+     "id": "b19a",
+     "refs": [
+      "clara@coat"
+     ],
+     "move": "push_in",
+     "prompt": "{clara@coat} close up in {loc}, a gilded portrait blurred behind her, lips closed.",
+     "i2v": "Slow camera push-in.",
+     "i2v_rank": 6
+    }
+   ]
+  }
+ ]
+}

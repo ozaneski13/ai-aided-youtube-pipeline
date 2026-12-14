@@ -1,0 +1,436 @@
+{
+ "id": "s01e23",
+ "number": 23,
+ "title": "Next Saturday",
+ "next_title": "Under Her Roof",
+ "title_i18n": {
+  "tr": "Gelecek Cumartesi"
+ },
+ "next_title_i18n": {
+  "tr": "Onun Çatısı Altında"
+ },
+ "youtube_i18n": {
+  "en": {
+   "line": "Vivienne will tear up the paper, if Clara marries her son next Saturday.",
+   "title": "Marry her son, or lose the baby"
+  },
+  "tr": {
+   "line": "Vivienne o kâğıdı yırtacak; yeter ki Clara gelecek cumartesi oğluyla evlensin.",
+   "title": "Oğluyla evlen, yoksa bebek gider"
+  }
+ },
+ "opening": {"beat": "b18", "from": "start"},
+ "cover": {"loc": "library", "refs": ["vivienne", "clara@coat"], "prompt": "{vivienne} holding a document in both hands, ready to tear it in two, looking straight at {clara@coat}, whose face shows shock", "hook": "Marry him. Saturday.", "hook_i18n": {"tr": "Cumartesi evlen."}},
+ "beats": [
+  {
+   "id": "b01",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "library",
+   "text": "Everyone in that room had signed something. Except me. I had only ever been asked to smile.",
+   "text_i18n": {
+    "tr": "O odadaki herkes bir şey imzalamıştı. Ben hariç. Benden hep sadece gülümsemem istenmişti."
+   },
+   "shots": [
+    {
+     "id": "b01a",
+     "refs": [],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "A document lying on a dark wooden desk in {loc}, a fountain pen beside it, dim light from tall windows.",
+     "i2v": "Dust drifts slowly through the light above the desk. Slow camera push-in.",
+     "i2v_rank": 1
+    }
+   ]
+  },
+  {
+   "id": "b02",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "library",
+   "text": "At noon the library smelled of polish and old paper. Richard Hale watched us from his portrait.",
+   "text_i18n": {
+    "tr": "Öğlen kütüphane cila ve eski kâğıt kokuyordu. Richard Hale portresinden bizi izliyordu."
+   },
+   "shots": [
+    {
+     "id": "b02a",
+     "refs": [],
+     "plate": true,
+     "move": "drift",
+     "prompt": "A head-and-shoulders oil portrait of a stern older man in a heavy gilt frame hanging above the fireplace in {loc}."
+    }
+   ]
+  },
+  {
+   "id": "b03",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "library",
+   "text": "Thomas stood by the desk with the paper in a folder. He had not looked at me once.",
+   "text_i18n": {
+    "tr": "Thomas elinde bir dosyayla masanın yanında duruyordu. Bana bir kez bile bakmamıştı."
+   },
+   "shots": [
+    {
+     "id": "b03a",
+     "refs": [
+      "thomas"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{thomas} stands beside the dark desk in {loc}, looking down through his glasses, lips closed."
+    }
+   ]
+  },
+  {
+   "id": "b04",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "library",
+   "text": "Nora sat by the window in her white coat, as if she might leave before it was over.",
+   "text_i18n": {
+    "tr": "Nora beyaz paltosuyla pencerenin yanında oturuyordu, sanki her şey bitmeden çıkıp gidecekmiş gibi."
+   },
+   "shots": [
+    {
+     "id": "b04a",
+     "refs": [
+      "nora"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{nora} sits on a chair by the tall window of {loc}, pale, eyes lowered, lips closed.",
+     "i2v": "She keeps her eyes down and breathes slowly. The camera holds still.",
+     "i2v_rank": 2
+    }
+   ]
+  },
+  {
+   "id": "b05",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "library",
+   "text": "Nora. Look at me, please. Just once, before he reads it. You owe me that much.",
+   "text_i18n": {
+    "tr": "Nora. Bana bak, lütfen. Bir kez olsun, o okumadan önce. Bunu bana borçlusun."
+   },
+   "shots": [
+    {
+     "id": "b05a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "{clara@coat} stands in the middle of {loc} in her camel coat, looking toward the window, pleading."
+    }
+   ]
+  },
+  {
+   "id": "b06",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "library",
+   "text": "She kept her eyes on her lap. Adrian stood behind her chair, like a guard nobody had hired.",
+   "text_i18n": {
+    "tr": "Gözlerini kucağından ayırmadı. Adrian sandalyesinin arkasında, kimsenin tutmadığı bir bekçi gibi duruyordu."
+   },
+   "shots": [
+    {
+     "id": "b06a",
+     "refs": [
+      "nora",
+      "adrian@casual"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{nora} sits on the left by the window of {loc}, {adrian@casual} stands behind her chair on the right, both lips closed."
+    }
+   ]
+  },
+  {
+   "id": "b07",
+   "speaker": "vivienne",
+   "kind": "dialogue",
+   "loc": "library",
+   "text": "Shall we begin, Thomas? In this family we do not keep a lawyer waiting. It costs too much.",
+   "text_i18n": {
+    "tr": "Başlayalım mı, Thomas? Bu ailede avukat bekletilmez. Fazla pahalıya patlar."
+   },
+   "shots": [
+    {
+     "id": "b07a",
+     "refs": [
+      "vivienne"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{vivienne} stands by the fireplace in {loc} in black and pearls, perfectly composed.",
+     "i2v": "She turns her head slowly toward the desk. The camera holds still.",
+     "i2v_rank": 3
+    }
+   ]
+  },
+  {
+   "id": "b08",
+   "speaker": "thomas",
+   "kind": "dialogue",
+   "loc": "library",
+   "text": "This document transfers the care of the child Leo to Mrs Vivienne Hale, and it is signed by his mother.",
+   "text_i18n": {
+    "tr": "Bu belge, çocuk Leo'nun bakımını Bayan Vivienne Hale'e devrediyor ve annesi tarafından imzalanmış."
+   },
+   "shots": [
+    {
+     "id": "b08a",
+     "refs": [
+      "thomas"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "Close-up of {thomas} in {loc}, reading through his glasses, dry and careful."
+    }
+   ]
+  },
+  {
+   "id": "b09",
+   "speaker": "thomas",
+   "kind": "dialogue",
+   "loc": "library",
+   "text": "I must ask once, for the record, as the law expects. Nora, did you sign this freely?",
+   "text_i18n": {
+    "tr": "Kayıt için bir kez sormak zorundayım, kanun bunu ister. Nora, bunu kendi isteğinle mi imzaladın?"
+   },
+   "shots": [
+    {
+     "id": "b09a",
+     "refs": [
+      "thomas"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "{thomas} beside the desk in {loc}, looking over his glasses toward the window."
+    }
+   ]
+  },
+  {
+   "id": "b10",
+   "speaker": "nora",
+   "kind": "dialogue",
+   "loc": "library",
+   "text": "I did. Please read it, Mr Reed. Read it and let me go home and finish packing.",
+   "text_i18n": {
+    "tr": "Evet. Lütfen okuyun, Bay Reed. Okuyun da eve gidip eşyalarımı toplamayı bitireyim."
+   },
+   "shots": [
+    {
+     "id": "b10a",
+     "refs": [
+      "nora"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "Close-up of {nora} seated in {loc}, voice steady but eyes wet, looking at the floor."
+    }
+   ]
+  },
+  {
+   "id": "b11",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "library",
+   "text": "Freely? She signed at my kitchen table, alone, the day after a night in hospital with a feverish baby.",
+   "text_i18n": {
+    "tr": "Kendi isteğiyle mi? Ateşli bir bebekle hastanede geçen gecenin ertesi günü, benim mutfak masamda, yapayalnız imzaladı."
+   },
+   "shots": [
+    {
+     "id": "b11a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara@coat} in {loc}, turned toward the desk, angry, her coat open."
+    }
+   ]
+  },
+  {
+   "id": "b12",
+   "speaker": "vivienne",
+   "kind": "dialogue",
+   "loc": "library",
+   "text": "And a mother who signs while tired is still a mother who signs. Thomas, you may continue.",
+   "text_i18n": {
+    "tr": "Yorgunken imza atan bir anne de sonuçta imza atmış bir annedir. Thomas, devam edebilirsin."
+   },
+   "shots": [
+    {
+     "id": "b12a",
+     "refs": [
+      "vivienne"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "Close-up of {vivienne} in {loc}, a calm cool expression, pearls at her throat."
+    }
+   ]
+  },
+  {
+   "id": "b13",
+   "speaker": "adrian",
+   "kind": "dialogue",
+   "loc": "library",
+   "text": "Mother, enough. You promised me you would never use Leo against them. You promised me that.",
+   "text_i18n": {
+    "tr": "Anne, yeter. Leo'yu onlara karşı asla kullanmayacağına söz vermiştin. Bana söz vermiştin."
+   },
+   "shots": [
+    {
+     "id": "b13a",
+     "refs": [
+      "adrian@casual"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{adrian@casual} stands behind the chair by the window of {loc}, glaring across the room."
+    }
+   ]
+  },
+  {
+   "id": "b14",
+   "speaker": "vivienne",
+   "kind": "dialogue",
+   "loc": "library",
+   "text": "I promised I would keep this family together, darling. I am doing exactly that. Watch me.",
+   "text_i18n": {
+    "tr": "Bu aileyi bir arada tutacağıma söz verdim, canım. Tam olarak bunu yapıyorum. İzle de gör."
+   },
+   "shots": [
+    {
+     "id": "b14a",
+     "refs": [
+      "vivienne"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{vivienne} by the fireplace of {loc}, the portrait above her, chin lifted.",
+     "i2v": "She lifts her chin slightly and holds her gaze. The camera holds still.",
+     "i2v_rank": 4
+    }
+   ]
+  },
+  {
+   "id": "b15",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "library",
+   "text": "She turned to me then, and smiled the smile she had taught me to wear in front of guests.",
+   "text_i18n": {
+    "tr": "Sonra bana döndü ve misafirlerin önünde takınmayı bana öğrettiği o gülümsemeyle gülümsedi."
+   },
+   "shots": [
+    {
+     "id": "b15a",
+     "refs": [
+      "vivienne"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "Close-up of {vivienne} in {loc}, a polished social smile, lips closed.",
+     "i2v": "Her smile widens by a fraction. Slow camera push-in.",
+     "i2v_rank": 5
+    }
+   ]
+  },
+  {
+   "id": "b16",
+   "speaker": "vivienne",
+   "kind": "dialogue",
+   "loc": "library",
+   "text": "There is another way, Clara. I can tear this paper in two, here, before all of you.",
+   "text_i18n": {
+    "tr": "Başka bir yol var, Clara. Bu kâğıdı burada, hepinizin önünde ikiye yırtabilirim."
+   },
+   "shots": [
+    {
+     "id": "b16a",
+     "refs": [
+      "vivienne"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{vivienne} stands beside the dark desk in {loc}, the document lying on it in front of her."
+    }
+   ]
+  },
+  {
+   "id": "b17",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "library",
+   "text": "And what does that cost? Everything in this house has a price. You told me so yourself.",
+   "text_i18n": {
+    "tr": "Peki bunun bedeli ne? Bu evde her şeyin bir fiyatı var. Bunu bana kendiniz söylediniz."
+   },
+   "shots": [
+    {
+     "id": "b17a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "Close-up of {clara@coat} in {loc}, wary, eyes narrowed."
+    }
+   ]
+  },
+  {
+   "id": "b18",
+   "speaker": "vivienne",
+   "kind": "dialogue",
+   "loc": "library",
+   "text": "Marry my son next week, on the same terrace, before the same guests. Then the child stays with his mother.",
+   "text_i18n": {
+    "tr": "Gelecek hafta oğlumla evlen, aynı terasta, aynı misafirlerin önünde. O zaman çocuk annesinin yanında kalır."
+   },
+   "shots": [
+    {
+     "id": "b18a",
+     "refs": [
+      "vivienne"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "Close-up of {vivienne} in {loc}, utterly calm, pearls catching the light.",
+     "i2v": "She tilts her head slightly, waiting. Slow camera push-in.",
+     "i2v_rank": 6
+    }
+   ]
+  },
+  {
+   "id": "b19",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "library",
+   "text": "Nora lifted her eyes at last. Adrian, Thomas, even the portrait. Every face in the library turned to me.",
+   "text_i18n": {
+    "tr": "Nora sonunda gözlerini kaldırdı. Adrian, Thomas, hatta portre bile. Kütüphanedeki her yüz bana döndü."
+   },
+   "shots": [
+    {
+     "id": "b19a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara@coat} stands alone in the centre of {loc}, the portrait behind her, lips closed.",
+     "i2v": "She draws one slow breath. Slow camera push-in.",
+     "i2v_rank": 7
+    }
+   ]
+  }
+ ]
+}

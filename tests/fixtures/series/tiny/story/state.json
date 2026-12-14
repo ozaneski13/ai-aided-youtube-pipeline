@@ -1,0 +1,16 @@
+{
+ "last_day": 0,
+ "last_episode": 2,
+ "clock": {
+  "story_day": 1,
+  "time": "09:00"
+ },
+ "characters": {
+  "kim": {
+   "where": "lab",
+   "outfit": "plain",
+   "injury": null,
+   "knows": []
+  }
+ }
+}

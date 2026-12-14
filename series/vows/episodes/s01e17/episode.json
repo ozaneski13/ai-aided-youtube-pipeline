@@ -1,0 +1,430 @@
+{
+ "id": "s01e17",
+ "number": 17,
+ "title": "Midnight Visitor",
+ "next_title": "Who Called Her",
+ "title_i18n": {
+  "tr": "Gece Yarısı Gelen"
+ },
+ "next_title_i18n": {
+  "tr": "Onu Kim Aradı"
+ },
+ "youtube_i18n": {
+  "en": {
+   "line": "A baby's fever, a long night on a hospital bench, and one visitor nobody called.",
+   "title": "Who told his mother we were here?"
+  },
+  "tr": {
+   "line": "Bir bebeğin ateşi, hastane bankında uzun bir gece ve kimsenin çağırmadığı bir ziyaretçi.",
+   "title": "Annesine burada olduğumuzu kim söyledi?"
+  }
+ },
+ "opening": {"beat": "b18", "from": "start"},
+ "cover": {"loc": "hospital", "refs": ["vivienne@suit"], "prompt": "{vivienne@suit} walking down a dim hospital corridor at midnight, pearls at her throat, a cold small smile", "hook": "Who told her?", "hook_i18n": {"tr": "Ona kim söyledi?"}},
+ "beats": [
+  {
+   "id": "b01",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "hospital",
+   "text": "Hospitals at night are too bright for bad news. Every light in that corridor felt like a question.",
+   "text_i18n": {
+    "tr": "Geceleri hastaneler kötü haber için fazla aydınlıktır. O koridordaki her ışık bir soru gibiydi."
+   },
+   "shots": [
+    {
+     "id": "b01a",
+     "refs": [],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "The long empty {loc} at night under harsh white lights.",
+     "i2v": "A ceiling light flickers once. Slow camera push-in.",
+     "i2v_rank": 1
+    }
+   ]
+  },
+  {
+   "id": "b02",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "hospital",
+   "text": "A nurse carried Leo through a door with a round window. We were not allowed to follow.",
+   "text_i18n": {
+    "tr": "Bir hemşire Leo'yu yuvarlak pencereli bir kapıdan içeri götürdü. Peşinden gitmemize izin vermediler."
+   },
+   "shots": [
+    {
+     "id": "b02a",
+     "refs": [],
+     "plate": true,
+     "move": "drift",
+     "prompt": "A closed door with a small round window at the end of {loc}."
+    }
+   ]
+  },
+  {
+   "id": "b03",
+   "speaker": "nora",
+   "kind": "dialogue",
+   "loc": "hospital",
+   "text": "He was fine this morning. He fed, he slept. I checked him. I checked him every hour.",
+   "text_i18n": {
+    "tr": "Sabah hiçbir şeyi yoktu. Emdi, uyudu. Baktım ona. Her saat başı baktım."
+   },
+   "shots": [
+    {
+     "id": "b03a",
+     "refs": [
+      "nora@sweater"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{nora@sweater} sits on a bench in {loc}, eyes red, staring at the closed door."
+    }
+   ]
+  },
+  {
+   "id": "b04",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "hospital",
+   "text": "I know. You did everything right, everything. Sit down, Nora. Come and sit here with me.",
+   "text_i18n": {
+    "tr": "Biliyorum. Her şeyi doğru yaptın, her şeyi. Otur, Nora. Gel, şuraya, yanıma otur."
+   },
+   "shots": [
+    {
+     "id": "b04a",
+     "refs": [
+      "clara@casual"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "{clara@casual} sits on the bench in {loc}, turned toward her sister, gentle."
+    }
+   ]
+  },
+  {
+   "id": "b05",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "hospital",
+   "text": "We sat on the same bench as yesterday. Nora kept looking at her phone, then down the corridor.",
+   "text_i18n": {
+    "tr": "Dünkü bankın aynısına oturduk. Nora durmadan telefonuna, sonra koridorun ucuna bakıyordu."
+   },
+   "shots": [
+    {
+     "id": "b05a",
+     "refs": [
+      "clara@casual",
+      "nora@sweater"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara@casual} on the left, {nora@sweater} on the right, sitting side by side on a bench in {loc}, lips closed.",
+     "i2v": "Nora turns her head slowly toward the end of the corridor. The camera holds still.",
+     "i2v_rank": 2
+    }
+   ]
+  },
+  {
+   "id": "b06",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "hospital",
+   "text": "Who are you waiting for, Nora? Nobody else knows we're here. I didn't tell a soul.",
+   "text_i18n": {
+    "tr": "Kimi bekliyorsun, Nora? Burada olduğumuzu başka kimse bilmiyor. Ben kimseye söylemedim."
+   },
+   "shots": [
+    {
+     "id": "b06a",
+     "refs": [
+      "clara@casual"
+     ],
+     "move": "drift",
+     "prompt": "Close on {clara@casual} in {loc}, frowning softly."
+    }
+   ]
+  },
+  {
+   "id": "b07",
+   "speaker": "nora",
+   "kind": "dialogue",
+   "loc": "hospital",
+   "text": "I called Adrian. From your stairs, while you were starting the car. I'm sorry, Clara. I didn't think.",
+   "text_i18n": {
+    "tr": "Adrian'ı aradım. Sen arabayı çalıştırırken, merdivenden. Özür dilerim, Clara. Hiç düşünmedim."
+   },
+   "shots": [
+    {
+     "id": "b07a",
+     "refs": [
+      "nora@sweater"
+     ],
+     "move": "push_in",
+     "prompt": "Close on {nora@sweater} in {loc}, eyes lowered, guilty."
+    }
+   ]
+  },
+  {
+   "id": "b08",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "hospital",
+   "text": "In the dark, the first person she reached for was Adrian. I told myself it didn't matter.",
+   "text_i18n": {
+    "tr": "Karanlıkta ilk aklına gelen Adrian olmuştu. Bunun önemi yok, dedim kendime."
+   },
+   "shots": [
+    {
+     "id": "b08a",
+     "refs": [
+      "clara@casual"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara@casual} sits on the bench in {loc}, seen in profile, lips closed.",
+     "i2v": "Her eyes lower slowly. Slow camera push-in.",
+     "i2v_rank": 3
+    }
+   ]
+  },
+  {
+   "id": "b09",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "hospital",
+   "text": "Twenty minutes later he came round the corner, half running, his sweater on inside out.",
+   "text_i18n": {
+    "tr": "Yirmi dakika sonra köşeyi döndü, koşar adım, kazağını ters giymişti."
+   },
+   "shots": [
+    {
+     "id": "b09a",
+     "refs": [
+      "adrian@casual"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{adrian@casual} stands at the corner of {loc}, out of breath, hair untidy, lips closed.",
+     "i2v": "His chest rises as he catches his breath. The camera holds still.",
+     "i2v_rank": 4
+    }
+   ]
+  },
+  {
+   "id": "b10",
+   "speaker": "adrian",
+   "kind": "dialogue",
+   "loc": "hospital",
+   "text": "Where is he? What did they say? Nora, look at me. What did they say?",
+   "text_i18n": {
+    "tr": "Nerede o? Ne dediler? Nora, bana bak. Ne dediler?"
+   },
+   "shots": [
+    {
+     "id": "b10a",
+     "refs": [
+      "adrian@casual"
+     ],
+     "move": "hold",
+     "prompt": "Close on {adrian@casual} in {loc}, frantic, eyes searching."
+    }
+   ]
+  },
+  {
+   "id": "b11",
+   "speaker": "nora",
+   "kind": "dialogue",
+   "loc": "hospital",
+   "text": "Nothing yet. They took him in. They won't tell me anything until the doctor comes.",
+   "text_i18n": {
+    "tr": "Henüz bir şey demediler. İçeri aldılar. Doktor gelene kadar bana hiçbir şey söylemiyorlar."
+   },
+   "shots": [
+    {
+     "id": "b11a",
+     "refs": [
+      "nora@sweater"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{nora@sweater} sits on the bench in {loc}, looking up, trembling."
+    }
+   ]
+  },
+  {
+   "id": "b12",
+   "speaker": "adrian",
+   "kind": "dialogue",
+   "loc": "hospital",
+   "text": "Then we wait. Together. I'm here now, Nora, and I'm not going anywhere tonight.",
+   "text_i18n": {
+    "tr": "O zaman bekleriz. Birlikte. Artık buradayım, Nora, ve bu gece hiçbir yere gitmiyorum."
+   },
+   "shots": [
+    {
+     "id": "b12a",
+     "refs": [
+      "adrian@casual"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{adrian@casual} stands in {loc}, steadying himself, voice low."
+    }
+   ]
+  },
+  {
+   "id": "b13",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "hospital",
+   "text": "Nora leaned against his shoulder without thinking, the way you lean on a wall you have leaned on before.",
+   "text_i18n": {
+    "tr": "Nora hiç düşünmeden omzuna yaslandı, daha önce de yaslandığın bir duvara yaslanır gibi."
+   },
+   "shots": [
+    {
+     "id": "b13a",
+     "refs": [
+      "nora@sweater"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "{nora@sweater} sits on the bench in {loc}, eyes half closed, exhausted, lips closed."
+    }
+   ]
+  },
+  {
+   "id": "b14",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "hospital",
+   "text": "He sat on her other side, not mine. Somehow the three of us still fitted on that bench.",
+   "text_i18n": {
+    "tr": "Onun öbür yanına oturdu, benim değil. Yine de üçümüz o banka bir şekilde sığdık."
+   },
+   "shots": [
+    {
+     "id": "b14a",
+     "refs": [
+      "clara@casual",
+      "nora@sweater",
+      "adrian@casual"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara@casual} on the left, {nora@sweater} in the middle, {adrian@casual} on the right, sitting on a bench in {loc}, lips closed.",
+     "i2v": "The white light hums softly above them. The camera holds still.",
+     "i2v_rank": 5
+    }
+   ]
+  },
+  {
+   "id": "b15",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "hospital",
+   "text": "You came very fast, Adrian. Faster than you have ever come for me.",
+   "text_i18n": {
+    "tr": "Çok çabuk geldin, Adrian. Benim için hiç bu kadar çabuk gelmemiştin."
+   },
+   "shots": [
+    {
+     "id": "b15a",
+     "refs": [
+      "clara@casual"
+     ],
+     "move": "drift",
+     "prompt": "Close on {clara@casual} in {loc}, quiet, hurt."
+    }
+   ]
+  },
+  {
+   "id": "b16",
+   "speaker": "adrian",
+   "kind": "dialogue",
+   "loc": "hospital",
+   "text": "Don't, Clara. Not here. Ask me anything tomorrow. Tonight, just let me sit here.",
+   "text_i18n": {
+    "tr": "Yapma, Clara. Burada değil. Yarın bana ne istersen sor. Bu gece sadece burada oturmama izin ver."
+   },
+   "shots": [
+    {
+     "id": "b16a",
+     "refs": [
+      "adrian@casual"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{adrian@casual} sits on the bench in {loc}, head bowed, exhausted."
+    }
+   ]
+  },
+  {
+   "id": "b17",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "hospital",
+   "text": "The fever broke before morning, quietly, the way fevers do. But at midnight, none of us knew that yet.",
+   "text_i18n": {
+    "tr": "Ateşi sabaha karşı düştü, sessizce, ateşlerin hep düştüğü gibi. Ama gece yarısı bunu henüz hiçbirimiz bilmiyorduk."
+   },
+   "shots": [
+    {
+     "id": "b17a",
+     "refs": [],
+     "plate": true,
+     "move": "hold",
+     "prompt": "The closed door with a small round window in {loc}, a faint glow behind the glass."
+    }
+   ]
+  },
+  {
+   "id": "b18",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "hospital",
+   "text": "At midnight I heard heels on the hard floor. Slow, even, in no hurry at all.",
+   "text_i18n": {
+    "tr": "Gece yarısı sert zeminde topuk sesleri duydum. Ağır, düzenli, hiç acelesi olmayan."
+   },
+   "shots": [
+    {
+     "id": "b18a",
+     "refs": [],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "The polished floor of the empty {loc} shining under the lights.",
+     "i2v": "Light glints along the floor. Slow camera push-in.",
+     "i2v_rank": 6
+    }
+   ]
+  },
+  {
+   "id": "b19",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "hospital",
+   "text": "Vivienne came down the corridor in black and pearls, as if she were arriving at a dinner. Somebody had told her.",
+   "text_i18n": {
+    "tr": "Vivienne siyahlar ve incilerle koridorda ilerliyordu, sanki bir akşam yemeğine geliyormuş gibi. Biri ona haber vermişti."
+   },
+   "shots": [
+    {
+     "id": "b19a",
+     "refs": [
+      "vivienne@suit"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{vivienne@suit} stands in {loc}, face calm and composed, lips closed.",
+     "i2v": "She lifts her chin slightly. Slow camera push-in.",
+     "i2v_rank": 7
+    }
+   ]
+  }
+ ]
+}

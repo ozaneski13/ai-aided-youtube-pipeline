@@ -1,0 +1,389 @@
+{
+ "id": "s01e12",
+ "number": 12,
+ "title": "The Pearls",
+ "next_title": "Not Until She Is Safe",
+ "title_i18n": {
+  "tr": "İnciler"
+ },
+ "next_title_i18n": {
+  "tr": "O Güvende Olana Kadar"
+ },
+ "youtube_i18n": {
+  "en": {
+   "line": "She came to return a wedding dress and found her dead mother wearing her mother-in-law's pearls.",
+   "title": "Why does she wear my mother's pearls?"
+  },
+  "tr": {
+   "line": "Gelinliğini geri vermeye geldi, ölen annesini kayınvalidesinin incileriyle buldu.",
+   "title": "Annemin incileri neden onun boynunda?"
+  }
+ },
+ "opening": {"beat": "b18", "from": "end"},
+ "cover": {"loc": "library", "refs": ["clara@coat"], "prompt": "{clara@coat} kneeling by an open desk drawer, staring pale at an old photograph of a laughing young woman wearing a triple pearl necklace", "hook": "Mother's pearls?", "hook_i18n": {"tr": "Annemin incileri mi?"}},
+ "beats": [
+  {
+   "id": "b01",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "dressing_room",
+   "text": "I told myself I was only returning a dress. Nobody returns a dress at nine in the morning.",
+   "text_i18n": {
+    "tr": "Kendime sadece gelinliği geri getirdiğimi söyledim. Ama kimse sabahın dokuzunda gelinlik getirmez."
+   },
+   "shots": [
+    {
+     "id": "b01a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara@coat} stands beside an ivory lace wedding dress hanging on a wardrobe door in {loc}, lips closed.",
+     "i2v": "She lowers her eyes to the dress. Slow camera push-in.",
+     "i2v_rank": 1
+    }
+   ]
+  },
+  {
+   "id": "b02",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "dressing_room",
+   "text": "Vivienne's car was gone from the drive. She never left the house without a reason, or for long.",
+   "text_i18n": {
+    "tr": "Vivienne'in arabası yolda yoktu. O bu evden asla sebepsiz ayrılmazdı, uzun süre de kalmazdı."
+   },
+   "shots": [
+    {
+     "id": "b02a",
+     "refs": [],
+     "plate": true,
+     "move": "drift",
+     "prompt": "A tall window of {loc} looking down onto an empty gravel drive in pale morning light."
+    }
+   ]
+  },
+  {
+   "id": "b03",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "dressing_room",
+   "text": "I hung the veil over the dress. It looked like a woman who had changed her mind.",
+   "text_i18n": {
+    "tr": "Duvağı gelinliğin üstüne astım. Fikrini değiştirmiş bir kadına benziyordu."
+   },
+   "shots": [
+    {
+     "id": "b03a",
+     "refs": [],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "An ivory veil draped over a lace wedding dress on a hanger in {loc}, soft window light.",
+     "i2v": "The veil stirs slightly in a draught. The camera holds still.",
+     "i2v_rank": 2
+    }
+   ]
+  },
+  {
+   "id": "b04",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "corridor",
+   "text": "Then I walked the long corridor, past every Hale who had ever sat still long enough to be painted.",
+   "text_i18n": {
+    "tr": "Sonra uzun koridoru yürüdüm, resmi yapılacak kadar uzun süre kıpırdamadan oturmuş bütün Hale'lerin önünden."
+   },
+   "shots": [
+    {
+     "id": "b04a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara@coat} seen from behind in {loc}, between two rows of gilded oil portraits."
+    }
+   ]
+  },
+  {
+   "id": "b05",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "library",
+   "text": "The library door was not locked. In this family, nobody ever expects to be disobeyed.",
+   "text_i18n": {
+    "tr": "Kütüphanenin kapısı kilitli değildi. Bu ailede kimse kendisine karşı gelinmesini beklemez."
+   },
+   "shots": [
+    {
+     "id": "b05a",
+     "refs": [],
+     "plate": true,
+     "move": "hold",
+     "prompt": "The heavy wooden door of {loc} standing ajar, a single lamp glowing inside."
+    }
+   ]
+  },
+  {
+   "id": "b06",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "library",
+   "text": "Richard Hale watched me from his portrait. He had kind eyes, for a man who kept so many secrets.",
+   "text_i18n": {
+    "tr": "Richard Hale portresinden beni izliyordu. Bu kadar sır saklayan bir adama göre gözleri yumuşaktı."
+   },
+   "shots": [
+    {
+     "id": "b06a",
+     "refs": [],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "A large oil portrait of a grey-haired man in a dark suit hanging above the fireplace in {loc}, dim light.",
+     "i2v": "Soft light flickers across the portrait. Slow camera push-in.",
+     "i2v_rank": 3
+    }
+   ]
+  },
+  {
+   "id": "b07",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "library",
+   "text": "What did you know about my mother, Mr Hale? What did you lock away in here?",
+   "text_i18n": {
+    "tr": "Annem hakkında ne biliyordunuz, Bay Hale? Burada neyi kilit altında tuttunuz?"
+   },
+   "shots": [
+    {
+     "id": "b07a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{clara@coat} seen in profile in {loc}, looking up at a portrait above the fireplace."
+    }
+   ]
+  },
+  {
+   "id": "b08",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "library",
+   "text": "The top drawer was locked. The key lay under the green lamp, as if someone wanted it found.",
+   "text_i18n": {
+    "tr": "Üst çekmece kilitliydi. Anahtar yeşil lambanın altında duruyordu, sanki biri bulunsun istemiş gibi."
+   },
+   "shots": [
+    {
+     "id": "b08a",
+     "refs": [],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "A brass desk lamp with a green shade on a dark wooden desk in {loc}, a small brass key beside its base."
+    }
+   ]
+  },
+  {
+   "id": "b09",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "library",
+   "text": "I opened the drawer where Vivienne had put the paper with the red seal on my wedding day.",
+   "text_i18n": {
+    "tr": "Düğün günümde Vivienne'in kırmızı mühürlü kâğıdı koyduğu çekmeceyi açtım."
+   },
+   "shots": [
+    {
+     "id": "b09a",
+     "refs": [],
+     "plate": true,
+     "move": "hold",
+     "prompt": "An open desk drawer in {loc}, lamplight falling into it."
+    }
+   ]
+  },
+  {
+   "id": "b10",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "library",
+   "text": "It was gone. There was only a clean square in the dust, where it had lain for three days.",
+   "text_i18n": {
+    "tr": "Yoktu. Üç gün durduğu yerde, tozun içinde temiz bir kare kalmıştı sadece."
+   },
+   "shots": [
+    {
+     "id": "b10a",
+     "refs": [],
+     "move": "push_in",
+     "prompt": "The bottom of an empty wooden drawer in {loc}, a clean rectangle in a thin layer of dust.",
+     "i2v": "Lamplight shifts slightly over the empty drawer. Slow camera push-in.",
+     "i2v_rank": 4
+    }
+   ]
+  },
+  {
+   "id": "b11",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "library",
+   "text": "Of course you moved it. You moved it the moment I said no to you.",
+   "text_i18n": {
+    "tr": "Tabii ki yerini değiştirdin. Sana hayır dediğim anda değiştirdin."
+   },
+   "shots": [
+    {
+     "id": "b11a",
+     "refs": [
+      "clara@coat"
+     ],
+     "move": "drift",
+     "prompt": "{clara@coat} close up in {loc}, her face lit from below by a desk lamp."
+    }
+   ]
+  },
+  {
+   "id": "b12",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "library",
+   "text": "I should have left then. Instead I opened every drawer, one after another, like a thief.",
+   "text_i18n": {
+    "tr": "O an çıkıp gitmeliydim. Onun yerine bütün çekmeceleri tek tek açtım, bir hırsız gibi."
+   },
+   "shots": [
+    {
+     "id": "b12a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara@coat} seen from behind, leaning over a large dark desk in {loc}."
+    }
+   ]
+  },
+  {
+   "id": "b13",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "library",
+   "text": "Household accounts. Old letters. A pen with his initials. Thirty years of a very careful man.",
+   "text_i18n": {
+    "tr": "Ev hesapları. Eski mektuplar. Baş harfleri işlenmiş bir kalem. Çok dikkatli bir adamın otuz yılı."
+   },
+   "shots": [
+    {
+     "id": "b13a",
+     "refs": [],
+     "move": "hold",
+     "prompt": "Stacks of old ledgers and folded letters beside a black fountain pen on a dark desk in {loc}."
+    }
+   ]
+  },
+  {
+   "id": "b14",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "library",
+   "text": "At the very back of the lowest drawer, something stiff had been pushed out of sight.",
+   "text_i18n": {
+    "tr": "En alt çekmecenin en dibinde, gözden uzak tutulmak için itilmiş sert bir şey vardı."
+   },
+   "shots": [
+    {
+     "id": "b14a",
+     "refs": [],
+     "move": "drift",
+     "prompt": "The shadowed back of a deep open drawer in {loc}, the pale corner of an old photograph showing."
+    }
+   ]
+  },
+  {
+   "id": "b15",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "library",
+   "text": "A photograph. Old, the corners gone soft, as if someone had held it very often.",
+   "text_i18n": {
+    "tr": "Bir fotoğraf. Eskiydi, köşeleri yumuşamıştı, sanki biri onu çok sık eline almış gibi."
+   },
+   "shots": [
+    {
+     "id": "b15a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara@coat} in {loc} looking down at something below the frame, lamplight on her face, lips closed.",
+     "i2v": "Her eyes widen slightly. The camera holds still.",
+     "i2v_rank": 5
+    }
+   ]
+  },
+  {
+   "id": "b16",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "library",
+   "text": "A young woman on the stone terrace, laughing at whoever held the camera. I knew that face.",
+   "text_i18n": {
+    "tr": "Taş terasta, fotoğrafı çekene gülen genç bir kadın. O yüzü tanıyordum."
+   },
+   "shots": [
+    {
+     "id": "b16a",
+     "refs": [],
+     "move": "push_in",
+     "prompt": "An old faded head-and-shoulders photograph of a laughing young auburn-haired woman, lying on a dark desk in {loc}."
+    }
+   ]
+  },
+  {
+   "id": "b17",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "library",
+   "text": "It was the face in the only picture of my mother I have ever owned. Younger here. Happier.",
+   "text_i18n": {
+    "tr": "Annemin elimdeki tek resmindeki yüzdü bu. Burada daha gençti. Daha mutluydu."
+   },
+   "shots": [
+    {
+     "id": "b17a",
+     "refs": [
+      "clara@coat"
+     ],
+     "move": "push_in",
+     "prompt": "{clara@coat} close up in {loc}, eyes shining, lips closed.",
+     "i2v": "She draws a slow breath. The camera holds still.",
+     "i2v_rank": 6
+    }
+   ]
+  },
+  {
+   "id": "b18",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "library",
+   "text": "Around her neck were pearls. The same pearls Vivienne Hale wears every single day.",
+   "text_i18n": {
+    "tr": "Boynunda inciler vardı. Vivienne Hale'in her gün taktığı incilerin ta kendisi."
+   },
+   "shots": [
+    {
+     "id": "b18a",
+     "refs": [],
+     "move": "push_in",
+     "prompt": "A close view of an old faded photograph showing a string of pearls at a young woman's neck, on a dark desk in {loc}.",
+     "i2v": "Slow camera push-in.",
+     "i2v_rank": 7
+    }
+   ]
+  }
+ ]
+}

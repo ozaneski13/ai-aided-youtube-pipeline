@@ -1,0 +1,431 @@
+{
+ "id": "s01e21",
+ "number": 21,
+ "title": "The Car at Dawn",
+ "next_title": "White Lilies",
+ "title_i18n": {
+  "tr": "Şafaktaki Araba"
+ },
+ "next_title_i18n": {
+  "tr": "Beyaz Zambaklar"
+ },
+ "youtube_i18n": {
+  "en": {
+   "line": "Her sister signed the paper, and the price was never seeing Clara again.",
+   "title": "What did my sister trade for a house?"
+  },
+  "tr": {
+   "line": "Kardeşi o kâğıdı imzaladı; bedeli, Clara'yı bir daha hiç görmemekti.",
+   "title": "Kardeşim bir ev için neyi feda etti?"
+  }
+ },
+ "opening": {"beat": "b18", "from": "start"},
+ "cover": {"loc": "clara_flat", "refs": ["nora", "clara@coat"], "prompt": "{nora} closing a suitcase with tears in her eyes, {clara@coat} in the doorway devastated, cold dawn light", "hook": "Never see you again", "hook_i18n": {"tr": "Bir daha görüşmek yok"}},
+ "beats": [
+  {
+   "id": "b01",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "clara_flat",
+   "text": "From my window I watched a black car turn the corner. Nobody on my street owns a car like that.",
+   "text_i18n": {
+    "tr": "Penceremden siyah bir arabanın köşeyi döndüğünü izledim. Benim sokağımda kimsenin öyle bir arabası yoktur."
+   },
+   "shots": [
+    {
+     "id": "b01a",
+     "refs": [],
+     "move": "push_in",
+     "prompt": "A long black car turning a quiet street corner at dawn, seen from a high window, wet pavement and grey light.",
+     "i2v": "Pale dawn light shifts across the wet pavement. The camera holds still.",
+     "i2v_rank": 1
+    }
+   ]
+  },
+  {
+   "id": "b02",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "clara_flat",
+   "text": "I had come home after midnight and slept in my coat. The library still sat on my chest.",
+   "text_i18n": {
+    "tr": "Gece yarısından sonra eve dönüp paltomla uyumuştum. Kütüphane hâlâ göğsümün üstünde ağır ağır duruyordu."
+   },
+   "shots": [
+    {
+     "id": "b02a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{clara@coat} stands at the window of {loc} at dawn, seen in profile, lips closed."
+    }
+   ]
+  },
+  {
+   "id": "b03",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "clara_flat",
+   "text": "Behind me, a zip closed. Nora was on her knees beside an open suitcase, folding Leo's tiny clothes.",
+   "text_i18n": {
+    "tr": "Arkamda bir fermuar kapandı. Nora açık bir valizin yanında diz çökmüş, Leo'nun minicik giysilerini katlıyordu."
+   },
+   "shots": [
+    {
+     "id": "b03a",
+     "refs": [
+      "nora"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{nora} kneels on the floor of {loc} beside an open suitcase full of folded baby clothes, eyes lowered, lips closed.",
+     "i2v": "Her eyes stay lowered and her shoulders rise with a slow breath. The camera holds still.",
+     "i2v_rank": 2
+    }
+   ]
+  },
+  {
+   "id": "b04",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "clara_flat",
+   "text": "Whose car was that, Nora? And do not tell me it was a taxi at six in the morning.",
+   "text_i18n": {
+    "tr": "O kimin arabasıydı, Nora? Lütfen sabahın altısında gelen bir taksi olduğunu söyleme bana."
+   },
+   "shots": [
+    {
+     "id": "b04a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara@coat} stands in the middle of {loc} in her camel coat, looking down, face tense."
+    }
+   ]
+  },
+  {
+   "id": "b05",
+   "speaker": "nora",
+   "kind": "dialogue",
+   "loc": "clara_flat",
+   "text": "It was hers. She came at dawn to bring me keys. I asked her not to wake you.",
+   "text_i18n": {
+    "tr": "Onun arabasıydı. Şafakta bana anahtar getirmeye geldi. Seni uyandırmamasını ben istedim."
+   },
+   "shots": [
+    {
+     "id": "b05a",
+     "refs": [
+      "nora"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "Close-up of {nora} kneeling in {loc}, looking up, pale and tired."
+    }
+   ]
+  },
+  {
+   "id": "b06",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "clara_flat",
+   "text": "Keys to what? Last night I saw your name at the bottom of her paper. Tell me I was wrong.",
+   "text_i18n": {
+    "tr": "Neyin anahtarı? Dün gece senin adını onun kâğıdının en altında gördüm. Yanıldığımı söyle bana."
+   },
+   "shots": [
+    {
+     "id": "b06a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "Close-up of {clara@coat} in {loc}, eyes fixed downward, jaw tight."
+    }
+   ]
+  },
+  {
+   "id": "b07",
+   "speaker": "nora",
+   "kind": "dialogue",
+   "loc": "clara_flat",
+   "text": "You were not wrong. She came yesterday morning, after you left. I signed it at your kitchen table.",
+   "text_i18n": {
+    "tr": "Yanılmadın. Dün sabah, sen çıktıktan sonra geldi. Senin mutfak masanda imzaladım."
+   },
+   "shots": [
+    {
+     "id": "b07a",
+     "refs": [
+      "nora"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{nora} kneels beside the suitcase in {loc}, looking away toward the window."
+    }
+   ]
+  },
+  {
+   "id": "b08",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "clara_flat",
+   "text": "My kitchen table. The one where we had shared toast and our mother's song two nights ago.",
+   "text_i18n": {
+    "tr": "Benim mutfak masam. Daha iki gece önce kızarmış ekmeği ve annemizin şarkısını paylaştığımız masa."
+   },
+   "shots": [
+    {
+     "id": "b08a",
+     "refs": [],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "A small kitchen table in {loc} with two empty cups and a pen lying on it, soft morning light.",
+     "i2v": "Morning light slowly spreads across the table. Slow camera push-in.",
+     "i2v_rank": 3
+    }
+   ]
+  },
+  {
+   "id": "b09",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "clara_flat",
+   "text": "Yesterday at dawn you told her no to her face. I stood beside you. What changed in one morning?",
+   "text_i18n": {
+    "tr": "Dün şafakta ona yüzüne karşı hayır dedin. Ben de yanındaydım. Bir sabahta ne değişti?"
+   },
+   "shots": [
+    {
+     "id": "b09a",
+     "refs": [
+      "clara@coat",
+      "nora"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "{clara@coat} on the left standing, {nora} on the right kneeling by the suitcase, in {loc}, facing each other."
+    }
+   ]
+  },
+  {
+   "id": "b10",
+   "speaker": "nora",
+   "kind": "dialogue",
+   "loc": "clara_flat",
+   "text": "She offered me a house far away, by another sea, where no Hale will ever knock on my door.",
+   "text_i18n": {
+    "tr": "Bana uzakta bir ev teklif etti. Başka bir denizin kıyısında, hiçbir Hale'in kapımı çalmayacağı bir yerde."
+   },
+   "shots": [
+    {
+     "id": "b10a",
+     "refs": [
+      "nora"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "Close-up of {nora} in {loc}, eyes wet, a faint hopeful look on her face.",
+     "i2v": "She blinks slowly and her eyes shine. The camera holds still.",
+     "i2v_rank": 4
+    }
+   ]
+  },
+  {
+   "id": "b11",
+   "speaker": "nora",
+   "kind": "dialogue",
+   "loc": "clara_flat",
+   "text": "Peace, Clara. Leo grows up without lawyers and safes and that woman counting what he costs her.",
+   "text_i18n": {
+    "tr": "Huzur, Clara. Leo avukatlar, kasalar ve ona neye mal olduğunu hesaplayan o kadın olmadan büyür."
+   },
+   "shots": [
+    {
+     "id": "b11a",
+     "refs": [],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "A newborn baby asleep, wrapped in a pale blanket on a bed in {loc}, soft light.",
+     "i2v": "The blanket rises gently with the baby's breath. The camera holds still.",
+     "i2v_rank": 5
+    }
+   ]
+  },
+  {
+   "id": "b12",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "clara_flat",
+   "text": "And the paper gives her his care. You would hand your son to the woman who bought your cottage?",
+   "text_i18n": {
+    "tr": "Ama o kâğıt onun bakımını ona veriyor. Oğlunu, kulübeni satın alan kadına mı teslim edeceksin?"
+   },
+   "shots": [
+    {
+     "id": "b12a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{clara@coat} stands in {loc}, leaning forward slightly, disbelief on her face."
+    }
+   ]
+  },
+  {
+   "id": "b13",
+   "speaker": "nora",
+   "kind": "dialogue",
+   "loc": "clara_flat",
+   "text": "Only on paper, she says. He lives with me. She only wants the right to call him a Hale.",
+   "text_i18n": {
+    "tr": "Sadece kâğıt üstünde, diyor. Leo benimle yaşayacak. Tek istediği ona Hale diyebilme hakkı."
+   },
+   "shots": [
+    {
+     "id": "b13a",
+     "refs": [
+      "nora"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{nora} kneels in {loc}, looking down at the folded baby clothes in the suitcase."
+    }
+   ]
+  },
+  {
+   "id": "b14",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "clara_flat",
+   "text": "I knew that voice. It was the voice I used for guests when I was smiling through something.",
+   "text_i18n": {
+    "tr": "O sesi tanıyordum. Bir şeye gülümseyerek katlanırken misafirlere kullandığım sesti bu."
+   },
+   "shots": [
+    {
+     "id": "b14a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "Close-up of {clara@coat} in {loc}, a sad knowing look, lips closed."
+    }
+   ]
+  },
+  {
+   "id": "b15",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "clara_flat",
+   "text": "Nora, look at me. What else did she ask for? Vivienne never gives a house for a signature.",
+   "text_i18n": {
+    "tr": "Nora, bana bak. Başka ne istedi? Vivienne bir imza için kimseye ev vermez."
+   },
+   "shots": [
+    {
+     "id": "b15a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{clara@coat} stands by the window of {loc}, looking down toward the floor, face hard."
+    }
+   ]
+  },
+  {
+   "id": "b16",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "clara_flat",
+   "text": "She closed the suitcase and kept one hand flat on the lid, as if it might spring open.",
+   "text_i18n": {
+    "tr": "Valizi kapattı ve bir elini kapağın üstünde dümdüz tuttu, sanki birden açılıverecekmiş gibi."
+   },
+   "shots": [
+    {
+     "id": "b16a",
+     "refs": [],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "One hand resting flat on the lid of a closed suitcase on the floor of {loc}."
+    }
+   ]
+  },
+  {
+   "id": "b17",
+   "speaker": "nora",
+   "kind": "dialogue",
+   "loc": "clara_flat",
+   "text": "The house is mine, and Leo's, for as long as we live. There is one condition.",
+   "text_i18n": {
+    "tr": "Ev benim, Leo'nun da, yaşadığımız sürece. Sadece tek bir şartı var."
+   },
+   "shots": [
+    {
+     "id": "b17a",
+     "refs": [
+      "nora"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "{nora} kneels beside the closed suitcase in {loc}, not looking up."
+    }
+   ]
+  },
+  {
+   "id": "b18",
+   "speaker": "nora",
+   "kind": "dialogue",
+   "loc": "clara_flat",
+   "text": "I never see you again. No letters, no calls, no visits. And Clara, I have already said yes.",
+   "text_i18n": {
+    "tr": "Seni bir daha hiç görmeyeceğim. Ne mektup, ne telefon, ne ziyaret. Ve Clara, ben çoktan evet dedim."
+   },
+   "shots": [
+    {
+     "id": "b18a",
+     "refs": [
+      "nora"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "Close-up of {nora} in {loc}, finally looking up, tears in her eyes.",
+     "i2v": "A tear slides down her cheek as she holds the gaze. Slow camera push-in.",
+     "i2v_rank": 6
+    }
+   ]
+  },
+  {
+   "id": "b19",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "clara_flat",
+   "text": "Thirty years they kept us apart. My sister had just sold the rest of our lives for a house.",
+   "text_i18n": {
+    "tr": "Otuz yıl bizi birbirimizden ayrı tuttular. Kardeşim az önce hayatımızın geri kalanını bir eve satmıştı."
+   },
+   "shots": [
+    {
+     "id": "b19a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "Close-up of {clara@coat} in {loc}, stunned and still, lips closed.",
+     "i2v": "Her eyes slowly lower as she breathes in. Slow camera push-in.",
+     "i2v_rank": 7
+    }
+   ]
+  }
+ ]
+}

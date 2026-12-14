@@ -1,0 +1,402 @@
+{"day": 2, "episodes": [
+  {"number": 6,
+   "summary": "The morning after the postponed wedding, Clara drives to Nora's seaside cottage, where Nora shows her a three-week-old baby asleep in a crib and says he is her son, Leo. Clara links the baby's age to the days Adrian vanished, but Nora refuses to say who the father is. Pressed, Nora admits that the first person to hold Leo was Adrian, and will not say why.",
+   "tags": ["leo", "nora", "cottage", "crib", "adrian", "wristband", "father"],
+   "cliff_type": "question",
+   "youtube": {"en": {"line": "She showed me a sleeping baby and said he was her son. Then she told me who held him first."},
+               "tr": {"line": "Bana uyuyan bir bebek gösterdi ve onun oğlu olduğunu söyledi. Sonra onu ilk kimin kucağına aldığını anlattı."}},
+   "clock": {"story_day": 2, "time": "09:30"},
+   "state_changes": [
+     {"who": "clara", "where": "clara_flat", "outfit": "coat"},
+     {"who": "clara", "where": "nora_cottage", "learns": ["S01"]},
+     {"who": "nora", "where": "nora_cottage", "outfit": "sweater"}
+   ],
+   "beats": [
+     {"speaker": "clara", "loc": "clara_flat",
+      "text": {"en": "I had not slept. My wedding dress was still hanging on my door.",
+               "tr": "Hiç uyumamıştım. Gelinliğim hâlâ kapımda asılı duruyordu."},
+      "shots": [
+        {"desc": "An ivory lace wedding dress with a veil hangs on the back of a door in {loc}, grey morning light, no people.", "chars": [], "plate": true,
+         "clip": "Pale morning light shifts slowly across the lace. The camera holds still."}
+      ]},
+     {"speaker": "clara", "loc": "clara_flat",
+      "text": {"en": "Adrian had not called. Not once, all night. At seven I put on my camel coat and went down to the car.",
+               "tr": "Adrian aramamıştı. Bütün gece bir kez bile. Saat yedide deve tüyü paltomu giydim ve arabaya indim."},
+      "shots": [
+        {"desc": "{clara} stands by the window of {loc}, seen in profile, looking out at the grey morning, lips closed.", "chars": ["clara"], "plate": true}
+      ]},
+     {"speaker": "clara", "loc": "coast_road",
+      "text": {"en": "Nora had written her address on a place card from my own wedding. A cottage by the sea.",
+               "tr": "Nora adresini kendi düğünümün masa kartlarından birine yazmıştı. Deniz kenarında küçük bir ev."},
+      "shots": [
+        {"desc": "{loc} winding above a grey morning sea, empty, low clouds over the water.", "chars": [], "plate": true}
+      ]},
+     {"speaker": "clara", "loc": "nora_cottage",
+      "text": {"en": "She opened the door before I knocked, as if she had been waiting all night too.",
+               "tr": "Kapıyı ben çalmadan açtı. Sanki o da bütün gece beni beklemişti."},
+      "shots": [
+        {"desc": "{nora} stands in the open doorway of {loc}, looking out, lips closed.", "chars": ["nora"], "plate": true,
+         "clip": "She takes a slow breath and lowers her eyes. The camera holds still."}
+      ]},
+     {"speaker": "nora", "loc": "nora_cottage",
+      "text": {"en": "You came. I honestly did not think you would, not after yesterday.",
+               "tr": "Geldin. Dünden sonra geleceğini açıkçası hiç sanmıyordum."},
+      "shots": [
+        {"desc": "{nora} stands in the narrow hallway of {loc}, facing the camera.", "chars": ["nora"], "plate": true}
+      ]},
+     {"speaker": "clara", "loc": "nora_cottage",
+      "text": {"en": "I came for the truth, Nora. Not for tea, and not for apologies. Everyone has offered me both since yesterday.",
+               "tr": "Gerçek için geldim, Nora. Çay için de, özür için de değil. Dünden beri herkes bana ikisini de sunuyor."},
+      "shots": [
+        {"desc": "{clara} stands in the hallway of {loc}, facing the camera, her chin raised.", "chars": ["clara"], "plate": true}
+      ]},
+     {"speaker": "clara", "loc": "nora_cottage",
+      "text": {"en": "She did not answer. She led me into a small room where the curtains were still drawn.",
+               "tr": "Cevap vermedi. Beni perdeleri hâlâ kapalı, küçük bir odaya götürdü."},
+      "shots": [
+        {"desc": "A small dim room in {loc}, pale curtains drawn, soft light at their edges, no people.", "chars": [], "plate": true}
+      ]},
+     {"speaker": "clara", "loc": "nora_cottage",
+      "text": {"en": "There was a white crib by the window. Inside it, a baby slept under a blue blanket.",
+               "tr": "Pencerenin yanında beyaz bir beşik vardı. İçinde, mavi bir battaniyenin altında bir bebek uyuyordu."},
+      "shots": [
+        {"desc": "A tiny baby asleep under a pale blue blanket in a white crib in {loc}, soft light through drawn curtains.", "chars": [], "plate": true,
+         "clip": "The curtain moves faintly and the light shifts over the crib. Slow camera push-in."}
+      ]},
+     {"speaker": "nora", "loc": "nora_cottage",
+      "text": {"en": "His name is Leo. He is three weeks old. He is my son, Clara. Mine.",
+               "tr": "Adı Leo. Üç haftalık. O benim oğlum, Clara. Benim."},
+      "shots": [
+        {"desc": "{nora} stands beside a white crib in {loc}, seen in profile, looking down into it.", "chars": ["nora"], "plate": true}
+      ]},
+     {"speaker": "clara", "loc": "nora_cottage",
+      "text": {"en": "Three weeks. The same days Adrian had vanished and come back wearing a hospital wristband.",
+               "tr": "Üç hafta. Adrian'ın ortadan kaybolup bileğinde bir hastane bilekliğiyle döndüğü günler."},
+      "shots": [
+        {"desc": "{clara} stands in {loc}, looking down towards the crib, her face pale, lips closed.", "chars": ["clara"], "plate": true,
+         "clip": "Her eyes lower slowly and she draws a breath. The camera holds still."}
+      ]},
+     {"speaker": "clara", "loc": "nora_cottage",
+      "text": {"en": "The photograph in the envelope. The man holding him in that hospital corridor. That was Adrian.",
+               "tr": "Zarftaki o fotoğraf. O hastane koridorunda onu kucağında tutan adam. O Adrian'dı."},
+      "shots": [
+        {"desc": "{clara} on the left, {nora} on the right, facing each other across the crib in {loc}.", "chars": ["clara", "nora"], "plate": true}
+      ]},
+     {"speaker": "nora", "loc": "nora_cottage",
+      "text": {"en": "I know what it looks like. Please, Clara, keep your voice down. He has only just gone to sleep.",
+               "tr": "Neye benzediğini biliyorum. Lütfen Clara, sesini alçalt. Daha yeni uyudu."},
+      "shots": [
+        {"desc": "{nora} stands by the crib in {loc}, facing the camera, worried.", "chars": ["nora"], "plate": true}
+      ]},
+     {"speaker": "clara", "loc": "nora_cottage",
+      "text": {"en": "Then tell me quietly, Nora. Yes or no. Is he Adrian's son?",
+               "tr": "O zaman sessizce söyle, Nora. Evet ya da hayır. Adrian'ın oğlu mu?"},
+      "shots": [
+        {"desc": "{clara} stands in {loc}, facing the camera, her voice low.", "chars": ["clara"], "plate": true}
+      ]},
+     {"speaker": "nora", "loc": "nora_cottage",
+      "text": {"en": "He is my son. That is the only thing I can tell you today. Please do not ask me for more.",
+               "tr": "O benim oğlum. Bugün sana söyleyebileceğim tek şey bu. Lütfen benden fazlasını isteme."},
+      "shots": [
+        {"desc": "{nora} stands by the curtained window of {loc}, facing the camera.", "chars": ["nora"], "plate": true}
+      ]},
+     {"speaker": "clara", "loc": "nora_cottage",
+      "text": {"en": "She sounded exactly like Adrian. Not yet. Not today. I was tired of others choosing my days.",
+               "tr": "Tıpkı Adrian gibi konuşuyordu. Daha değil. Bugün değil. Günlerimi başkalarının seçmesinden bıkmıştım."},
+      "shots": [
+        {"desc": "{clara} stands in {loc}, seen in profile, jaw set, lips closed.", "chars": ["clara"], "plate": true}
+      ]},
+     {"speaker": "clara", "loc": "nora_cottage",
+      "text": {"en": "Who was with you when he was born, Nora? Who held him first?",
+               "tr": "Doğduğunda yanında kim vardı, Nora? Onu ilk kim kucağına aldı?"},
+      "shots": [
+        {"desc": "{clara} stands in {loc}, facing the camera, eyes fixed and steady.", "chars": ["clara"], "plate": true}
+      ]},
+     {"speaker": "clara", "loc": "nora_cottage",
+      "text": {"en": "She looked at the crib for a long time, as if the answer were sleeping in it.",
+               "tr": "Uzun süre beşiğe baktı. Sanki cevap orada, battaniyenin altında uyuyordu."},
+      "shots": [
+        {"desc": "{nora} looks down at the crib in {loc}, seen in profile, lips closed.", "chars": ["nora"], "plate": true,
+         "clip": "Her eyes lower and her shoulders sink slightly. The camera holds still."}
+      ]},
+     {"speaker": "nora", "loc": "nora_cottage",
+      "text": {"en": "Not me. I was too weak, I could not. The first arms that ever held Leo were Adrian's.",
+               "tr": "Ben değil. Çok halsizdim, yapamadım. Leo'yu ilk kucağına alan Adrian'dı."},
+      "shots": [
+        {"desc": "{nora} stands by the crib in {loc}, facing the camera, her eyes wet.", "chars": ["nora"], "plate": true,
+         "clip": "A tear gathers in her eye and she blinks slowly. Slow camera push-in."}
+      ]},
+     {"speaker": "clara", "loc": "nora_cottage",
+      "text": {"en": "I asked her why. Why Adrian, of all people. She turned to the window and did not say another word.",
+               "tr": "Nedenini sordum. Neden onca insan içinden Adrian. Pencereye döndü ve tek kelime daha etmedi."},
+      "shots": [
+        {"desc": "{clara} stands in the dim room of {loc}, looking towards the window, lips closed.", "chars": ["clara"], "plate": true,
+         "clip": "She stays very still as the curtain light shifts on her face. Slow camera push-in."}
+      ]}
+   ]},
+  {"number": 7,
+   "summary": "Nora takes Clara to the bend on the coast road where their mother supposedly died and insists she was sent away, not killed. She shows an old photograph of two little girls on a beach, Nora at four and Clara at three, from the last summer before they were separated. Nora says she came back because of Leo and asks Clara to choose: help her keep Leo from the Hales and never marry Adrian, or walk away now.",
+   "tags": ["coast road", "mother", "photograph", "sister", "nora", "leo", "choice", "hales"],
+   "cliff_type": "choice",
+   "youtube": {"en": {"line": "An old photograph of two girls on a beach, and a sister asking me to give up my wedding."},
+               "tr": {"line": "Kumsalda iki kızın eski bir fotoğrafı ve benden düğünümden vazgeçmemi isteyen bir abla."}},
+   "clock": {"story_day": 2, "time": "11:45"},
+   "state_changes": [
+     {"who": "clara", "where": "coast_road", "learns": ["S02"]},
+     {"who": "nora", "where": "coast_road", "outfit": "coat"}
+   ],
+   "beats": [
+     {"speaker": "clara", "loc": "coast_road",
+      "text": {"en": "This is where they told you she died, Nora said.",
+               "tr": "Sana onun burada öldüğünü söylediler, dedi Nora."},
+      "shots": [
+        {"desc": "{loc} at a sharp bend above the sea, a low stone wall along the edge, no people.", "chars": [], "plate": true,
+         "clip": "Grey waves roll far below the bend. The camera holds still."}
+      ]},
+     {"speaker": "clara", "loc": "coast_road",
+      "text": {"en": "A sharp bend, a low stone wall, the sea far below. Leo slept in the car behind us.",
+               "tr": "Keskin bir viraj, alçak bir taş duvar, çok aşağıda deniz. Leo arkamızda, arabada uyuyordu."},
+      "shots": [
+        {"desc": "{clara} stands by the low stone wall of {loc}, seen from behind, looking down at the sea.", "chars": ["clara"], "plate": true}
+      ]},
+     {"speaker": "clara", "loc": "coast_road",
+      "text": {"en": "I was three. They told me her car went over here, in the dark. That was all anyone ever told me, and I never asked for more.",
+               "tr": "Üç yaşındaydım. Arabasının karanlıkta buradan uçtuğunu söylediler. Bana anlatılan tek şey buydu ve ben hiç fazlasını sormadım."},
+      "shots": [
+        {"desc": "{clara} stands on {loc}, facing the camera, the sea behind her.", "chars": ["clara"], "plate": true}
+      ]},
+     {"speaker": "nora", "loc": "coast_road",
+      "text": {"en": "Whatever happened on this road, Clara, she did not die here. She was sent away. I have known it for years.",
+               "tr": "Bu yolda ne olduysa olsun Clara, o burada ölmedi. Uzaklara gönderildi. Bunu yıllardır biliyorum."},
+      "shots": [
+        {"desc": "{nora} stands by the stone wall of {loc}, facing the camera, wind in her hair.", "chars": ["nora"], "plate": true}
+      ]},
+     {"speaker": "clara", "loc": "coast_road",
+      "text": {"en": "How could you know that? You were only a child, the same as me. Who told you?",
+               "tr": "Bunu nereden bilebilirsin? Sen de benim gibi küçücük bir çocuktun. Sana kim söyledi?"},
+      "shots": [
+        {"desc": "{clara} stands on {loc}, seen in profile, turning towards someone off screen.", "chars": ["clara"], "plate": true}
+      ]},
+     {"speaker": "clara", "loc": "coast_road",
+      "text": {"en": "She took an old photograph from her coat pocket and held it out to me.",
+               "tr": "Paltosunun cebinden eski bir fotoğraf çıkarıp bana uzattı."},
+      "shots": [
+        {"desc": "A faded old photograph lying on the low stone wall of {loc}, grey sea behind it.", "chars": [], "plate": true}
+      ]},
+     {"speaker": "clara", "loc": "coast_road",
+      "text": {"en": "Two little girls on a beach. Matching sun hats. One of them was me.",
+               "tr": "Kumsalda iki küçük kız. Aynı güneş şapkaları. Biri bendim."},
+      "shots": [
+        {"desc": "Close view of a faded photograph of two small girls in sun hats on a sandy beach, its corners worn.", "chars": [], "plate": false,
+         "clip": "The light shifts gently over the faded photograph. Slow camera push-in."}
+      ]},
+     {"speaker": "nora", "loc": "coast_road",
+      "text": {"en": "That is you, at three. The taller one is me. I was four.",
+               "tr": "Bu sensin, üç yaşındasın. Uzun olan benim. Ben dört yaşındaydım."},
+      "shots": [
+        {"desc": "{nora} stands on {loc}, looking down with a small sad smile.", "chars": ["nora"], "plate": true}
+      ]},
+     {"speaker": "nora", "loc": "coast_road",
+      "text": {"en": "It was our last summer together. After that they took me far away to strangers, and you stayed.",
+               "tr": "Birlikte geçirdiğimiz son yazdı. Ondan sonra beni çok uzaklara, yabancıların yanına götürdüler. Sen kaldın."},
+      "shots": [
+        {"desc": "{nora} stands by the stone wall of {loc}, facing the camera, eyes shining.", "chars": ["nora"], "plate": true}
+      ]},
+     {"speaker": "clara", "loc": "coast_road",
+      "text": {"en": "So she was the older one. I had a sister, and all my life I had been the little one.",
+               "tr": "Demek büyük olan oydu. Bir ablam vardı ve ben bütün hayatım boyunca küçük kardeş olmuştum."},
+      "shots": [
+        {"desc": "{clara} stands on {loc}, looking down at something in front of her, lips closed.", "chars": ["clara"], "plate": true,
+         "clip": "Her eyes lower and her lips tremble slightly. The camera holds still."}
+      ]},
+     {"speaker": "clara", "loc": "coast_road",
+      "text": {"en": "Why did nobody tell me? Why did my father never once say your name, not even at the end?",
+               "tr": "Neden kimse bana söylemedi? Babam neden son gününe kadar bir kez bile adını anmadı?"},
+      "shots": [
+        {"desc": "{clara} stands on {loc}, facing the camera, her voice breaking.", "chars": ["clara"], "plate": true}
+      ]},
+     {"speaker": "nora", "loc": "coast_road",
+      "text": {"en": "Because someone paid for that silence. Families like the Hales always pay, and they always collect.",
+               "tr": "Çünkü biri o sessizlik için para ödedi. Hale'ler gibi aileler hep öder, sonra da karşılığını mutlaka alır."},
+      "shots": [
+        {"desc": "{nora} stands on {loc}, seen in profile, looking out to sea.", "chars": ["nora"], "plate": true}
+      ]},
+     {"speaker": "clara", "loc": "coast_road",
+      "text": {"en": "The wind pulled at her pale blue scarf. She did not look at the sea once.",
+               "tr": "Rüzgâr açık mavi atkısını çekiştiriyordu. Denize bir kez bile bakmadı."},
+      "shots": [
+        {"desc": "{nora} stands on {loc}, seen in profile, her pale blue scarf lifting in the wind, lips closed.", "chars": ["nora"], "plate": true,
+         "clip": "Her pale blue scarf moves in the wind. The camera holds still."}
+      ]},
+     {"speaker": "nora", "loc": "coast_road",
+      "text": {"en": "Clara, I did not come back to ruin your wedding. I came back because of Leo. Only because of him.",
+               "tr": "Clara, düğününü mahvetmek için dönmedim. Leo yüzünden döndüm. Sadece onun için."},
+      "shots": [
+        {"desc": "{nora} stands by the stone wall of {loc}, facing the camera.", "chars": ["nora"], "plate": true}
+      ]},
+     {"speaker": "clara", "loc": "coast_road",
+      "text": {"en": "What do the Hales have to do with your son?",
+               "tr": "Hale'lerin senin oğlunla ne ilgisi var?"},
+      "shots": [
+        {"desc": "{clara} stands on {loc}, facing the camera, frowning.", "chars": ["clara"], "plate": true}
+      ]},
+     {"speaker": "nora", "loc": "coast_road",
+      "text": {"en": "Enough to want him for themselves. And Vivienne always gets what she wants, sooner or later.",
+               "tr": "Onu kendilerine istemelerine yetecek kadar. Vivienne de er ya da geç istediğini hep alır."},
+      "shots": [
+        {"desc": "{nora} stands on {loc}, facing the camera, her jaw tight.", "chars": ["nora"], "plate": true}
+      ]},
+     {"speaker": "clara", "loc": "coast_road",
+      "text": {"en": "Then she said the thing I had been afraid of since the gate.",
+               "tr": "Sonra o kapıdan beri korktuğum şeyi söyledi."},
+      "shots": [
+        {"desc": "{clara} stands on {loc}, seen in profile, the grey sea behind her, lips closed.", "chars": ["clara"], "plate": true}
+      ]},
+     {"speaker": "nora", "loc": "coast_road",
+      "text": {"en": "Help me keep Leo away from them. That means you never marry Adrian. Or walk away now, and forget me again.",
+               "tr": "Leo'yu onlardan uzak tutmama yardım et. Bu, Adrian'la asla evlenmemen demek. Ya da şimdi git ve beni yeniden unut."},
+      "shots": [
+        {"desc": "{nora} stands by the low wall of {loc}, facing the camera, pleading.", "chars": ["nora"], "plate": true}
+      ]},
+     {"speaker": "clara", "loc": "coast_road",
+      "text": {"en": "I could not answer. The sea waited below us, the way it had once waited for my mother.",
+               "tr": "Cevap veremedim. Deniz aşağıda bekliyordu. Bir zamanlar annemi beklediği gibi."},
+      "shots": [
+        {"desc": "{clara} on the left, {nora} on the right, facing each other at the bend of {loc}, lips closed.", "chars": ["clara", "nora"], "plate": true,
+         "clip": "The wind moves their hair as they stand still. Slow camera push-in."}
+      ]}
+   ]},
+  {"number": 8,
+   "summary": "At dusk Adrian finds Clara at the bend and admits he drove Nora to the hospital the night Leo was born and stayed two days because nobody else would, which explains the wristband. He refuses to say why Nora called him, and Clara gives him one week to tell her everything or have the ring back. Driving home in the dark, Clara sees headlights following too close, right at the bend where her mother's car went over.",
+   "tags": ["adrian", "coast road", "hospital", "wristband", "one week", "ring", "headlights", "bend"],
+   "cliff_type": "danger",
+   "youtube": {"en": {"line": "I gave him one week to tell me the truth. Then headlights followed me to the bend where my mother died."},
+               "tr": {"line": "Gerçeği söylemesi için ona bir hafta verdim. Sonra farlar beni annemin öldüğü viraja kadar izledi."}},
+   "clock": {"story_day": 2, "time": "19:40"},
+   "state_changes": [
+     {"who": "nora", "where": "nora_cottage"},
+     {"who": "adrian", "where": "coast_road", "outfit": "casual"},
+     {"who": "clara", "where": "coast_road"}
+   ],
+   "beats": [
+     {"speaker": "clara", "loc": "coast_road",
+      "text": {"en": "He came alone, without his tie, as if the wedding had never happened.",
+               "tr": "Yalnız geldi, kravatsız. Sanki düğün hiç olmamıştı."},
+      "shots": [
+        {"desc": "{adrian} stands on {loc} at dusk, the sea behind him, lips closed.", "chars": ["adrian"], "plate": true,
+         "clip": "The wind moves his hair as he looks ahead. The camera holds still."}
+      ]},
+     {"speaker": "clara", "loc": "coast_road",
+      "text": {"en": "Nora had taken Leo home hours before. I had stayed at the bend, watching the light go.",
+               "tr": "Nora saatler önce Leo'yu eve götürmüştü. Ben virajda kalmış, ışığın çekilişini izlemiştim."},
+      "shots": [
+        {"desc": "{clara} sits on the low stone wall of {loc} at dusk, seen in profile, lips closed.", "chars": ["clara"], "plate": true}
+      ]},
+     {"speaker": "adrian", "loc": "coast_road",
+      "text": {"en": "Nora told me you would be here. She was worried about you. So was I, all day.",
+               "tr": "Nora burada olacağını söyledi. Senin için endişeleniyordu. Ben de bütün gün endişelendim."},
+      "shots": [
+        {"desc": "{adrian} stands on {loc} at dusk, facing the camera.", "chars": ["adrian"], "plate": true}
+      ]},
+     {"speaker": "clara", "loc": "coast_road",
+      "text": {"en": "How kind of you both. Yesterday you walked out through that gate and did not even look back at me.",
+               "tr": "İkiniz de ne kadar incesiniz. Dün o kapıdan çıkıp gittin ve dönüp bana bakmadın bile."},
+      "shots": [
+        {"desc": "{clara} sits on the stone wall of {loc}, looking up towards the camera, cold.", "chars": ["clara"], "plate": true}
+      ]},
+     {"speaker": "adrian", "loc": "coast_road",
+      "text": {"en": "I know. I spent the whole night thinking about the look I did not give you.",
+               "tr": "Biliyorum. Bütün gece sana atmadığım o bakışı düşündüm."},
+      "shots": [
+        {"desc": "{adrian} stands on {loc}, facing the camera, tired eyes.", "chars": ["adrian"], "plate": true}
+      ]},
+     {"speaker": "clara", "loc": "coast_road",
+      "text": {"en": "I met Leo this morning. He is beautiful. Nora says you were the first to hold him.",
+               "tr": "Bu sabah Leo'yla tanıştım. Çok güzel bir bebek. Nora onu ilk senin kucağına aldığını söylüyor."},
+      "shots": [
+        {"desc": "{clara} stands by the wall of {loc}, facing the camera.", "chars": ["clara"], "plate": true}
+      ]},
+     {"speaker": "clara", "loc": "coast_road",
+      "text": {"en": "He did not deny it. He looked down at the road, like a man looking at a mistake he would make again.",
+               "tr": "İnkâr etmedi. Yola baktı. Tekrar olsa yine yapacağı bir hataya bakan bir adam gibi."},
+      "shots": [
+        {"desc": "{adrian} stands on {loc}, looking down at the road, lips closed.", "chars": ["adrian"], "plate": true,
+         "clip": "His eyes lower slowly to the road. The camera holds still."}
+      ]},
+     {"speaker": "adrian", "loc": "coast_road",
+      "text": {"en": "The night he was born, Nora called me. She was alone. I drove her to the hospital myself.",
+               "tr": "Doğduğu gece Nora beni aradı. Yalnızdı. Onu hastaneye kendim götürdüm."},
+      "shots": [
+        {"desc": "{adrian} stands on {loc}, facing the camera, speaking quietly.", "chars": ["adrian"], "plate": true}
+      ]},
+     {"speaker": "adrian", "loc": "coast_road",
+      "text": {"en": "I stayed two days because nobody else would. That is where the wristband came from, Clara.",
+               "tr": "İki gün kaldım, çünkü kalacak başka kimse yoktu. O bileklik oradan, Clara."},
+      "shots": [
+        {"desc": "{adrian} stands on {loc}, seen in profile, the dark sea behind him.", "chars": ["adrian"], "plate": true}
+      ]},
+     {"speaker": "clara", "loc": "hospital",
+      "text": {"en": "Two days in a hospital corridor, holding another woman's child. And not one word to me since.",
+               "tr": "Bir hastane koridorunda iki gün, başka bir kadının çocuğunu kucağında tutarak. Ve o günden beri bana tek kelime yok."},
+      "shots": [
+        {"desc": "An empty {loc} at night, a single plastic wristband lying on a bench, no people.", "chars": [], "plate": true}
+      ]},
+     {"speaker": "clara", "loc": "coast_road",
+      "text": {"en": "Why you, Adrian? Why would she call you in the middle of the night, and not her own family?",
+               "tr": "Neden sen, Adrian? Neden gecenin bir yarısı kendi ailesini değil de seni aradı?"},
+      "shots": [
+        {"desc": "{clara} stands by the wall of {loc}, facing the camera, demanding.", "chars": ["clara"], "plate": true}
+      ]},
+     {"speaker": "adrian", "loc": "coast_road",
+      "text": {"en": "I cannot tell you that. I gave my word. Not yet.",
+               "tr": "Bunu sana söyleyemem. Söz verdim. Daha değil."},
+      "shots": [
+        {"desc": "{adrian} stands on {loc}, facing the camera, his face pained.", "chars": ["adrian"], "plate": true}
+      ]},
+     {"speaker": "clara", "loc": "coast_road",
+      "text": {"en": "Not yet. I was beginning to hate those two words more than any lie.",
+               "tr": "Daha değil. Bu iki kelimeden herhangi bir yalandan daha çok nefret etmeye başlamıştım."},
+      "shots": [
+        {"desc": "{clara} stands on {loc}, seen in profile, her eyes hard, lips closed.", "chars": ["clara"], "plate": true,
+         "clip": "She breathes in slowly and looks away. The camera holds still."}
+      ]},
+     {"speaker": "clara", "loc": "coast_road",
+      "text": {"en": "Then here are mine. One week. You tell me everything, or you have the ring back.",
+               "tr": "O zaman benimkileri dinle. Bir hafta. Ya bana her şeyi anlatırsın ya da yüzüğünü geri alırsın."},
+      "shots": [
+        {"desc": "{clara} on the left, {adrian} on the right, facing each other on {loc} at dusk.", "chars": ["clara", "adrian"], "plate": true}
+      ]},
+     {"speaker": "adrian", "loc": "coast_road",
+      "text": {"en": "One week. I will not waste a single day of it, I promise you.",
+               "tr": "Bir hafta. Bir gününü bile boşa harcamayacağım, söz veriyorum."},
+      "shots": [
+        {"desc": "{adrian} stands on {loc}, facing the camera, his voice steady.", "chars": ["adrian"], "plate": true}
+      ]},
+     {"speaker": "clara", "loc": "coast_road",
+      "text": {"en": "He did not try to touch me. He only stood there in the wind until I got into my car.",
+               "tr": "Bana dokunmaya çalışmadı. Ben arabama binene kadar orada, rüzgârın içinde öylece durdu."},
+      "shots": [
+        {"desc": "{adrian} stands alone on {loc} in the falling dark, seen from behind, lips closed.", "chars": ["adrian"], "plate": true}
+      ]},
+     {"speaker": "clara", "loc": "coast_road",
+      "text": {"en": "It was dark by then. The road curled down towards the sea, and I drove slowly.",
+               "tr": "Hava artık kararmıştı. Yol denize doğru kıvrılıyordu ve yavaş sürüyordum."},
+      "shots": [
+        {"desc": "{loc} at night, a wet winding road lit only by the beams of one car, the sea black below.", "chars": [], "plate": true}
+      ]},
+     {"speaker": "clara", "loc": "coast_road",
+      "text": {"en": "Then headlights filled my mirror. Too bright. Too close. They did not fall back.",
+               "tr": "Sonra dikiz aynam farlarla doldu. Fazla parlak. Fazla yakın. Geri çekilmediler."},
+      "shots": [
+        {"desc": "{clara} seen in profile behind the wheel of a car at night on {loc}, harsh white light falling across her face, lips closed.", "chars": ["clara"], "plate": true,
+         "clip": "Bright light sweeps across her frightened face. The camera holds still."}
+      ]},
+     {"speaker": "clara", "loc": "coast_road",
+      "text": {"en": "And we were coming to the bend. The very bend where my mother's car went over.",
+               "tr": "Viraja yaklaşıyorduk. Annemin arabasının uçtuğu o virajın ta kendisine."},
+      "shots": [
+        {"desc": "The sharp bend of {loc} at night, the low stone wall caught in blinding headlight glare, no people.", "chars": [], "plate": true,
+         "clip": "The glare grows brighter on the stone wall. Slow camera push-in."}
+      ]}
+   ]}
+]}

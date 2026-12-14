@@ -1,0 +1,406 @@
+{
+ "id": "s01e04",
+ "number": 4,
+ "title": "The Red Seal",
+ "next_title": "The Postponed Vow",
+ "youtube_i18n": {
+  "en": {
+   "line": "She asked for one true thing about her mother. She got a locked drawer instead.",
+   "title": "She locked away a paper about me"
+  },
+  "tr": {
+   "line": "Annesi hakkında tek bir gerçek istedi. Karşılığında kilitli bir çekmece buldu.",
+   "title": "Benimle ilgili bir kâğıdı kilitledi"
+  }
+ },
+ "opening": {"beat": "b16", "from": "start"},
+ "cover": {"loc": "library", "refs": ["vivienne", "clara"], "prompt": "{vivienne} holding up an old document with a red wax seal beside her face with a thin smile, {clara} watching from the shadows behind her", "hook": "What's under the seal?", "hook_i18n": {"tr": "Mührün altında ne var?"}},
+ "beats": [
+  {
+   "id": "b01",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "library",
+   "text": "I did not go to the altar. I followed her into the library instead, still holding my bouquet.",
+   "text_i18n": {
+    "tr": "Nikâha gitmedim. Onun yerine, gelin buketim hâlâ elimdeyken, peşinden kütüphaneye girdim."
+   },
+   "shots": [
+    {
+     "id": "b01a",
+     "refs": [
+      "clara"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara} stands in the doorway of {loc}, seen from behind, her veil falling down her back.",
+     "i2v": "Her veil sways softly as she stands still. Slow camera push-in.",
+     "i2v_rank": 1
+    }
+   ]
+  },
+  {
+   "id": "b02",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "library",
+   "text": "Richard Hale watched us from above the fireplace. A man I had never met, who seemed to know everything.",
+   "text_i18n": {
+    "tr": "Richard Hale şöminenin üstünden bize bakıyordu. Hiç tanımadığım, ama her şeyi biliyormuş gibi duran bir adam."
+   },
+   "shots": [
+    {
+     "id": "b02a",
+     "refs": [],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "A large head-and-shoulders portrait of a stern grey-haired man in a dark suit inside a gilded frame above the fireplace in {loc}.",
+     "i2v": "Firelight flickers across the portrait. The camera holds still.",
+     "i2v_rank": 2
+    }
+   ]
+  },
+  {
+   "id": "b03",
+   "speaker": "vivienne",
+   "kind": "dialogue",
+   "loc": "library",
+   "text": "You are wasting your ten minutes, Clara. The guests will not wait forever, and neither will I.",
+   "text_i18n": {
+    "tr": "On dakikanı boşa harcıyorsun, Clara. Konuklar sonsuza kadar beklemez. Ben de beklemem."
+   },
+   "shots": [
+    {
+     "id": "b03a",
+     "refs": [
+      "vivienne"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{vivienne} stands beside a dark wooden desk in {loc}, upright and calm."
+    }
+   ]
+  },
+  {
+   "id": "b04",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "library",
+   "text": "Then give me one true thing. Just one. Before I marry your son, tell me one true thing about my mother.",
+   "text_i18n": {
+    "tr": "O zaman bana tek bir doğru söyle. Sadece bir tane. Oğlunla evlenmeden önce annem hakkında tek bir doğru söyle."
+   },
+   "shots": [
+    {
+     "id": "b04a",
+     "refs": [
+      "clara"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara} in {loc}, facing forward, her veil pushed back, firelight on her face."
+    }
+   ]
+  },
+  {
+   "id": "b05",
+   "speaker": "vivienne",
+   "kind": "dialogue",
+   "loc": "library",
+   "text": "In this family, we do not pay in advance. You will have everything once the goods are delivered.",
+   "text_i18n": {
+    "tr": "Bu ailede peşin ödeme yapmayız. Mal teslim edildiğinde her şeyi alacaksın."
+   },
+   "shots": [
+    {
+     "id": "b05a",
+     "refs": [
+      "vivienne"
+     ],
+     "move": "push_in",
+     "prompt": "Close-up of {vivienne} in {loc}, a faint cool smile.",
+     "i2v": "Her faint smile does not reach her eyes. The camera holds still.",
+     "i2v_rank": 3
+    }
+   ]
+  },
+  {
+   "id": "b06",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "library",
+   "text": "My mother was a person, not a payment. You cannot keep her in a drawer until I behave.",
+   "text_i18n": {
+    "tr": "Annem bir insandı, bir ödeme değil. Ben uslu durana kadar onu bir çekmecede saklayamazsın."
+   },
+   "shots": [
+    {
+     "id": "b06a",
+     "refs": [
+      "clara",
+      "vivienne"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "{clara} on the left and {vivienne} on the right in {loc}, facing each other across the desk, {vivienne} lips closed."
+    }
+   ]
+  },
+  {
+   "id": "b07",
+   "speaker": "vivienne",
+   "kind": "dialogue",
+   "loc": "library",
+   "text": "Can I not? I have kept a great many things in drawers, Clara. That is how families survive.",
+   "text_i18n": {
+    "tr": "Saklayamaz mıyım? Ben pek çok şeyi çekmecelerde sakladım, Clara. Aileler böyle ayakta kalır."
+   },
+   "shots": [
+    {
+     "id": "b07a",
+     "refs": [
+      "vivienne"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{vivienne} in {loc}, seen in profile against the dark bookshelves."
+    }
+   ]
+  },
+  {
+   "id": "b08",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "library",
+   "text": "On Richard's desk lay a thick document, folded once and closed with a red wax seal.",
+   "text_i18n": {
+    "tr": "Richard'ın masasında bir kez katlanmış, kırmızı mumla mühürlenmiş kalın bir belge duruyordu."
+   },
+   "shots": [
+    {
+     "id": "b08a",
+     "refs": [],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "A thick folded document with a red wax seal lying on a dark wooden desk in {loc}.",
+     "i2v": "Lamplight glints on the red seal. Slow camera push-in.",
+     "i2v_rank": 4
+    }
+   ]
+  },
+  {
+   "id": "b09",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "library",
+   "text": "What is that? It was not on this desk when you brought me in here an hour ago.",
+   "text_i18n": {
+    "tr": "O ne? Bir saat önce beni buraya getirdiğinde bu masada değildi."
+   },
+   "shots": [
+    {
+     "id": "b09a",
+     "refs": [
+      "clara"
+     ],
+     "move": "push_in",
+     "prompt": "Close-up of {clara} in {loc}, her eyes on the desk."
+    }
+   ]
+  },
+  {
+   "id": "b10",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "library",
+   "text": "She picked it up as if it weighed nothing. But she did not throw it away. She put it in his desk.",
+   "text_i18n": {
+    "tr": "Belgeyi hiçbir ağırlığı yokmuş gibi aldı. Ama atmadı. Kocasının masasına koydu."
+   },
+   "shots": [
+    {
+     "id": "b10a",
+     "seed": 1882285275,
+     "refs": [
+      "vivienne"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "{vivienne} behind the desk in {loc}, seen in profile, looking down, lips closed."
+    }
+   ]
+  },
+  {
+   "id": "b11",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "library",
+   "text": "I heard the lock turn. A small sound. In that silent room it sounded like a door closing on my whole life.",
+   "text_i18n": {
+    "tr": "Kilidin döndüğünü duydum. Küçük bir ses. Ama o sessiz odada, bütün hayatımın üstüne kapanan bir kapı gibiydi."
+   },
+   "shots": [
+    {
+     "id": "b11a",
+     "refs": [],
+     "move": "drift",
+     "prompt": "Close-up of a brass keyhole in a dark wooden desk drawer in {loc}."
+    }
+   ]
+  },
+  {
+   "id": "b12",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "library",
+   "text": "Who is it for? You locked it away the moment I looked at it. Paperwork does not frighten you.",
+   "text_i18n": {
+    "tr": "Kimin için o? Ben bakar bakmaz kilitledin. Seni evrak korkutmaz."
+   },
+   "shots": [
+    {
+     "id": "b12a",
+     "refs": [
+      "clara"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara} in {loc}, one step closer to the desk, her bouquet lowered."
+    }
+   ]
+  },
+  {
+   "id": "b13",
+   "speaker": "vivienne",
+   "kind": "dialogue",
+   "loc": "library",
+   "text": "Nothing frightens me, Clara. I simply do not leave important things where curious girls can reach them.",
+   "text_i18n": {
+    "tr": "Beni hiçbir şey korkutmaz, Clara. Sadece önemli şeyleri meraklı kızların uzanabileceği yerlerde bırakmam."
+   },
+   "shots": [
+    {
+     "id": "b13a",
+     "refs": [
+      "vivienne"
+     ],
+     "move": "hold",
+     "prompt": "Close-up of {vivienne} in {loc}, her chin lifted."
+    }
+   ]
+  },
+  {
+   "id": "b14",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "library",
+   "text": "Then it is important. Thank you. That is the first true thing you have told me today.",
+   "text_i18n": {
+    "tr": "Demek önemli. Teşekkür ederim. Bugün bana söylediğin ilk doğru şey bu."
+   },
+   "shots": [
+    {
+     "id": "b14a",
+     "refs": [
+      "clara"
+     ],
+     "move": "push_in",
+     "prompt": "Close-up of {clara} in {loc}, a small defiant look in her eyes.",
+     "i2v": "She holds her gaze steady, breathing slowly. The camera holds still.",
+     "i2v_rank": 5
+    }
+   ]
+  },
+  {
+   "id": "b15",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "library",
+   "text": "For a moment her face did nothing at all. Then she smiled, the way she smiled at photographers.",
+   "text_i18n": {
+    "tr": "Bir an yüzü hiç kıpırdamadı. Sonra gülümsedi; tıpkı fotoğrafçılara gülümsediği gibi."
+   },
+   "shots": [
+    {
+     "id": "b15a",
+     "refs": [
+      "vivienne"
+     ],
+     "move": "push_in",
+     "prompt": "Close-up of {vivienne} in {loc}, a thin smile, lips closed.",
+     "seed": 1367661776
+    }
+   ]
+  },
+  {
+   "id": "b16",
+   "speaker": "vivienne",
+   "kind": "dialogue",
+   "loc": "library",
+   "text": "Some papers in this house are opened only at weddings or at funerals. Which one would you prefer?",
+   "text_i18n": {
+    "tr": "Bu evde bazı kâğıtlar ancak düğünlerde ya da cenazelerde açılır. Sen hangisini tercih edersin?"
+   },
+   "shots": [
+    {
+     "id": "b16a",
+     "refs": [
+      "vivienne"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{vivienne} stands by the fireplace in {loc} beneath the gilded portrait."
+    }
+   ]
+  },
+  {
+   "id": "b17",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "library",
+   "text": "She slipped the little key into the pocket of her black dress, next to her heart. If she had one.",
+   "text_i18n": {
+    "tr": "Küçük anahtarı siyah elbisesinin cebine, kalbinin hemen yanına koydu. Tabii bir kalbi varsa."
+   },
+   "shots": [
+    {
+     "id": "b17a",
+     "refs": [
+      "vivienne"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{vivienne} in {loc}, seen in profile in the firelight, lips closed."
+    }
+   ]
+  },
+  {
+   "id": "b18",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "library",
+   "text": "Whatever lay under that red seal, it was about me. I was sure of it.",
+   "text_i18n": {
+    "tr": "O kırmızı mührün altında her ne varsa, benimle ilgiliydi. Bundan emindim."
+   },
+   "shots": [
+    {
+     "id": "b18a",
+     "refs": [
+      "clara"
+     ],
+     "move": "push_in",
+     "prompt": "Close-up of {clara} in {loc}, lips closed, her eyes on the locked drawer.",
+     "i2v": "Her eyes narrow slightly as the firelight flickers. Slow camera push-in.",
+     "i2v_rank": 7
+    }
+   ]
+  }
+ ],
+ "title_i18n": {
+  "tr": "Kırmızı Mühür"
+ },
+ "next_title_i18n": {
+  "tr": "Ertelenen Yemin"
+ }
+}

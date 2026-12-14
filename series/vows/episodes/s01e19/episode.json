@@ -1,0 +1,438 @@
+{
+ "id": "s01e19",
+ "number": 19,
+ "title": "Noon Tomorrow",
+ "next_title": "Her Signature",
+ "title_i18n": {
+  "tr": "Yarın Öğlen"
+ },
+ "next_title_i18n": {
+  "tr": "Onun İmzası"
+ },
+ "youtube_i18n": {
+  "en": {
+   "line": "He swears he called his mother to protect the baby, then she sets the hour she will take him.",
+   "title": "Tomorrow at noon she takes the baby"
+  },
+  "tr": {
+   "line": "Annesini bebeği korumak için aradığına yemin ediyor, sonra annesi bebeği alacağı saati açıklıyor.",
+   "title": "Yarın öğlen bebeği elinden alacak"
+  }
+ },
+ "opening": {"beat": "b18", "from": "start"},
+ "cover": {"loc": "terrace", "refs": ["vivienne", "clara@coat", "adrian@casual"], "prompt": "{vivienne} seated in the foreground at a small table on {loc} with her chin raised, {clara@coat} and {adrian@casual} seated close beside her staring at her in shock, all three faces low in the frame", "hook": "Tomorrow at noon", "hook_i18n": {"tr": "Yarın öğlen"}, "seed": 218678435},
+ "beats": [
+  {
+   "id": "b01",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "terrace",
+   "text": "I asked him whose side he was on. He said Leo's. I wanted so badly to believe him.",
+   "text_i18n": {
+    "tr": "Ona kimden yana olduğunu sordum. Leo'dan yana, dedi. İnanmayı o kadar çok istiyordum ki."
+   },
+   "shots": [
+    {
+     "id": "b01a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara@coat} stands on {loc}, seen from behind, looking out at a grey sea.",
+     "i2v": "Her coat and hair move in the wind. The camera holds still.",
+     "i2v_rank": 1
+    }
+   ]
+  },
+  {
+   "id": "b02",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "terrace",
+   "text": "Five days ago this terrace had been full of white chairs and white flowers. Now there was only the wind.",
+   "text_i18n": {
+    "tr": "Beş gün önce bu teras beyaz sandalyeler ve beyaz çiçeklerle doluydu. Şimdi sadece rüzgâr vardı."
+   },
+   "shots": [
+    {
+     "id": "b02a",
+     "refs": [],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "The empty {loc} under a grey sky, a single white chair left by the stone balustrade.",
+     "i2v": "Wind stirs the leaves along the balustrade. Slow camera push-in.",
+     "i2v_rank": 2
+    }
+   ]
+  },
+  {
+   "id": "b03",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "terrace",
+   "text": "You called her. Leo was in that room, and you picked up the phone and called your mother.",
+   "text_i18n": {
+    "tr": "Onu aradın. Leo o odadaydı, sen de telefonu alıp anneni aradın."
+   },
+   "shots": [
+    {
+     "id": "b03a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{clara@coat} stands on {loc}, facing forward, eyes blazing."
+    }
+   ]
+  },
+  {
+   "id": "b04",
+   "speaker": "adrian",
+   "kind": "dialogue",
+   "loc": "terrace",
+   "text": "I did. She was the last person I wanted near him, Clara. But it isn't what you think.",
+   "text_i18n": {
+    "tr": "Aradım. Onu Leo'nun yanında görmek isteyeceğim son kişiydi, Clara. Ama düşündüğün gibi değil."
+   },
+   "shots": [
+    {
+     "id": "b04a",
+     "refs": [
+      "adrian@casual"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{adrian@casual} stands by the balustrade of {loc}, tired, unshaven."
+    }
+   ]
+  },
+  {
+   "id": "b05",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "terrace",
+   "text": "Then what is it? Because from where I stood, it looked like you handed him straight to her.",
+   "text_i18n": {
+    "tr": "O zaman ne? Çünkü benim durduğum yerden, onu doğrudan ona teslim etmişsin gibi görünüyordu."
+   },
+   "shots": [
+    {
+     "id": "b05a",
+     "refs": [
+      "clara@coat"
+     ],
+     "move": "hold",
+     "prompt": "Close on {clara@coat} on {loc}, voice rising."
+    }
+   ]
+  },
+  {
+   "id": "b06",
+   "speaker": "adrian",
+   "kind": "dialogue",
+   "loc": "terrace",
+   "text": "Leo is on my family's medical cover. At midnight the hospital wanted a signature from whoever holds it.",
+   "text_i18n": {
+    "tr": "Leo, ailemin sağlık sigortasına kayıtlı. Gece yarısı hastane, sigortanın sahibinden imza istedi."
+   },
+   "shots": [
+    {
+     "id": "b06a",
+     "refs": [
+      "adrian@casual"
+     ],
+     "move": "drift",
+     "prompt": "Close on {adrian@casual} on {loc}, earnest, pleading."
+    }
+   ]
+  },
+  {
+   "id": "b07",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "terrace",
+   "text": "Your family's cover. Why would Nora's baby be on a Hale policy at all, Adrian?",
+   "text_i18n": {
+    "tr": "Senin ailenin sigortası. Nora'nın bebeğinin bir Hale poliçesinde ne işi var, Adrian?"
+   },
+   "shots": [
+    {
+     "id": "b07a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara@coat} stands on {loc}, arms at her sides, waiting."
+    }
+   ]
+  },
+  {
+   "id": "b08",
+   "speaker": "adrian",
+   "kind": "dialogue",
+   "loc": "terrace",
+   "text": "I put him on it myself, the week he was born. As for why, not yet, Clara. Please.",
+   "text_i18n": {
+    "tr": "Onu oraya ben kaydettim, doğduğu hafta. Nedenine gelince, henüz değil, Clara. Lütfen."
+   },
+   "shots": [
+    {
+     "id": "b08a",
+     "refs": [
+      "adrian@casual"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "{adrian@casual} stands on {loc}, eyes lowered, jaw tight."
+    }
+   ]
+  },
+  {
+   "id": "b09",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "terrace",
+   "text": "Not yet. Two words I had come to hate more than any lie he could have told me.",
+   "text_i18n": {
+    "tr": "Henüz değil. Bana söyleyebileceği her yalandan daha çok nefret ettiğim iki kelime."
+   },
+   "shots": [
+    {
+     "id": "b09a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara@coat} stands on {loc}, seen in profile against the sea, lips closed.",
+     "i2v": "She closes her eyes as the wind lifts her hair. Slow camera push-in.",
+     "i2v_rank": 3
+    }
+   ]
+  },
+  {
+   "id": "b10",
+   "speaker": "adrian",
+   "kind": "dialogue",
+   "loc": "terrace",
+   "text": "Only she could sign before morning. I called her, and made her promise never to use him against Nora.",
+   "text_i18n": {
+    "tr": "Sabah olmadan imza atabilecek tek kişi oydu. Aradım ve Leo'yu asla Nora'ya karşı kullanmayacağına dair ondan söz aldım."
+   },
+   "shots": [
+    {
+     "id": "b10a",
+     "refs": [
+      "adrian@casual"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{adrian@casual} stands on {loc}, stepping no closer, voice low."
+    }
+   ]
+  },
+  {
+   "id": "b11",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "terrace",
+   "text": "And who protects him from her? She came with a paper, Adrian. Already drawn up, already waiting.",
+   "text_i18n": {
+    "tr": "Peki onu annenden kim koruyacak? Elinde bir kâğıtla geldi, Adrian. Önceden hazırlanmış, bekliyordu."
+   },
+   "shots": [
+    {
+     "id": "b11a",
+     "refs": [
+      "clara@coat"
+     ],
+     "move": "push_in",
+     "prompt": "Close on {clara@coat} on {loc}, eyes fierce."
+    }
+   ]
+  },
+  {
+   "id": "b12",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "terrace",
+   "text": "He hadn't known. I watched it land on his face, and for a moment I almost felt sorry for him.",
+   "text_i18n": {
+    "tr": "Bilmiyormuş. Yüzüne oturduğunu gördüm, bir an için neredeyse acıdım ona."
+   },
+   "shots": [
+    {
+     "id": "b12a",
+     "refs": [
+      "adrian@casual"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{adrian@casual} stands on {loc}, stunned, face pale, lips closed.",
+     "i2v": "His expression falls slowly. The camera holds still.",
+     "i2v_rank": 4
+    }
+   ]
+  },
+  {
+   "id": "b13",
+   "speaker": "adrian",
+   "kind": "dialogue",
+   "loc": "terrace",
+   "text": "What paper? She told me she would sign the hospital form and go home. That was all.",
+   "text_i18n": {
+    "tr": "Ne kâğıdı? Bana hastanenin formunu imzalayıp eve döneceğini söyledi. Hepsi bu kadardı."
+   },
+   "shots": [
+    {
+     "id": "b13a",
+     "refs": [
+      "adrian@casual"
+     ],
+     "move": "hold",
+     "prompt": "Close on {adrian@casual} on {loc}, bewildered."
+    }
+   ]
+  },
+  {
+   "id": "b14",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "terrace",
+   "text": "Then your mother lied to you too. Welcome to the rest of us, Adrian.",
+   "text_i18n": {
+    "tr": "O zaman annen sana da yalan söylemiş. Aramıza hoş geldin, Adrian."
+   },
+   "shots": [
+    {
+     "id": "b14a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{clara@coat} stands on {loc}, a bitter half smile."
+    }
+   ]
+  },
+  {
+   "id": "b15",
+   "speaker": "adrian",
+   "kind": "dialogue",
+   "loc": "terrace",
+   "text": "I didn't know, Clara. I swear to you, I didn't know about any paper.",
+   "text_i18n": {
+    "tr": "Bilmiyordum, Clara. Yemin ederim, hiçbir kâğıttan haberim yoktu."
+   },
+   "shots": [
+    {
+     "id": "b15a",
+     "refs": [
+      "adrian@casual"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{adrian@casual} stands by the balustrade of {loc}, shaken."
+    }
+   ]
+  },
+  {
+   "id": "b16",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "terrace",
+   "text": "Behind us the terrace doors opened. By now I knew the sound of those heels by heart.",
+   "text_i18n": {
+    "tr": "Arkamızda teras kapıları açıldı. O topuk seslerini artık ezbere biliyordum."
+   },
+   "shots": [
+    {
+     "id": "b16a",
+     "refs": [],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "The tall glass doors of {loc} standing open, pale curtains moving.",
+     "i2v": "The curtains billow softly in the wind. The camera holds still.",
+     "i2v_rank": 5
+    }
+   ]
+  },
+  {
+   "id": "b17",
+   "speaker": "vivienne",
+   "kind": "dialogue",
+   "loc": "terrace",
+   "text": "Since you are both here, you may as well hear it together. It saves me repeating myself.",
+   "text_i18n": {
+    "tr": "Madem ikiniz de buradasınız, birlikte duyun. Kendimi tekrarlamaktan kurtulurum."
+   },
+   "shots": [
+    {
+     "id": "b17a",
+     "refs": [
+      "vivienne"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "{vivienne} stands in the open doorway of {loc}, composed."
+    }
+   ]
+  },
+  {
+   "id": "b18",
+   "speaker": "vivienne",
+   "kind": "dialogue",
+   "loc": "terrace",
+   "text": "Tomorrow at noon, Thomas will read a document in the library. The whole family will attend.",
+   "text_i18n": {
+    "tr": "Yarın öğlen Thomas kütüphanede bir belge okuyacak. Bütün aile orada olacak."
+   },
+   "shots": [
+    {
+     "id": "b18a",
+     "refs": [
+      "vivienne"
+     ],
+     "move": "drift",
+     "prompt": "Close on {vivienne} on {loc}, pearls at her throat, eyes steady."
+    }
+   ]
+  },
+  {
+   "id": "b19",
+   "speaker": "vivienne",
+   "kind": "dialogue",
+   "loc": "terrace",
+   "text": "And after that, Nora will have no say in Leo's life. None at all. Good afternoon.",
+   "text_i18n": {
+    "tr": "Ondan sonra da Nora'nın Leo'nun hayatında hiçbir söz hakkı kalmayacak. Hiç. İyi günler."
+   },
+   "shots": [
+    {
+     "id": "b19a",
+     "refs": [
+      "vivienne"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{vivienne} stands on {loc}, calm and final."
+    },
+    {
+     "id": "b19b",
+     "refs": [
+      "clara@coat",
+      "adrian@casual"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara@coat} on the left, {adrian@casual} on the right, standing apart on {loc}, both staring ahead, lips closed.",
+     "i2v": "The wind moves their hair. Slow camera push-in.",
+     "i2v_rank": 6
+    }
+   ]
+  }
+ ]
+}

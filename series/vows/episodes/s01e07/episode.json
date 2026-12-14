@@ -1,0 +1,429 @@
+{
+ "id": "s01e07",
+ "number": 7,
+ "title": "Two Girls on a Beach",
+ "next_title": "Headlights on the Bend",
+ "youtube_i18n": {
+  "en": {
+   "line": "An old photograph of two girls on a beach, and a sister asking me to give up my wedding.",
+   "title": "My mother didn't die. She was sent away"
+  },
+  "tr": {
+   "line": "Kumsalda iki kızın eski bir fotoğrafı ve benden düğünümden vazgeçmemi isteyen bir abla.",
+   "title": "Annem ölmedi, uzağa gönderildi"
+  }
+ },
+ "opening": {"beat": "b18", "from": "start"},
+ "cover": {"loc": "coast_road", "refs": ["nora@sweater", "clara@coat"], "prompt": "{nora@sweater} holding up a faded photograph of two little girls on a beach, wind in her hair, {clara@coat} beside her with wet eyes, a cliff and grey sea behind", "hook": "Him or your sister?", "hook_i18n": {"tr": "O mu, kardeşin mi?"}},
+ "beats": [
+  {
+   "id": "b01",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "coast_road",
+   "text": "This is where they told you she died, Nora said.",
+   "text_i18n": {
+    "tr": "Sana onun burada öldüğünü söylediler, dedi Nora."
+   },
+   "shots": [
+    {
+     "id": "b01a",
+     "refs": [],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{loc} at a sharp bend above the sea, a low stone wall along the edge, no people.",
+     "i2v": "Grey waves roll far below the bend. The camera holds still.",
+     "i2v_rank": 1
+    }
+   ]
+  },
+  {
+   "id": "b02",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "coast_road",
+   "text": "A sharp bend, a low stone wall, the sea far below. Leo slept in the car behind us.",
+   "text_i18n": {
+    "tr": "Keskin bir viraj, alçak bir taş duvar, çok aşağıda deniz. Leo arkamızda, arabada uyuyordu."
+   },
+   "shots": [
+    {
+     "id": "b02a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{clara@coat} stands by the low stone wall of {loc}, seen from behind, looking down at the sea."
+    }
+   ]
+  },
+  {
+   "id": "b03",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "coast_road",
+   "text": "I was three. They told me her car went over here, in the dark. That was all anyone ever told me, and I never asked for more.",
+   "text_i18n": {
+    "tr": "Üç yaşındaydım. Arabasının karanlıkta buradan uçtuğunu söylediler. Bana anlatılan tek şey buydu ve ben hiç fazlasını sormadım."
+   },
+   "shots": [
+    {
+     "id": "b03a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara@coat} stands on {loc}, facing the camera, the sea behind her."
+    }
+   ]
+  },
+  {
+   "id": "b04",
+   "speaker": "nora",
+   "kind": "dialogue",
+   "loc": "coast_road",
+   "text": "Whatever happened on this road, Clara, she did not die here. She was sent away. I have known it for years.",
+   "text_i18n": {
+    "tr": "Bu yolda ne olduysa olsun Clara, o burada ölmedi. Uzaklara gönderildi. Bunu yıllardır biliyorum."
+   },
+   "shots": [
+    {
+     "id": "b04a",
+     "refs": [
+      "nora@sweater"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "{nora@sweater} stands by the stone wall of {loc}, facing the camera, wind in her hair."
+    }
+   ]
+  },
+  {
+   "id": "b05",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "coast_road",
+   "text": "How could you know that? You were only a child, the same as me. Who told you?",
+   "text_i18n": {
+    "tr": "Bunu nereden bilebilirsin? Sen de benim gibi küçücük bir çocuktun. Sana kim söyledi?"
+   },
+   "shots": [
+    {
+     "id": "b05a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{clara@coat} stands on {loc}, seen in profile, turning towards someone off screen."
+    }
+   ]
+  },
+  {
+   "id": "b06",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "coast_road",
+   "text": "She took an old photograph from her coat pocket and held it out to me.",
+   "text_i18n": {
+    "tr": "Paltosunun cebinden eski bir fotoğraf çıkarıp bana uzattı."
+   },
+   "shots": [
+    {
+     "id": "b06a",
+     "refs": [],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "A faded old photograph lying on the low stone wall of {loc}, grey sea behind it."
+    }
+   ]
+  },
+  {
+   "id": "b07",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "coast_road",
+   "text": "Two little girls on a beach. Matching sun hats. One of them was me.",
+   "text_i18n": {
+    "tr": "Kumsalda iki küçük kız. Aynı güneş şapkaları. Biri bendim."
+   },
+   "shots": [
+    {
+     "id": "b07a",
+     "refs": [],
+     "move": "push_in",
+     "prompt": "Close view of a faded photograph of two small girls in sun hats on a sandy beach, its corners worn.",
+     "i2v": "The light shifts gently over the faded photograph. Slow camera push-in.",
+     "i2v_rank": 2
+    }
+   ]
+  },
+  {
+   "id": "b08",
+   "speaker": "nora",
+   "kind": "dialogue",
+   "loc": "coast_road",
+   "text": "That is you, at three. The taller one is me. I was four.",
+   "text_i18n": {
+    "tr": "Bu sensin, üç yaşındasın. Uzun olan benim. Ben dört yaşındaydım."
+   },
+   "shots": [
+    {
+     "id": "b08a",
+     "refs": [
+      "nora@sweater"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "{nora@sweater} stands on {loc}, looking down with a small sad smile."
+    }
+   ]
+  },
+  {
+   "id": "b09",
+   "speaker": "nora",
+   "kind": "dialogue",
+   "loc": "coast_road",
+   "text": "It was our last summer together. After that they took me far away to strangers, and you stayed.",
+   "text_i18n": {
+    "tr": "Birlikte geçirdiğimiz son yazdı. Ondan sonra beni çok uzaklara, yabancıların yanına götürdüler. Sen kaldın."
+   },
+   "shots": [
+    {
+     "id": "b09a",
+     "refs": [
+      "nora@sweater"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{nora@sweater} stands by the stone wall of {loc}, facing the camera, eyes shining."
+    }
+   ]
+  },
+  {
+   "id": "b10",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "coast_road",
+   "text": "So she was the older one. I had a sister, and all my life I had been the little one.",
+   "text_i18n": {
+    "tr": "Demek büyük olan oydu. Bir ablam vardı ve ben bütün hayatım boyunca küçük kardeş olmuştum."
+   },
+   "shots": [
+    {
+     "id": "b10a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara@coat} stands on {loc}, looking down at something in front of her, lips closed.",
+     "i2v": "Her eyes lower and her lips tremble slightly. The camera holds still.",
+     "i2v_rank": 3
+    }
+   ]
+  },
+  {
+   "id": "b11",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "coast_road",
+   "text": "Why did nobody tell me? Why did my father never once say your name, not even at the end?",
+   "text_i18n": {
+    "tr": "Neden kimse bana söylemedi? Babam neden son gününe kadar bir kez bile adını anmadı?"
+   },
+   "shots": [
+    {
+     "id": "b11a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara@coat} stands on {loc}, facing the camera, her voice breaking."
+    }
+   ]
+  },
+  {
+   "id": "b12",
+   "speaker": "nora",
+   "kind": "dialogue",
+   "loc": "coast_road",
+   "text": "Because someone paid for that silence. Families like the Hales always pay, and they always collect.",
+   "text_i18n": {
+    "tr": "Çünkü biri o sessizlik için para ödedi. Hale'ler gibi aileler hep öder, sonra da karşılığını mutlaka alır."
+   },
+   "shots": [
+    {
+     "id": "b12a",
+     "refs": [
+      "nora@sweater"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "{nora@sweater} stands on {loc}, seen in profile, looking out to sea."
+    }
+   ]
+  },
+  {
+   "id": "b13",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "coast_road",
+   "text": "The wind pulled at her pale blue scarf. She did not look at the sea once.",
+   "text_i18n": {
+    "tr": "Rüzgâr açık mavi atkısını çekiştiriyordu. Denize bir kez bile bakmadı."
+   },
+   "shots": [
+    {
+     "id": "b13a",
+     "refs": [
+      "nora@sweater"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{nora@sweater} stands on {loc}, seen in profile, her pale blue scarf lifting in the wind, lips closed.",
+     "i2v": "Her pale blue scarf moves in the wind. The camera holds still.",
+     "i2v_rank": 4
+    }
+   ]
+  },
+  {
+   "id": "b14",
+   "speaker": "nora",
+   "kind": "dialogue",
+   "loc": "coast_road",
+   "text": "Clara, I did not come back to ruin your wedding. I came back because of Leo. Only because of him.",
+   "text_i18n": {
+    "tr": "Clara, düğününü mahvetmek için dönmedim. Leo yüzünden döndüm. Sadece onun için."
+   },
+   "shots": [
+    {
+     "id": "b14a",
+     "refs": [
+      "nora@sweater"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{nora@sweater} stands by the stone wall of {loc}, facing the camera."
+    }
+   ]
+  },
+  {
+   "id": "b15",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "coast_road",
+   "text": "What do the Hales have to do with your son?",
+   "text_i18n": {
+    "tr": "Hale'lerin senin oğlunla ne ilgisi var?"
+   },
+   "shots": [
+    {
+     "id": "b15a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara@coat} stands on {loc}, facing the camera, frowning."
+    }
+   ]
+  },
+  {
+   "id": "b16",
+   "speaker": "nora",
+   "kind": "dialogue",
+   "loc": "coast_road",
+   "text": "Enough to want him for themselves. And Vivienne always gets what she wants, sooner or later.",
+   "text_i18n": {
+    "tr": "Onu kendilerine istemelerine yetecek kadar. Vivienne de er ya da geç istediğini hep alır."
+   },
+   "shots": [
+    {
+     "id": "b16a",
+     "refs": [
+      "nora@sweater"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "{nora@sweater} stands on {loc}, facing the camera, her jaw tight."
+    }
+   ]
+  },
+  {
+   "id": "b17",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "coast_road",
+   "text": "Then she said the thing I had been afraid of since the gate.",
+   "text_i18n": {
+    "tr": "Sonra o kapıdan beri korktuğum şeyi söyledi."
+   },
+   "shots": [
+    {
+     "id": "b17a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{clara@coat} stands on {loc}, seen in profile, the grey sea behind her, lips closed."
+    }
+   ]
+  },
+  {
+   "id": "b18",
+   "speaker": "nora",
+   "kind": "dialogue",
+   "loc": "coast_road",
+   "text": "Help me keep Leo away from them. That means you never marry Adrian. Or walk away now, and forget me again.",
+   "text_i18n": {
+    "tr": "Leo'yu onlardan uzak tutmama yardım et. Bu, Adrian'la asla evlenmemen demek. Ya da şimdi git ve beni yeniden unut."
+   },
+   "shots": [
+    {
+     "id": "b18a",
+     "refs": [
+      "nora@sweater"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{nora@sweater} stands by the low wall of {loc}, facing the camera, pleading."
+    }
+   ]
+  },
+  {
+   "id": "b19",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "coast_road",
+   "text": "I could not answer. The sea waited below us, the way it had once waited for my mother.",
+   "text_i18n": {
+    "tr": "Cevap veremedim. Deniz aşağıda bekliyordu. Bir zamanlar annemi beklediği gibi."
+   },
+   "shots": [
+    {
+     "id": "b19a",
+     "refs": [
+      "clara@coat",
+      "nora@sweater"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara@coat} on the left, {nora@sweater} on the right, facing each other at the bend of {loc}, lips closed.",
+     "i2v": "The wind moves their hair as they stand still. Slow camera push-in.",
+     "i2v_rank": 5
+    }
+   ]
+  }
+ ],
+ "title_i18n": {
+  "tr": "Kumsaldaki İki Kız"
+ },
+ "next_title_i18n": {
+  "tr": "Virajdaki Farlar"
+ }
+}

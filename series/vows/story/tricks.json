@@ -1,0 +1,94 @@
+[
+ {
+  "episode": 1,
+  "cliff_type": "arrival"
+ },
+ {
+  "episode": 2,
+  "cliff_type": "reveal"
+ },
+ {
+  "episode": 3,
+  "cliff_type": "threat"
+ },
+ {
+  "episode": 4,
+  "cliff_type": "discovery"
+ },
+ {
+  "episode": 5,
+  "cliff_type": "betrayal"
+ },
+ {
+  "episode": 6,
+  "cliff_type": "question"
+ },
+ {
+  "episode": 7,
+  "cliff_type": "choice"
+ },
+ {
+  "episode": 8,
+  "cliff_type": "danger"
+ },
+ {
+  "episode": 9,
+  "cliff_type": "arrival"
+ },
+ {
+  "episode": 10,
+  "cliff_type": "reveal"
+ },
+ {
+  "episode": 11,
+  "cliff_type": "threat"
+ },
+ {
+  "episode": 12,
+  "cliff_type": "discovery"
+ },
+ {
+  "episode": 13,
+  "cliff_type": "betrayal"
+ },
+ {
+  "episode": 14,
+  "cliff_type": "question"
+ },
+ {
+  "episode": 15,
+  "cliff_type": "choice"
+ },
+ {
+  "episode": 16,
+  "cliff_type": "danger"
+ },
+ {
+  "episode": 17,
+  "cliff_type": "arrival"
+ },
+ {
+  "episode": 18,
+  "cliff_type": "reveal"
+ },
+ {
+  "episode": 19,
+  "cliff_type": "threat"
+ },
+ {
+  "episode": 20,
+  "cliff_type": "discovery"
+ },
+ {
+  "episode": 21,
+  "cliff_type": "betrayal"
+ },
+ {
+  "episode": 22,
+  "cliff_type": "question"
+ },
+ {
+  "episode": 23,
+  "cliff_type": "choice"
+ }
+]

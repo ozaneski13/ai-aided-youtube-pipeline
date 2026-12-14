@@ -1,0 +1,433 @@
+{
+ "id": "s01e14",
+ "number": 14,
+ "title": "The Missing Copy",
+ "next_title": "Mother or Child",
+ "title_i18n": {
+  "tr": "Kayıp Kopya"
+ },
+ "next_title_i18n": {
+  "tr": "Anne mi, Çocuk mu"
+ },
+ "youtube_i18n": {
+  "en": {
+   "line": "Someone took a newborn's birth certificate before his own mother could see it.",
+   "title": "Who took the baby's birth certificate?"
+  },
+  "tr": {
+   "line": "Biri, annesi daha göremeden yeni doğmuş bir bebeğin doğum belgesini almıştı.",
+   "title": "Bebeğin doğum belgesini kim aldı?"
+  }
+ },
+ "opening": {"beat": "b17", "from": "start"},
+ "cover": {"loc": "hospital", "refs": ["nora@sweater", "clara@coat"], "prompt": "{nora@sweater} holding a sleeping baby wrapped in a blanket with frightened eyes, {clara@coat} beside her, a pale green hospital corridor", "hook": "Who took it?", "hook_i18n": {"tr": "Onu kim aldı?"}},
+ "beats": [
+  {
+   "id": "b01",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "hospital",
+   "text": "The bench from the photograph was real. I sat on it and waited, without knowing for what.",
+   "text_i18n": {
+    "tr": "Fotoğraftaki bank gerçekti. Üstüne oturdum ve ne beklediğimi bilmeden bekledim."
+   },
+   "shots": [
+    {
+     "id": "b01a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara@coat} sits alone on a bench in {loc}, bright white light, lips closed.",
+     "i2v": "She lifts her eyes slowly. The camera holds still.",
+     "i2v_rank": 1
+    }
+   ]
+  },
+  {
+   "id": "b02",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "hospital",
+   "text": "This was where Adrian had stood with a newborn in his arms, three weeks before our wedding.",
+   "text_i18n": {
+    "tr": "Adrian düğünümüzden üç hafta önce kucağında yeni doğmuş bir bebekle burada durmuştu."
+   },
+   "shots": [
+    {
+     "id": "b02a",
+     "refs": [],
+     "plate": true,
+     "move": "drift",
+     "prompt": "An empty stretch of {loc} with a single bench against the wall, cold bright light."
+    }
+   ]
+  },
+  {
+   "id": "b03",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "hospital",
+   "text": "I had looked at that photograph a hundred times since my wedding day. I had never once looked at the bench.",
+   "text_i18n": {
+    "tr": "Düğün günümden beri o fotoğrafa yüz kere bakmıştım. Banka ise bir kez bile bakmamıştım."
+   },
+   "shots": [
+    {
+     "id": "b03a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara@coat} seated on the bench in {loc}, seen in profile, staring at the empty corridor, lips closed."
+    }
+   ]
+  },
+  {
+   "id": "b04",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "hospital",
+   "text": "A door opened at the end of the corridor, and Nora came out carrying Leo.",
+   "text_i18n": {
+    "tr": "Koridorun sonunda bir kapı açıldı ve Nora kucağında Leo'yla dışarı çıktı."
+   },
+   "shots": [
+    {
+     "id": "b04a",
+     "refs": [
+      "nora@sweater"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{nora@sweater} stands by a door in {loc}, a sleeping baby wrapped in a pale blanket in her arms, lips closed.",
+     "i2v": "She stops and her eyes widen. The camera holds still.",
+     "i2v_rank": 2
+    }
+   ]
+  },
+  {
+   "id": "b05",
+   "speaker": "nora",
+   "kind": "dialogue",
+   "loc": "hospital",
+   "text": "Clara? What are you doing here? Did somebody send you after me?",
+   "text_i18n": {
+    "tr": "Clara? Senin burada ne işin var? Seni peşimden biri mi gönderdi?"
+   },
+   "shots": [
+    {
+     "id": "b05a",
+     "refs": [
+      "nora@sweater"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "{nora@sweater} in {loc}, holding a sleeping baby in a pale blanket, her face anxious."
+    }
+   ]
+  },
+  {
+   "id": "b06",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "hospital",
+   "text": "Nobody sends me anywhere any more. I came to see the place where it all started.",
+   "text_i18n": {
+    "tr": "Artık beni kimse bir yere göndermiyor. Her şeyin başladığı yeri görmeye geldim."
+   },
+   "shots": [
+    {
+     "id": "b06a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{clara@coat} seated on the bench in {loc}, looking up."
+    }
+   ]
+  },
+  {
+   "id": "b07",
+   "speaker": "nora",
+   "kind": "dialogue",
+   "loc": "hospital",
+   "text": "He had his check-up. He's gaining weight. The doctor says he's perfect.",
+   "text_i18n": {
+    "tr": "Kontrolü vardı. Kilo alıyor. Doktor mükemmel olduğunu söyledi."
+   },
+   "shots": [
+    {
+     "id": "b07a",
+     "refs": [
+      "nora@sweater"
+     ],
+     "move": "push_in",
+     "prompt": "{nora@sweater} in {loc} looking down at a sleeping baby wrapped in a pale blanket."
+    }
+   ]
+  },
+  {
+   "id": "b08",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "hospital",
+   "text": "She said perfect very quietly, as if someone might overhear and take it back.",
+   "text_i18n": {
+    "tr": "Mükemmel kelimesini çok sessiz söyledi, sanki biri duyup geri alacakmış gibi."
+   },
+   "shots": [
+    {
+     "id": "b08a",
+     "refs": [
+      "nora@sweater"
+     ],
+     "move": "push_in",
+     "prompt": "{nora@sweater} close up in {loc}, eyes lowered to the baby in her arms, lips closed.",
+     "i2v": "She lowers her eyes to the baby. Slow camera push-in.",
+     "i2v_rank": 3
+    }
+   ]
+  },
+  {
+   "id": "b09",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "hospital",
+   "text": "She sat down beside me. For a moment we were only two sisters in a waiting room.",
+   "text_i18n": {
+    "tr": "Yanıma oturdu. Bir an için bekleme salonundaki iki kız kardeştik sadece."
+   },
+   "shots": [
+    {
+     "id": "b09a",
+     "refs": [
+      "clara@coat",
+      "nora@sweater"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara@coat} on the left and {nora@sweater} on the right, sitting side by side on a bench in {loc}, lips closed.",
+     "i2v": "Light flickers softly overhead. The camera holds still.",
+     "i2v_rank": 4
+    }
+   ]
+  },
+  {
+   "id": "b10",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "hospital",
+   "text": "Nora, I need to see his papers. All of them. Today, before anyone else does.",
+   "text_i18n": {
+    "tr": "Nora, onun belgelerini görmem lazım. Hepsini. Bugün, başkası görmeden."
+   },
+   "shots": [
+    {
+     "id": "b10a",
+     "refs": [
+      "clara@coat"
+     ],
+     "move": "hold",
+     "prompt": "{clara@coat} seen in profile in {loc}, turned towards someone beside her."
+    }
+   ]
+  },
+  {
+   "id": "b11",
+   "speaker": "nora",
+   "kind": "dialogue",
+   "loc": "hospital",
+   "text": "So do I. That's why I came today. I asked them for a copy of his birth certificate.",
+   "text_i18n": {
+    "tr": "Benim de. Bugün o yüzden geldim zaten. Doğum belgesinin bir kopyasını istedim."
+   },
+   "shots": [
+    {
+     "id": "b11a",
+     "refs": [
+      "nora@sweater"
+     ],
+     "move": "drift",
+     "prompt": "{nora@sweater} close up in {loc}, her voice low."
+    }
+   ]
+  },
+  {
+   "id": "b12",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "hospital",
+   "text": "And they gave it to you? Nora, look at me. Did they give it to you?",
+   "text_i18n": {
+    "tr": "Peki verdiler mi? Nora, bana bak. Sana verdiler mi?"
+   },
+   "shots": [
+    {
+     "id": "b12a",
+     "refs": [
+      "clara@coat"
+     ],
+     "move": "push_in",
+     "prompt": "{clara@coat} close up in {loc}, leaning forward."
+    }
+   ]
+  },
+  {
+   "id": "b13",
+   "speaker": "nora",
+   "kind": "dialogue",
+   "loc": "hospital",
+   "text": "No. They said they couldn't. They said there was a problem with his file, and they would not tell me what.",
+   "text_i18n": {
+    "tr": "Hayır. Veremeyiz dediler. Dosyasında bir sorun varmış, ne olduğunu da söylemediler."
+   },
+   "shots": [
+    {
+     "id": "b13a",
+     "refs": [
+      "nora@sweater"
+     ],
+     "move": "hold",
+     "prompt": "{nora@sweater} in {loc}, shaking her head slowly, the baby asleep in her arms."
+    }
+   ]
+  },
+  {
+   "id": "b14",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "hospital",
+   "text": "Her voice was steady. Her arms were not. She held Leo a little closer to her chest.",
+   "text_i18n": {
+    "tr": "Sesi sakindi. Kolları öyle değildi. Leo'yu göğsüne biraz daha yakın tuttu."
+   },
+   "shots": [
+    {
+     "id": "b14a",
+     "refs": [],
+     "move": "push_in",
+     "prompt": "A sleeping baby wrapped in a pale blanket, held close against a white coat in {loc}.",
+     "i2v": "The blanket rises gently with the baby's breathing. The camera holds still.",
+     "i2v_rank": 5
+    }
+   ]
+  },
+  {
+   "id": "b15",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "hospital",
+   "text": "What kind of problem? You're his mother. Nobody has more right to that paper than you.",
+   "text_i18n": {
+    "tr": "Ne sorunu? Sen onun annesisin. O kâğıt üzerinde senden fazla kimsenin hakkı yok."
+   },
+   "shots": [
+    {
+     "id": "b15a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{clara@coat} in {loc}, her jaw set."
+    }
+   ]
+  },
+  {
+   "id": "b16",
+   "speaker": "nora",
+   "kind": "dialogue",
+   "loc": "hospital",
+   "text": "That's what I told them. So the woman at the desk went away and looked again.",
+   "text_i18n": {
+    "tr": "Ben de onlara bunu söyledim. Bunun üzerine masadaki kadın gidip bir daha baktı."
+   },
+   "shots": [
+    {
+     "id": "b16a",
+     "refs": [
+      "nora@sweater"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{nora@sweater} in {loc}, looking down the corridor."
+    }
+   ]
+  },
+  {
+   "id": "b17",
+   "speaker": "nora",
+   "kind": "dialogue",
+   "loc": "hospital",
+   "text": "She came back and said the only copy had already been collected. Signed for and taken away.",
+   "text_i18n": {
+    "tr": "Döndü ve tek kopyanın çoktan alındığını söyledi. Biri imzasını atıp götürmüş."
+   },
+   "shots": [
+    {
+     "id": "b17a",
+     "refs": [
+      "nora@sweater"
+     ],
+     "move": "hold",
+     "prompt": "{nora@sweater} close up in {loc}, her eyes wet."
+    }
+   ]
+  },
+  {
+   "id": "b18",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "hospital",
+   "text": "Collected by whom? Who would want a baby's birth certificate before his own mother has seen it?",
+   "text_i18n": {
+    "tr": "Kim almış? Kim bir bebeğin doğum belgesini, daha annesi bile görmeden ister?"
+   },
+   "shots": [
+    {
+     "id": "b18a",
+     "refs": [
+      "clara@coat"
+     ],
+     "move": "drift",
+     "prompt": "{clara@coat} close up in {loc}, her face hard."
+    }
+   ]
+  },
+  {
+   "id": "b19",
+   "speaker": "nora",
+   "kind": "dialogue",
+   "loc": "hospital",
+   "text": "She didn't know his name. Only that he was a man in a grey suit.",
+   "text_i18n": {
+    "tr": "Adını bilmiyordu. Sadece gri takım elbiseli bir adam olduğunu söyledi."
+   },
+   "shots": [
+    {
+     "id": "b19a",
+     "refs": [
+      "nora@sweater"
+     ],
+     "move": "push_in",
+     "prompt": "{nora@sweater} in {loc}, holding the sleeping baby, lips parted."
+    },
+    {
+     "id": "b19b",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara@coat} sits very still on the bench in {loc}, staring ahead, lips closed.",
+     "i2v": "Slow camera push-in.",
+     "i2v_rank": 6
+    }
+   ]
+  }
+ ]
+}

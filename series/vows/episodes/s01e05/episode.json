@@ -1,0 +1,414 @@
+{
+ "id": "s01e05",
+ "number": 5,
+ "title": "The Postponed Vow",
+ "next_title": "His Name Is Leo",
+ "youtube_i18n": {
+  "en": {
+   "line": "She stopped her own wedding. Then she watched the groom walk away with another woman.",
+   "title": "I stopped my own wedding"
+  },
+  "tr": {
+   "line": "Kendi düğününü durdurdu. Sonra damadın başka bir kadınla çekip gidişini izledi.",
+   "title": "Kendi düğünümü durdurdum"
+  }
+ },
+ "opening": {"beat": "b09", "from": "end"},
+ "cover": {"loc": "terrace", "refs": ["clara"], "prompt": "{clara} in her wedding dress alone on {loc}, tears on her cheeks, the wind in her veil, seated guests blurred far behind her", "hook": "No wedding today", "hook_i18n": {"tr": "Bugün düğün yok"}},
+ "beats": [
+  {
+   "id": "b01",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "terrace",
+   "text": "I had practised the word yes for a whole year. In the car, in the bath, even in my sleep.",
+   "text_i18n": {
+    "tr": "Evet kelimesini koca bir yıl boyunca çalışmıştım. Arabada, banyoda, hatta uykumda bile."
+   },
+   "shots": [
+    {
+     "id": "b01a",
+     "refs": [
+      "clara"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara} stands at the top of the steps of {loc} with the sea behind her, her veil lifting in the wind, lips closed.",
+     "i2v": "Her veil lifts in the sea wind. Slow camera push-in.",
+     "i2v_rank": 1
+    }
+   ]
+  },
+  {
+   "id": "b02",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "terrace",
+   "text": "The terrace was full. White chairs, white roses, and a hundred faces turning to look at me.",
+   "text_i18n": {
+    "tr": "Teras doluydu. Beyaz sandalyeler, beyaz güller ve bana dönen yüzlerce yüz."
+   },
+   "shots": [
+    {
+     "id": "b02a",
+     "refs": [],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "Rows of white chairs with seated wedding guests seen from behind on {loc}, white roses along the aisle, the sea beyond.",
+     "i2v": "Rose petals tremble in the breeze. The camera holds still.",
+     "i2v_rank": 2
+    }
+   ]
+  },
+  {
+   "id": "b03",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "terrace",
+   "text": "Adrian stood under the arch of roses. He looked at me the way a man waits for a verdict.",
+   "text_i18n": {
+    "tr": "Adrian gül kemerinin altında duruyordu. Bana, kararını bekleyen bir sanık gibi bakıyordu."
+   },
+   "shots": [
+    {
+     "id": "b03a",
+     "refs": [
+      "adrian"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{adrian} stands straight under an arch of white roses on {loc}, lips closed.",
+     "i2v": "He swallows, his eyes fixed ahead. The camera holds still.",
+     "i2v_rank": 3
+    }
+   ]
+  },
+  {
+   "id": "b04",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "terrace",
+   "text": "Vivienne sat in the front row, perfectly still, as if she had already paid for the ending.",
+   "text_i18n": {
+    "tr": "Vivienne ön sırada kıpırdamadan oturuyordu; sanki bu sonun parasını çoktan ödemişti."
+   },
+   "shots": [
+    {
+     "id": "b04a",
+     "refs": [
+      "vivienne"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{vivienne} sits upright in the front row on {loc}, pearls at her throat, lips closed."
+    }
+   ]
+  },
+  {
+   "id": "b05",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "terrace",
+   "text": "And at the very back, by the hedge, stood a woman in a white coat who had not been invited.",
+   "text_i18n": {
+    "tr": "En arkada da, çitin yanında, davet edilmemiş beyaz paltolu bir kadın duruyordu."
+   },
+   "shots": [
+    {
+     "id": "b05a",
+     "refs": [
+      "nora"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{nora} stands alone by a tall hedge at the far edge of {loc}, lips closed."
+    }
+   ]
+  },
+  {
+   "id": "b06",
+   "speaker": "adrian",
+   "kind": "dialogue",
+   "loc": "terrace",
+   "text": "Clara. Whatever you decide, I will not stop you. I only ask you not to hate me for it.",
+   "text_i18n": {
+    "tr": "Clara. Ne karar verirsen ver, seni durdurmayacağım. Tek istediğim, bunun için benden nefret etmemen."
+   },
+   "shots": [
+    {
+     "id": "b06a",
+     "refs": [
+      "clara",
+      "adrian"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "{clara} on the left and {adrian} on the right facing each other under the rose arch on {loc}, {clara} lips closed."
+    }
+   ]
+  },
+  {
+   "id": "b07",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "terrace",
+   "text": "I do not hate you, Adrian. I just do not know you yet. And I will not marry a stranger.",
+   "text_i18n": {
+    "tr": "Senden nefret etmiyorum, Adrian. Sadece seni henüz tanımıyorum. Ve bir yabancıyla evlenmeyeceğim."
+   },
+   "shots": [
+    {
+     "id": "b07a",
+     "refs": [
+      "clara"
+     ],
+     "move": "drift",
+     "prompt": "Close-up of {clara} on {loc}, her eyes wet but steady."
+    }
+   ]
+  },
+  {
+   "id": "b08",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "terrace",
+   "text": "Then I turned around. To the chairs, the roses, the hundred faces. To Vivienne.",
+   "text_i18n": {
+    "tr": "Sonra arkamı döndüm. Sandalyelere, güllere, o yüzlerce yüze. Vivienne'e."
+   },
+   "shots": [
+    {
+     "id": "b08a",
+     "refs": [
+      "clara"
+     ],
+     "move": "push_in",
+     "prompt": "Close-up of {clara} on {loc}, the rose arch behind her, lips closed.",
+     "i2v": "She draws a slow breath, her chin lifting. Slow camera push-in.",
+     "i2v_rank": 4
+    }
+   ]
+  },
+  {
+   "id": "b09",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "terrace",
+   "text": "Thank you all for coming. I am so sorry. Today's wedding is postponed.",
+   "text_i18n": {
+    "tr": "Hepiniz geldiğiniz için teşekkür ederim. Çok özür dilerim. Bugünkü düğün ertelendi."
+   },
+   "shots": [
+    {
+     "id": "b09a",
+     "refs": [
+      "clara"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara} stands under the rose arch on {loc}, facing the guests, the sea behind her."
+    }
+   ]
+  },
+  {
+   "id": "b10",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "terrace",
+   "text": "Adrian did not argue. He lowered his head, as if he had known this moment was coming.",
+   "text_i18n": {
+    "tr": "Adrian itiraz etmedi. Başını eğdi; sanki bu anın geleceğini biliyormuş gibi."
+   },
+   "shots": [
+    {
+     "id": "b10a",
+     "refs": [
+      "adrian"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "{adrian} under the rose arch on {loc}, head lowered, lips closed."
+    }
+   ]
+  },
+  {
+   "id": "b11",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "terrace",
+   "text": "Vivienne rose from her chair. And she smiled. Not at me. At the guests.",
+   "text_i18n": {
+    "tr": "Vivienne sandalyesinden kalktı. Ve gülümsedi. Bana değil. Konuklara."
+   },
+   "shots": [
+    {
+     "id": "b11a",
+     "refs": [
+      "vivienne"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{vivienne} standing in the front row on {loc}, a practised smile, lips closed.",
+     "i2v": "A practised smile spreads slowly across her face. The camera holds still.",
+     "i2v_rank": 5
+    }
+   ]
+  },
+  {
+   "id": "b12",
+   "speaker": "vivienne",
+   "kind": "dialogue",
+   "loc": "terrace",
+   "text": "In this family, we do not cancel. We postpone. There is a great difference, Clara, and you will learn it.",
+   "text_i18n": {
+    "tr": "Bu ailede iptal etmeyiz. Erteleriz. Arada büyük fark var, Clara. Bunu öğreneceksin."
+   },
+   "shots": [
+    {
+     "id": "b12a",
+     "refs": [
+      "vivienne",
+      "clara"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{vivienne} on the left and {clara} on the right on {loc}, facing each other, {clara} lips closed."
+    }
+   ]
+  },
+  {
+   "id": "b13",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "terrace",
+   "text": "Then let me learn it somewhere else. Not here, and not today.",
+   "text_i18n": {
+    "tr": "O zaman bunu başka bir yerde öğreneyim. Burada değil, bugün değil."
+   },
+   "shots": [
+    {
+     "id": "b13a",
+     "refs": [
+      "clara"
+     ],
+     "move": "push_in",
+     "prompt": "Close-up of {clara} on {loc}, her voice quiet, her eyes hard."
+    }
+   ]
+  },
+  {
+   "id": "b14",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "terrace",
+   "text": "I took off my veil. It was the only thing on that terrace that truly belonged to me.",
+   "text_i18n": {
+    "tr": "Duvağımı çıkardım. O terasta gerçekten bana ait olan tek şey oydu."
+   },
+   "shots": [
+    {
+     "id": "b14a",
+     "refs": [],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "A white lace veil lying across a stone balustrade on {loc}, the sea beyond.",
+     "i2v": "The lace of the veil flutters in the wind. Slow camera push-in.",
+     "i2v_rank": 6
+    }
+   ]
+  },
+  {
+   "id": "b15",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "chapel_gate",
+   "text": "When I looked back, he was already halfway down the drive. And he was not alone.",
+   "text_i18n": {
+    "tr": "Arkama baktığımda, çoktan yolun yarısına gelmişti. Ve yalnız değildi."
+   },
+   "shots": [
+    {
+     "id": "b15a",
+     "refs": [
+      "adrian",
+      "nora"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "{adrian} on the left and {nora} on the right, seen from behind on the long gravel drive leading to {loc}."
+    }
+   ]
+  },
+  {
+   "id": "b16",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "chapel_gate",
+   "text": "Nora walked beside him in her white coat. He held the chapel gate open for her, the way he used to for me.",
+   "text_i18n": {
+    "tr": "Nora beyaz paltosuyla yanında yürüyordu. Şapelin kapısını ona açık tuttu; eskiden bana tuttuğu gibi."
+   },
+   "shots": [
+    {
+     "id": "b16a",
+     "refs": [
+      "adrian",
+      "nora"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{adrian} on the left and {nora} on the right, seen from behind, standing at the open iron {loc}.",
+     "i2v": "Her pale blue scarf lifts in the wind. The camera holds still.",
+     "i2v_rank": 7
+    }
+   ]
+  },
+  {
+   "id": "b17",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "chapel_gate",
+   "text": "He did not look back. Not once. Not at the terrace, not at the roses, not at me.",
+   "text_i18n": {
+    "tr": "Arkasına bakmadı. Bir kez bile. Ne terasa, ne güllere, ne de bana."
+   },
+   "shots": [
+    {
+     "id": "b17a",
+     "refs": [],
+     "plate": true,
+     "move": "drift",
+     "prompt": "The empty open iron {loc} at the end of the drive, white flowers tied to its bars."
+    }
+   ]
+  },
+  {
+   "id": "b18",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "terrace",
+   "text": "An hour earlier, I would have been his wife. Now I was the woman he walked away from.",
+   "text_i18n": {
+    "tr": "Bir saat önce onun karısı olacaktım. Şimdi ise arkasında bıraktığı kadındım."
+   },
+   "shots": [
+    {
+     "id": "b18a",
+     "refs": [
+      "clara"
+     ],
+     "move": "push_in",
+     "prompt": "Close-up of {clara} on {loc}, the sea behind her, lips closed.",
+     "i2v": "A tear gathers as she stares toward the drive. Slow camera push-in.",
+     "i2v_rank": 8
+    }
+   ]
+  }
+ ],
+ "title_i18n": {
+  "tr": "Ertelenen Yemin"
+ },
+ "next_title_i18n": {
+  "tr": "Onun Adı Leo"
+ }
+}

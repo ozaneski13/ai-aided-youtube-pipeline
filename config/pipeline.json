@@ -1,0 +1,26 @@
+{
+  "comfy": {"reserve_vram_gb": 1.5},
+  "klein": {
+    "width": 704,
+    "height": 1280,
+    "shot_width": 1248,
+    "shot_height": 2208,
+    "steps": 4,
+    "unet": "flux-2-klein-4b.safetensors",
+    "weight_dtype": "fp8_e4m3fn",
+    "text_encoder": "qwen_3_4b_fp4_flux2.safetensors",
+    "vae": "flux2-vae.safetensors",
+    "ref_megapixels": 1.0
+  },
+  "wan": {
+    "width": 704,
+    "height": 1280,
+    "frames": 97,
+    "steps": 20,
+    "cfg": 5.0,
+    "shift": 8.0,
+    "max_clips": 8
+  },
+  "render": {"clip_upscale": "esrgan"},
+  "visual": {"model": "models/vlm/Qwen3.5-4B", "rounds": 3}
+}

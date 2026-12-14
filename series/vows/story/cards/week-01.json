@@ -1,0 +1,324 @@
+{
+ "week": 1,
+ "cards": [
+  {
+   "episode": 3,
+   "day": 1,
+   "thread": "A",
+   "title": {
+    "en": "Not Yet",
+    "tr": "Daha Değil"
+   },
+   "event": "In the corridor Clara asks Adrian straight out whether the baby is his; Adrian only says 'not yet', and Nora begs him to tell her sister the truth, but he refuses.",
+   "hook": "Is he yours? I asked it with my veil still on.",
+   "cliff": "Vivienne appears at the end of the corridor: the guests are seated, and if Clara is not at the altar in ten minutes she will never hear another word about her mother.",
+   "cliff_type": "threat",
+   "reveals": [],
+   "turning_point": false
+  },
+  {
+   "episode": 4,
+   "day": 1,
+   "thread": "C",
+   "title": {
+    "en": "The Red Seal",
+    "tr": "Kırmızı Mühür"
+   },
+   "event": "In the library under Richard's portrait Clara asks Vivienne for one true thing before the wedding; Vivienne refuses to pay before the goods are delivered, and Clara sees her lock a document with a red seal inside Richard's desk.",
+   "hook": "In this family, Vivienne said, we do not pay in advance.",
+   "cliff": "Vivienne slips the desk key into her pocket and says some papers are opened only at weddings or funerals; Clara realises the sealed document has something to do with her.",
+   "cliff_type": "discovery",
+   "reveals": [],
+   "turning_point": false
+  },
+  {
+   "episode": 5,
+   "day": 1,
+   "thread": "A",
+   "title": {
+    "en": "The Postponed Vow",
+    "tr": "Ertelenen Yemin"
+   },
+   "event": "On the stone terrace, in front of the Hale family and the seated guests, Clara announces that the wedding is postponed; Adrian does not argue, and Vivienne keeps smiling for the guests.",
+   "hook": "I had practised the word yes for a year. I said something else.",
+   "cliff": "Looking back from the terrace, Clara sees Adrian leave through the chapel gate with Nora, without a single glance at her.",
+   "cliff_type": "betrayal",
+   "reveals": [],
+   "turning_point": true
+  },
+  {
+   "episode": 6,
+   "day": 2,
+   "thread": "B",
+   "title": {
+    "en": "His Name Is Leo",
+    "tr": "Onun Adı Leo"
+   },
+   "event": "Next morning Clara drives to Nora's seaside cottage; Nora shows her a three-week-old baby asleep in a crib and says he is her son, Leo.",
+   "hook": "I had not slept. My wedding dress was still hanging on my door.",
+   "cliff": "Nora admits that the first person to hold Leo was not her but Adrian, and will not say why.",
+   "cliff_type": "question",
+   "reveals": [
+    "S01"
+   ],
+   "turning_point": false
+  },
+  {
+   "episode": 7,
+   "day": 2,
+   "thread": "C",
+   "title": {
+    "en": "Two Girls on a Beach",
+    "tr": "Kumsaldaki İki Kız"
+   },
+   "event": "Nora takes Clara to the bend on the coast road where their mother supposedly died and shows her an old photograph of two little girls on a beach: Nora at four, Clara at three, the summer they were separated. Nora is the older sister.",
+   "hook": "This is where they told you she died, Nora said.",
+   "cliff": "Nora asks Clara to choose: help her keep Leo away from the Hales, which means never marrying Adrian, or walk away now.",
+   "cliff_type": "choice",
+   "reveals": [
+    "S02"
+   ],
+   "turning_point": false
+  },
+  {
+   "episode": 8,
+   "day": 2,
+   "thread": "A",
+   "title": {
+    "en": "Headlights on the Bend",
+    "tr": "Virajdaki Farlar"
+   },
+   "event": "Adrian finds Clara on the coast road and admits he drove Nora to the hospital the night Leo was born and stayed two days because nobody else would; he will not say more, and Clara gives him one week to tell her everything or have the ring back.",
+   "hook": "He came alone, without his tie, as if the wedding had never happened.",
+   "cliff": "Driving home in the dark, Clara sees headlights following too close, right at the bend where her mother's car went over.",
+   "cliff_type": "danger",
+   "reveals": [],
+   "turning_point": false
+  },
+  {
+   "episode": 9,
+   "day": 3,
+   "thread": "D",
+   "title": {
+    "en": "The Lawyer's Silence",
+    "tr": "Avukatın Sessizliği"
+   },
+   "event": "The car on the bend was Thomas Reed's; next morning in his office he tells Clara he cannot speak about her mother, but that Richard Hale left papers which concern her and which he is not yet permitted to open.",
+   "hook": "The headlights that frightened me belonged to a man with a briefcase.",
+   "cliff": "The office door opens without a knock and Vivienne walks in, in her navy suit.",
+   "cliff_type": "arrival",
+   "reveals": [],
+   "turning_point": false
+  },
+  {
+   "episode": 10,
+   "day": 3,
+   "thread": "B",
+   "title": {
+    "en": "A Hale Is Raised Here",
+    "tr": "Bir Hale Burada Büyür"
+   },
+   "event": "Vivienne does not pretend to be surprised; she has asked Thomas to draw up papers so the family can 'provide for' Nora's child, and she offers Clara her flat paid for life if she comes back to the wedding.",
+   "hook": "Vivienne sat down as if the office were hers. Perhaps it was.",
+   "cliff": "Vivienne says calmly that the child belongs in her family, and that her family will have him.",
+   "cliff_type": "reveal",
+   "reveals": [],
+   "turning_point": false
+  },
+  {
+   "episode": 11,
+   "day": 3,
+   "thread": "B",
+   "title": {
+    "en": "Sold This Morning",
+    "tr": "Bu Sabah Satıldı"
+   },
+   "event": "Clara warns Nora at the cottage; Nora is frightened but stubborn and says she was sent away once as a child and will not run again.",
+   "hook": "Nora was folding tiny clothes when I told her.",
+   "cliff": "Nora shows Clara a letter from her landlord: the cottage was sold that morning, and the buyer is Vivienne Hale.",
+   "cliff_type": "threat",
+   "reveals": [],
+   "turning_point": false
+  },
+  {
+   "episode": 12,
+   "day": 4,
+   "thread": "C",
+   "title": {
+    "en": "The Pearls",
+    "tr": "İnciler"
+   },
+   "event": "Clara returns her wedding dress to the mansion while Vivienne is out and slips into the library to search Richard's desk for anything about her mother; the sealed document is gone.",
+   "hook": "I told myself I was only returning a dress.",
+   "cliff": "At the back of the drawer Clara finds a photograph of her young mother on the stone terrace, wearing the same pearls Vivienne wears every day.",
+   "cliff_type": "discovery",
+   "reveals": [],
+   "turning_point": false
+  },
+  {
+   "episode": 13,
+   "day": 4,
+   "thread": "A",
+   "title": {
+    "en": "Not Until She Is Safe",
+    "tr": "O Güvende Olana Kadar"
+   },
+   "event": "Adrian catches Clara in the portrait corridor; he does not know where the pearls came from, and for a moment they almost find each other again.",
+   "hook": "He did not ask what I was doing in his father's desk.",
+   "cliff": "Walking away, Clara hears Adrian on the phone to Thomas: she must not see the certificate, not until Nora is safe.",
+   "cliff_type": "betrayal",
+   "reveals": [],
+   "turning_point": false
+  },
+  {
+   "episode": 14,
+   "day": 4,
+   "thread": "B",
+   "title": {
+    "en": "The Missing Copy",
+    "tr": "Kayıp Kopya"
+   },
+   "event": "Clara goes to the hospital maternity corridor from the photograph and finds Nora there with Leo asleep in a blanket after a check-up; Nora asked for a copy of Leo's papers and was refused.",
+   "hook": "The bench from the photograph was real. I sat on it.",
+   "cliff": "Nora says the hospital told her someone already collected the only copy, signed for by a man in a grey suit.",
+   "cliff_type": "question",
+   "reveals": [],
+   "turning_point": false
+  },
+  {
+   "episode": 15,
+   "day": 5,
+   "thread": "D",
+   "title": {
+    "en": "Mother or Child",
+    "tr": "Anne mi, Çocuk mu"
+   },
+   "event": "Clara confronts Thomas in his office; he admits he collected Leo's papers on Vivienne's instruction and that they are locked in the library safe.",
+   "hook": "A man in a grey suit, Nora had said. I knew only one.",
+   "cliff": "Thomas says he can help Clara or Mrs Hale, never both, and that she must decide what she wants first: her mother, or the child's papers.",
+   "cliff_type": "choice",
+   "reveals": [],
+   "turning_point": false
+  },
+  {
+   "episode": 16,
+   "day": 5,
+   "thread": "C",
+   "title": {
+    "en": "The Fever",
+    "tr": "Ateş"
+   },
+   "event": "Nora and Leo stay the night in Clara's flat after the cottage sale; the sisters share what little they remember of their mother, and Clara recalls a song she thought she had made up.",
+   "hook": "My flat had never held three people before.",
+   "cliff": "Near midnight Leo is burning hot and will not wake for his feed, and Nora grabs her coat for the hospital.",
+   "cliff_type": "danger",
+   "reveals": [],
+   "turning_point": false
+  },
+  {
+   "episode": 17,
+   "day": 5,
+   "thread": "B",
+   "title": {
+    "en": "Midnight Visitor",
+    "tr": "Gece Yarısı Gelen"
+   },
+   "event": "In the hospital corridor the sisters wait while Leo is examined; Adrian arrives because Nora called him, not Clara, and the fever breaks before morning.",
+   "hook": "Hospitals at night are too bright for bad news.",
+   "cliff": "At midnight Vivienne walks down the hospital corridor in black and pearls; somebody told her.",
+   "cliff_type": "arrival",
+   "reveals": [],
+   "turning_point": false
+  },
+  {
+   "episode": 18,
+   "day": 6,
+   "thread": "B",
+   "title": {
+    "en": "Who Called Her",
+    "tr": "Onu Kim Aradı"
+   },
+   "event": "At dawn Vivienne tells Nora that a child who ends up in hospital at night needs a proper home, and that a paper is ready; Nora refuses and Clara stands beside her.",
+   "hook": "Vivienne had not slept either. She simply did not show it.",
+   "cliff": "Asked how she knew about Leo's fever, Vivienne says that Adrian telephoned her himself.",
+   "cliff_type": "reveal",
+   "reveals": [],
+   "turning_point": false
+  },
+  {
+   "episode": 19,
+   "day": 6,
+   "thread": "A",
+   "title": {
+    "en": "Noon Tomorrow",
+    "tr": "Yarın Öğlen"
+   },
+   "event": "On the stone terrace Clara confronts Adrian; he says he called his mother only because the hospital needed the family's signature for Leo, and that he did it to protect him.",
+   "hook": "I asked him whose side he was on. He said Leo's.",
+   "cliff": "Vivienne steps onto the terrace and announces that tomorrow at noon Thomas will read a document in the library, and after that Nora will have no say in Leo's life.",
+   "cliff_type": "threat",
+   "reveals": [],
+   "turning_point": false
+  },
+  {
+   "episode": 20,
+   "day": 6,
+   "thread": "D",
+   "title": {
+    "en": "Her Signature",
+    "tr": "Onun İmzası"
+   },
+   "event": "That night Clara finds Thomas alone in the library preparing for the reading; uneasy, he lets her see the paper Vivienne wants read, but not the rest of the safe.",
+   "hook": "The library lamp was on. Thomas had not gone home.",
+   "cliff": "At the bottom of Vivienne's paper Clara sees Nora's signature, already there.",
+   "cliff_type": "discovery",
+   "reveals": [],
+   "turning_point": false
+  },
+  {
+   "episode": 21,
+   "day": 7,
+   "thread": "B",
+   "title": {
+    "en": "The Car at Dawn",
+    "tr": "Şafaktaki Araba"
+   },
+   "event": "At dawn Clara sees Vivienne's car leave her street and finds Nora packing; Nora admits she signed, because Vivienne promised her a house far away and peace with Leo.",
+   "hook": "From my window I watched a black car turn the corner.",
+   "cliff": "The price, Nora says, is that she never sees Clara again, and she has already said yes.",
+   "cliff_type": "betrayal",
+   "reveals": [],
+   "turning_point": false
+  },
+  {
+   "episode": 22,
+   "day": 7,
+   "thread": "C",
+   "title": {
+    "en": "White Lilies",
+    "tr": "Beyaz Zambaklar"
+   },
+   "event": "On her way to the mansion Clara stops at the bend on the coast road; Adrian finds her there and, for once, they talk without lies, though he still says 'not yet'.",
+   "hook": "I stopped where my mother was supposed to have died. I do not know why.",
+   "cliff": "Clara notices fresh white lilies tied to the railing, and Adrian goes pale because he recognises them.",
+   "cliff_type": "question",
+   "reveals": [],
+   "turning_point": false
+  },
+  {
+   "episode": 23,
+   "day": 7,
+   "thread": "A",
+   "title": {
+    "en": "Next Saturday",
+    "tr": "Gelecek Cumartesi"
+   },
+   "event": "At noon the family gathers in the library; Thomas stands ready to read the paper Nora signed, and Nora, pale, will not meet Clara's eyes.",
+   "hook": "Everyone in that room had signed something. Except me.",
+   "cliff": "Vivienne offers to tear the paper up if Clara marries Adrian next Saturday on the same terrace, and every face in the library turns to Clara.",
+   "cliff_type": "choice",
+   "reveals": [],
+   "turning_point": false
+  }
+ ]
+}

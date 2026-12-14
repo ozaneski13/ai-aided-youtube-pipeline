@@ -1,0 +1,415 @@
+{
+ "id": "s01e03",
+ "number": 3,
+ "title": "Not Yet",
+ "next_title": "The Red Seal",
+ "youtube_i18n": {
+  "en": {
+   "line": "Ten minutes before her vows, the bride asks one question, and nobody will answer it.",
+   "title": "He won't say if the baby is his"
+  },
+  "tr": {
+   "line": "Nikâha on dakika kala gelin tek bir soru soruyor ve kimse cevap vermiyor.",
+   "title": "Bebek onun mu, söylemiyor"
+  }
+ },
+ "opening": {"beat": "b17", "from": "start"},
+ "cover": {"loc": "corridor", "refs": ["vivienne", "clara"], "prompt": "{vivienne} leaning close to {clara} with cold eyes and one finger raised, {clara} pale in her wedding dress, gilded portraits blurred behind", "hook": "Ten minutes", "hook_i18n": {"tr": "On dakika"}},
+ "beats": [
+  {
+   "id": "b01",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "corridor",
+   "text": "Is he yours? I asked it with my veil still on, standing in a corridor full of his ancestors.",
+   "text_i18n": {
+    "tr": "O senin mi? Bunu duvağım hâlâ başımdayken, onun atalarının portreleriyle dolu bir koridorda sordum."
+   },
+   "shots": [
+    {
+     "id": "b01a",
+     "refs": [
+      "clara"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara} stands in {loc} between rows of gilded portraits, her veil resting on her shoulders, lips closed.",
+     "i2v": "Her veil stirs gently as she draws a breath. Slow camera push-in.",
+     "i2v_rank": 1
+    }
+   ]
+  },
+  {
+   "id": "b02",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "corridor",
+   "text": "A yes or a no, Adrian. That is all I want from you. One honest word before I walk to that altar.",
+   "text_i18n": {
+    "tr": "Evet ya da hayır, Adrian. Senden tek istediğim bu. Nikâha yürümeden önce tek bir dürüst kelime."
+   },
+   "shots": [
+    {
+     "id": "b02a",
+     "refs": [
+      "clara",
+      "adrian"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{clara} on the left and {adrian} on the right stand facing each other in {loc}, {adrian} lips closed."
+    }
+   ]
+  },
+  {
+   "id": "b03",
+   "speaker": "adrian",
+   "kind": "dialogue",
+   "loc": "corridor",
+   "text": "Clara, please. Not yet. Not today, of all days. I am begging you to trust me a little longer.",
+   "text_i18n": {
+    "tr": "Clara, lütfen. Daha değil. Hele bugün hiç değil. Bana biraz daha güvenmen için yalvarıyorum."
+   },
+   "shots": [
+    {
+     "id": "b03a",
+     "refs": [
+      "adrian"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{adrian} in his navy suit in {loc}, his face tight with strain.",
+     "i2v": "He lowers his eyes for a moment, then looks up again. The camera holds still.",
+     "i2v_rank": 2
+    }
+   ]
+  },
+  {
+   "id": "b04",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "corridor",
+   "text": "Not yet. He had said those two words so often that month that I had stopped hearing them.",
+   "text_i18n": {
+    "tr": "Daha değil. O ay bu iki kelimeyi o kadar sık söylemişti ki artık duymaz olmuştum."
+   },
+   "shots": [
+    {
+     "id": "b04a",
+     "refs": [
+      "clara"
+     ],
+     "move": "push_in",
+     "prompt": "Close-up of {clara} in {loc}, eyes lowered, lips closed."
+    }
+   ]
+  },
+  {
+   "id": "b05",
+   "speaker": "nora",
+   "kind": "dialogue",
+   "loc": "corridor",
+   "text": "Tell her, Adrian. She deserves to hear it from you, not from a stranger's envelope.",
+   "text_i18n": {
+    "tr": "Söyle ona, Adrian. Bunu bir yabancının zarfından değil, senden duymayı hak ediyor."
+   },
+   "shots": [
+    {
+     "id": "b05a",
+     "refs": [
+      "nora"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{nora} stands a few steps away in {loc}, her pale blue scarf loose at her throat.",
+     "i2v": "Her scarf moves slightly as she breathes. The camera holds still.",
+     "i2v_rank": 3
+    }
+   ]
+  },
+  {
+   "id": "b06",
+   "speaker": "adrian",
+   "kind": "dialogue",
+   "loc": "corridor",
+   "text": "Nora, you gave me your word. You promised you would stay away until I was ready.",
+   "text_i18n": {
+    "tr": "Nora, bana söz vermiştin. Ben hazır olana kadar uzak duracaktın."
+   },
+   "shots": [
+    {
+     "id": "b06a",
+     "refs": [
+      "adrian"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "{adrian} in {loc}, seen in profile, looking to the side."
+    }
+   ]
+  },
+  {
+   "id": "b07",
+   "speaker": "nora",
+   "kind": "dialogue",
+   "loc": "corridor",
+   "text": "I did stay away. For three weeks. Then I saw the white flowers tied to the chapel gate.",
+   "text_i18n": {
+    "tr": "Uzak durdum. Tam üç hafta. Sonra şapelin kapısına bağlanmış beyaz çiçekleri gördüm."
+   },
+   "shots": [
+    {
+     "id": "b07a",
+     "refs": [
+      "nora"
+     ],
+     "move": "drift",
+     "prompt": "Close-up of {nora} in {loc}, her eyes shining."
+    }
+   ]
+  },
+  {
+   "id": "b08",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "corridor",
+   "text": "They spoke like two people who had carried something heavy together. Something nobody had ever told me.",
+   "text_i18n": {
+    "tr": "Birlikte ağır bir yük taşımış iki insan gibi konuşuyorlardı. Kimsenin bana anlatmadığı bir yük."
+   },
+   "shots": [
+    {
+     "id": "b08a",
+     "refs": [
+      "adrian",
+      "nora"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{adrian} on the left and {nora} on the right in {loc}, facing each other, both lips closed.",
+     "i2v": "Light from the tall windows shifts across the corridor. Slow camera push-in.",
+     "i2v_rank": 4
+    }
+   ]
+  },
+  {
+   "id": "b09",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "corridor",
+   "text": "Then say just one thing more. Are you the father of the baby in that photograph?",
+   "text_i18n": {
+    "tr": "O zaman bir şey daha söyle. O fotoğraftaki bebeğin babası sen misin?"
+   },
+   "shots": [
+    {
+     "id": "b09a",
+     "seed": 540145759,
+     "refs": [],
+     "move": "push_in",
+     "prompt": "Close-up from above of a small printed photograph lying flat on a polished wooden side table in {loc}; the photograph shows only a sleeping newborn wrapped in a white blanket. No people in the room."
+    }
+   ]
+  },
+  {
+   "id": "b10",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "corridor",
+   "text": "He did not answer. He looked at Nora instead, as if the answer belonged to her and not to him.",
+   "text_i18n": {
+    "tr": "Cevap vermedi. Onun yerine Nora'ya baktı; sanki cevap ona değil, Nora'ya aitti."
+   },
+   "shots": [
+    {
+     "id": "b10a",
+     "refs": [
+      "adrian"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "{adrian} seen in profile in {loc}, looking to the side, lips closed."
+    }
+   ]
+  },
+  {
+   "id": "b11",
+   "speaker": "nora",
+   "kind": "dialogue",
+   "loc": "corridor",
+   "text": "It is not mine to tell, Clara. I am sorry. I came here for you, not for his secret.",
+   "text_i18n": {
+    "tr": "Bunu söylemek bana düşmez, Clara. Özür dilerim. Buraya onun sırrı için değil, senin için geldim."
+   },
+   "shots": [
+    {
+     "id": "b11a",
+     "refs": [
+      "nora"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{nora} in {loc}, her face pale and pleading."
+    }
+   ]
+  },
+  {
+   "id": "b12",
+   "speaker": "adrian",
+   "kind": "dialogue",
+   "loc": "corridor",
+   "text": "I made a promise to someone who can no longer release me from it. I cannot break it today.",
+   "text_i18n": {
+    "tr": "Artık beni o sözden kurtaramayacak birine söz verdim. Bugün o sözü bozamam."
+   },
+   "shots": [
+    {
+     "id": "b12a",
+     "refs": [
+      "adrian"
+     ],
+     "move": "push_in",
+     "prompt": "Close-up of {adrian} in {loc}, his eyes dark with something he will not say."
+    }
+   ]
+  },
+  {
+   "id": "b13",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "corridor",
+   "text": "And the promise you were going to make to me? At the altar, in front of everyone, in one hour?",
+   "text_i18n": {
+    "tr": "Peki bana vereceğin söz? Bir saat sonra, herkesin önünde, nikâhta?"
+   },
+   "shots": [
+    {
+     "id": "b13a",
+     "refs": [
+      "clara",
+      "adrian"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "{clara} on the left and {adrian} on the right in {loc}, facing each other, {adrian} lips closed."
+    }
+   ]
+  },
+  {
+   "id": "b14",
+   "speaker": "adrian",
+   "kind": "dialogue",
+   "loc": "corridor",
+   "text": "I meant every word of it. I still do. Nothing in that envelope changes how I love you.",
+   "text_i18n": {
+    "tr": "Her kelimesinde ciddiydim. Hâlâ da öyleyim. O zarftaki hiçbir şey seni sevmemi değiştirmiyor."
+   },
+   "shots": [
+    {
+     "id": "b14a",
+     "refs": [
+      "adrian"
+     ],
+     "move": "push_in",
+     "prompt": "Close-up of {adrian} in {loc}, his eyes glistening.",
+     "i2v": "His eyes glisten as he holds her gaze. The camera holds still.",
+     "i2v_rank": 5
+    }
+   ]
+  },
+  {
+   "id": "b15",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "corridor",
+   "text": "Then I heard heels on the marble. Slow, even steps. Steps that had never needed to hurry.",
+   "text_i18n": {
+    "tr": "Sonra mermerde topuk sesleri duydum. Yavaş, düzenli adımlar. Hiç acele etmesi gerekmemiş adımlar."
+   },
+   "shots": [
+    {
+     "id": "b15a",
+     "refs": [
+      "vivienne"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{vivienne} stands at the far end of {loc}, small against the long row of portraits, lips closed.",
+     "i2v": "The light from the windows dims slightly across the floor. Slow camera push-in.",
+     "i2v_rank": 6
+    }
+   ]
+  },
+  {
+   "id": "b16",
+   "speaker": "vivienne",
+   "kind": "dialogue",
+   "loc": "corridor",
+   "text": "The guests are seated, Clara. The music is waiting. The photographer is waiting. And so am I.",
+   "text_i18n": {
+    "tr": "Konuklar yerlerini aldı, Clara. Müzik bekliyor. Fotoğrafçı bekliyor. Ben de bekliyorum."
+   },
+   "shots": [
+    {
+     "id": "b16a",
+     "refs": [
+      "vivienne"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{vivienne} in her black high-collared dress in {loc}, perfectly composed."
+    }
+   ]
+  },
+  {
+   "id": "b17",
+   "speaker": "vivienne",
+   "kind": "dialogue",
+   "loc": "corridor",
+   "text": "Ten minutes. If you are not at the altar by then, you will never hear another word about your mother. Not from me, not from anyone.",
+   "text_i18n": {
+    "tr": "On dakika. O zamana kadar nikâhta olmazsan, annen hakkında bir daha tek kelime duymayacaksın. Ne benden, ne de bir başkasından."
+   },
+   "shots": [
+    {
+     "id": "b17a",
+     "refs": [
+      "vivienne"
+     ],
+     "move": "push_in",
+     "prompt": "Close-up of {vivienne} in {loc}, her pearls bright against black lace.",
+     "i2v": "She tilts her head very slightly, her pearls catching the light. The camera holds still.",
+     "i2v_rank": 7
+    }
+   ]
+  },
+  {
+   "id": "b18",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "corridor",
+   "text": "She did not wait for my answer. In this family, I was learning, nobody ever waited for an answer.",
+   "text_i18n": {
+    "tr": "Cevabımı beklemedi. Bu ailede kimsenin bir cevabı beklemediğini yeni yeni öğreniyordum."
+   },
+   "shots": [
+    {
+     "id": "b18a",
+     "refs": [
+      "clara"
+     ],
+     "move": "push_in",
+     "prompt": "Close-up of {clara} in {loc}, lips closed, her eyes fixed down the corridor.",
+     "i2v": "Her eyes lift slowly toward the end of the corridor. Slow camera push-in.",
+     "i2v_rank": 8
+    }
+   ]
+  }
+ ],
+ "title_i18n": {
+  "tr": "Daha Değil"
+ },
+ "next_title_i18n": {
+  "tr": "Kırmızı Mühür"
+ }
+}

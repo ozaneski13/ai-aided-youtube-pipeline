@@ -1,0 +1,430 @@
+{
+ "id": "s01e08",
+ "number": 8,
+ "title": "Headlights on the Bend",
+ "next_title": "The Lawyer's Silence",
+ "youtube_i18n": {
+  "en": {
+   "line": "I gave him one week to tell me the truth. Then headlights followed me to the bend where my mother died.",
+   "title": "Someone followed me to where Mom died"
+  },
+  "tr": {
+   "line": "Gerçeği söylemesi için ona bir hafta verdim. Sonra farlar beni annemin öldüğü viraja kadar izledi.",
+   "title": "Annemin öldüğü virajda biri peşimde"
+  }
+ },
+ "opening": {"beat": "b18", "from": "start"},
+ "cover": {"loc": "coast_road", "refs": ["clara@coat"], "prompt": "{clara@coat} gripping a steering wheel at night, her terrified face lit by blinding white headlights glaring from the rear-view mirror", "hook": "Someone is following", "hook_i18n": {"tr": "Biri peşimde"}},
+ "beats": [
+  {
+   "id": "b01",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "coast_road",
+   "text": "He came alone, without his tie, as if the wedding had never happened.",
+   "text_i18n": {
+    "tr": "Yalnız geldi, kravatsız. Sanki düğün hiç olmamıştı."
+   },
+   "shots": [
+    {
+     "id": "b01a",
+     "refs": [
+      "adrian"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{adrian} stands on {loc} at dusk, the sea behind him, lips closed.",
+     "i2v": "The wind moves his hair as he looks ahead. The camera holds still.",
+     "i2v_rank": 1
+    }
+   ]
+  },
+  {
+   "id": "b02",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "coast_road",
+   "text": "Nora had taken Leo home hours before. I had stayed at the bend, watching the light go.",
+   "text_i18n": {
+    "tr": "Nora saatler önce Leo'yu eve götürmüştü. Ben virajda kalmış, ışığın çekilişini izlemiştim."
+   },
+   "shots": [
+    {
+     "id": "b02a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{clara@coat} sits on the low stone wall of {loc} at dusk, seen in profile, lips closed."
+    }
+   ]
+  },
+  {
+   "id": "b03",
+   "speaker": "adrian",
+   "kind": "dialogue",
+   "loc": "coast_road",
+   "text": "Nora told me you would be here. She was worried about you. So was I, all day.",
+   "text_i18n": {
+    "tr": "Nora burada olacağını söyledi. Senin için endişeleniyordu. Ben de bütün gün endişelendim."
+   },
+   "shots": [
+    {
+     "id": "b03a",
+     "refs": [
+      "adrian"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{adrian} stands on {loc} at dusk, facing the camera."
+    }
+   ]
+  },
+  {
+   "id": "b04",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "coast_road",
+   "text": "How kind of you both. Yesterday you walked out through that gate and did not even look back at me.",
+   "text_i18n": {
+    "tr": "İkiniz de ne kadar incesiniz. Dün o kapıdan çıkıp gittin ve dönüp bana bakmadın bile."
+   },
+   "shots": [
+    {
+     "id": "b04a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "{clara@coat} sits on the stone wall of {loc}, looking up towards the camera, cold."
+    }
+   ]
+  },
+  {
+   "id": "b05",
+   "speaker": "adrian",
+   "kind": "dialogue",
+   "loc": "coast_road",
+   "text": "I know. I spent the whole night thinking about the look I did not give you.",
+   "text_i18n": {
+    "tr": "Biliyorum. Bütün gece sana atmadığım o bakışı düşündüm."
+   },
+   "shots": [
+    {
+     "id": "b05a",
+     "refs": [
+      "adrian"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{adrian} stands on {loc}, facing the camera, tired eyes."
+    }
+   ]
+  },
+  {
+   "id": "b06",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "coast_road",
+   "text": "I met Leo this morning. He is beautiful. Nora says you were the first to hold him.",
+   "text_i18n": {
+    "tr": "Bu sabah Leo'yla tanıştım. Çok güzel bir bebek. Nora onu ilk senin kucağına aldığını söylüyor."
+   },
+   "shots": [
+    {
+     "id": "b06a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara@coat} stands by the wall of {loc}, facing the camera."
+    }
+   ]
+  },
+  {
+   "id": "b07",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "coast_road",
+   "text": "He did not deny it. He looked down at the road, like a man looking at a mistake he would make again.",
+   "text_i18n": {
+    "tr": "İnkâr etmedi. Yola baktı. Tekrar olsa yine yapacağı bir hataya bakan bir adam gibi."
+   },
+   "shots": [
+    {
+     "id": "b07a",
+     "refs": [
+      "adrian"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{adrian} stands on {loc}, looking down at the road, lips closed.",
+     "i2v": "His eyes lower slowly to the road. The camera holds still.",
+     "i2v_rank": 2
+    }
+   ]
+  },
+  {
+   "id": "b08",
+   "speaker": "adrian",
+   "kind": "dialogue",
+   "loc": "coast_road",
+   "text": "The night he was born, Nora called me. She was alone. I drove her to the hospital myself.",
+   "text_i18n": {
+    "tr": "Doğduğu gece Nora beni aradı. Yalnızdı. Onu hastaneye kendim götürdüm."
+   },
+   "shots": [
+    {
+     "id": "b08a",
+     "refs": [
+      "adrian"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "{adrian} stands on {loc}, facing the camera, speaking quietly."
+    }
+   ]
+  },
+  {
+   "id": "b09",
+   "speaker": "adrian",
+   "kind": "dialogue",
+   "loc": "coast_road",
+   "text": "I stayed two days because nobody else would. That is where the wristband came from, Clara.",
+   "text_i18n": {
+    "tr": "İki gün kaldım, çünkü kalacak başka kimse yoktu. O bileklik oradan, Clara."
+   },
+   "shots": [
+    {
+     "id": "b09a",
+     "refs": [
+      "adrian"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{adrian} stands on {loc}, seen in profile, the dark sea behind him."
+    }
+   ]
+  },
+  {
+   "id": "b10",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "hospital",
+   "text": "Two days in a hospital corridor, holding another woman's child. And not one word to me since.",
+   "text_i18n": {
+    "tr": "Bir hastane koridorunda iki gün, başka bir kadının çocuğunu kucağında tutarak. Ve o günden beri bana tek kelime yok."
+   },
+   "shots": [
+    {
+     "id": "b10a",
+     "refs": [],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "An empty {loc} at night, a single plastic wristband lying on a bench, no people."
+    }
+   ]
+  },
+  {
+   "id": "b11",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "coast_road",
+   "text": "Why you, Adrian? Why would she call you in the middle of the night, and not her own family?",
+   "text_i18n": {
+    "tr": "Neden sen, Adrian? Neden gecenin bir yarısı kendi ailesini değil de seni aradı?"
+   },
+   "shots": [
+    {
+     "id": "b11a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "{clara@coat} stands by the wall of {loc}, facing the camera, demanding."
+    }
+   ]
+  },
+  {
+   "id": "b12",
+   "speaker": "adrian",
+   "kind": "dialogue",
+   "loc": "coast_road",
+   "text": "I cannot tell you that. I gave my word. Not yet.",
+   "text_i18n": {
+    "tr": "Bunu sana söyleyemem. Söz verdim. Daha değil."
+   },
+   "shots": [
+    {
+     "id": "b12a",
+     "refs": [
+      "adrian"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{adrian} stands on {loc}, facing the camera, his face pained."
+    }
+   ]
+  },
+  {
+   "id": "b13",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "coast_road",
+   "text": "Not yet. I was beginning to hate those two words more than any lie.",
+   "text_i18n": {
+    "tr": "Daha değil. Bu iki kelimeden herhangi bir yalandan daha çok nefret etmeye başlamıştım."
+   },
+   "shots": [
+    {
+     "id": "b13a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara@coat} stands on {loc}, seen in profile, her eyes hard, lips closed.",
+     "i2v": "She breathes in slowly and looks away. The camera holds still.",
+     "i2v_rank": 3
+    }
+   ]
+  },
+  {
+   "id": "b14",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "coast_road",
+   "text": "Then here are mine. One week. You tell me everything, or you have the ring back.",
+   "text_i18n": {
+    "tr": "O zaman benimkileri dinle. Bir hafta. Ya bana her şeyi anlatırsın ya da yüzüğünü geri alırsın."
+   },
+   "shots": [
+    {
+     "id": "b14a",
+     "refs": [
+      "clara@coat",
+      "adrian"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara@coat} on the left, {adrian} on the right, facing each other on {loc} at dusk."
+    }
+   ]
+  },
+  {
+   "id": "b15",
+   "speaker": "adrian",
+   "kind": "dialogue",
+   "loc": "coast_road",
+   "text": "One week. I will not waste a single day of it, I promise you.",
+   "text_i18n": {
+    "tr": "Bir hafta. Bir gününü bile boşa harcamayacağım, söz veriyorum."
+   },
+   "shots": [
+    {
+     "id": "b15a",
+     "refs": [
+      "adrian"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "{adrian} stands on {loc}, facing the camera, his voice steady."
+    }
+   ]
+  },
+  {
+   "id": "b16",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "coast_road",
+   "text": "He did not try to touch me. He only stood there in the wind until I got into my car.",
+   "text_i18n": {
+    "tr": "Bana dokunmaya çalışmadı. Ben arabama binene kadar orada, rüzgârın içinde öylece durdu."
+   },
+   "shots": [
+    {
+     "id": "b16a",
+     "refs": [
+      "adrian"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{adrian} stands alone on {loc} in the falling dark, seen from behind, lips closed."
+    }
+   ]
+  },
+  {
+   "id": "b17",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "coast_road",
+   "text": "It was dark by then. The road curled down towards the sea, and I drove slowly.",
+   "text_i18n": {
+    "tr": "Hava artık kararmıştı. Yol denize doğru kıvrılıyordu ve yavaş sürüyordum."
+   },
+   "shots": [
+    {
+     "id": "b17a",
+     "refs": [],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{loc} at night, a wet winding road lit only by the beams of one car, the sea black below."
+    }
+   ]
+  },
+  {
+   "id": "b18",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "coast_road",
+   "text": "Then headlights filled my mirror. Too bright. Too close. They did not fall back.",
+   "text_i18n": {
+    "tr": "Sonra dikiz aynam farlarla doldu. Fazla parlak. Fazla yakın. Geri çekilmediler."
+   },
+   "shots": [
+    {
+     "id": "b18a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara@coat} seen in profile behind the wheel of a car at night on {loc}, harsh white light falling across her face, lips closed.",
+     "i2v": "Bright light sweeps across her frightened face. The camera holds still.",
+     "i2v_rank": 4
+    }
+   ]
+  },
+  {
+   "id": "b19",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "coast_road",
+   "text": "And we were coming to the bend. The very bend where my mother's car went over.",
+   "text_i18n": {
+    "tr": "Viraja yaklaşıyorduk. Annemin arabasının uçtuğu o virajın ta kendisine."
+   },
+   "shots": [
+    {
+     "id": "b19a",
+     "refs": [],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "The sharp bend of {loc} at night, the low stone wall caught in blinding headlight glare, no people.",
+     "i2v": "The glare grows brighter on the stone wall. Slow camera push-in.",
+     "i2v_rank": 5
+    }
+   ]
+  }
+ ],
+ "title_i18n": {
+  "tr": "Virajdaki Farlar"
+ },
+ "next_title_i18n": {
+  "tr": "Avukatın Sessizliği"
+ }
+}

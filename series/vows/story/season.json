@@ -1,0 +1,56 @@
+{
+  "id_prefix": "s01",
+  "weeks": 8,
+  "first_day_episode": 3,
+  "episodes_per_day": 3,
+  "canon_episodes": [1, 2],
+  "length_window_seconds": [145, 165],
+  "hard_limit_seconds": 175,
+  "max_clips": 8,
+  "narrator": "clara",
+  "threads": {
+    "A": "Clara and Adrian: the broken wedding, trust, and whether they still marry",
+    "B": "Nora and baby Leo: who the child belongs to, the birth certificate, Vivienne's claim on him",
+    "C": "The mother: what happened to Elena thirty years ago and where she is now",
+    "D": "The Hale inheritance: Richard's hidden second will, Thomas Reed, Vivienne's control of the family"
+  },
+  "cliff_types": ["reveal", "arrival", "threat", "choice", "discovery", "betrayal", "question", "danger"],
+  "turning_points": [
+    {"week": 1, "what": "Clara postpones the wedding in front of the family"},
+    {"week": 2, "what": "Clara finds the birth certificate naming Adrian as the father and leaves her ring behind"},
+    {"week": 3, "what": "Adrian is not Leo's biological father; he signed to protect the child"},
+    {"week": 4, "what": "Midseason: Elena is alive, living under another name in a care home"},
+    {"week": 5, "what": "Vivienne sues Nora for custody of Leo"},
+    {"week": 6, "what": "Nora is Richard Hale's daughter, Adrian's half-sister; Elena sent the envelope"},
+    {"week": 7, "what": "Vivienne confesses she had Elena committed"},
+    {"week": 8, "what": "Finale: the second will is read at the rescheduled wedding; Clara and Adrian marry"}
+  ],
+  "secrets": [
+    {"id": "S01", "question": "Whose is the baby in the photograph?", "answer": "Nora's son Leo", "reveal_week": 1},
+    {"id": "S02", "question": "Who is the woman at the gate?", "answer": "Nora, Clara's older sister", "reveal_week": 1},
+    {"id": "S03", "question": "What does the birth certificate say?", "answer": "It names Adrian Hale as Leo's father", "reveal_week": 2},
+    {"id": "S04", "question": "Is Adrian Leo's father?", "answer": "No; Leo's father left Nora before the birth, Adrian signed to give Leo a claim on the Hale estate", "reveal_week": 3},
+    {"id": "S05", "question": "Was there a car accident on the coast road?", "answer": "No accident was ever recorded; the story was invented", "reveal_week": 3},
+    {"id": "S06", "question": "Is Clara's mother alive?", "answer": "Yes, Elena lives under another name in a countryside care home", "reveal_week": 4},
+    {"id": "S07", "question": "Is there a second will?", "answer": "Richard Hale signed a second will before he died; Vivienne hid it", "reveal_week": 5},
+    {"id": "S08", "question": "Who is Nora's father?", "answer": "Richard Hale; Nora is Adrian's half-sister", "reveal_week": 6},
+    {"id": "S09", "question": "Is Clara a Hale too?", "answer": "No; Clara is the daughter of Elena's husband, not related to Adrian", "reveal_week": 6},
+    {"id": "S10", "question": "Who sent the envelope?", "answer": "Elena, with Thomas Reed's help", "reveal_week": 6},
+    {"id": "S11", "question": "What does the second will say?", "answer": "Richard recognises Nora as his daughter and leaves her and Leo a share", "reveal_week": 7},
+    {"id": "S12", "question": "Who sent Elena away?", "answer": "Vivienne had her committed with a false diagnosis and invented the accident", "reveal_week": 7}
+  ],
+  "finale": "Story day of the rescheduled wedding on the same stone terrace. Thomas reads Richard's second will before the guests; Nora and Leo are recognised as Hales. Elena walks in on her daughters' arms and Vivienne, for once, has no rule to say. Clara and Adrian marry. Last shot: back in her flat, a new envelope slides under Clara's door.",
+  "start_state": {
+    "last_day": 0,
+    "last_episode": 2,
+    "clock": {"story_day": 1, "time": "16:40"},
+    "characters": {
+      "clara": {"where": "corridor", "outfit": "wedding", "injury": null, "knows": ["S01", "S02"]},
+      "adrian": {"where": "corridor", "outfit": "wedding", "injury": null, "knows": ["S01", "S02", "S03", "S04", "S08", "S09"]},
+      "nora": {"where": "corridor", "outfit": "coat", "injury": null, "knows": ["S01", "S02", "S03", "S04"]},
+      "vivienne": {"where": "library", "outfit": "black", "injury": null, "knows": ["S02", "S05", "S07", "S08", "S09", "S12"]},
+      "thomas": {"where": "law_office", "outfit": "suit", "injury": null, "knows": ["S07", "S10", "S11"]},
+      "elena": {"where": "care_home", "outfit": "cardigan", "injury": null, "knows": ["S02", "S05", "S06", "S08", "S09", "S10", "S12"]}
+    }
+  }
+}

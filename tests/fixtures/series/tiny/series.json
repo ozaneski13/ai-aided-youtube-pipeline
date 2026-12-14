@@ -1,0 +1,38 @@
+{
+  "series": "Tiny Fixture",
+  "series_i18n": {"tr": "Minik Fikstür"},
+  "title_prefix": "TINY",
+  "languages": ["en", "tr"],
+  "names": {"en": ["Kim", "Lee"], "tr": ["Kim", "Lee"]},
+  "style": "Flat pastel fixture style used only by the tests.",
+  "clip_style_tag": "Fixture motion tag. ",
+  "voices": {
+    "kim": {"design": "A test voice", "ref_text": "This is only a fixture.", "ref_text_i18n": {"tr": "Bu yalnızca bir fikstür."}, "caption_color": "A0FFA0", "words_per_second": 2.5},
+    "lee": {"design": "Another test voice", "ref_text": "Nothing here is spoken.", "ref_text_i18n": {"tr": "Burada hiçbir şey konuşulmaz."}, "caption_color": "FFA0A0", "words_per_second": 2.0}
+  },
+  "characters": {
+    "kim": {"noun": "the fixture keeper", "look": "a keeper in a green fixture coat"},
+    "kim@coat": {"noun": "the fixture keeper", "look": "a keeper in a long grey fixture overcoat"}
+  },
+  "locations": {
+    "lab": {"noun": "the fixture lab", "look": "a small white fixture lab"},
+    "hall": {"noun": "the fixture hall", "look": "a long empty fixture hall with a staircase"}
+  },
+  "wardrobe": {"kim": {"plain": "kim", "coat": "kim@coat"}},
+  "music": {"tags": "fixture hum", "bpm": 90, "seconds": 10},
+  "end_card_seconds": 1.0,
+  "youtube": {
+    "category_id": "24",
+    "tags": ["fixture", "tiny"],
+    "publish_times_utc": ["09:00", "15:00", "21:00"],
+    "description_footer": "Fixture footer.",
+    "description_footer_i18n": {"tr": "Fikstür altbilgisi."},
+    "hashtags": {"en": ["#shorts", "#tiny"], "tr": ["#shorts", "#minik"]},
+    "publish_delay_days": 1,
+    "channels": {
+      "en": {"key": "main", "channel_id": "UC_fixture_channel", "playlist_id": "PL_fixture_season_1"},
+      "tr": {"key": "tr", "channel_id": "UC_fixture_tr", "playlist_id": "PL_fixture_tr_1", "times_utc": ["10:00", "16:00"]}
+    }
+  },
+  "cover_style": {"shot": "first", "title_color": "A0FFA0", "band_color": "000000"}
+}

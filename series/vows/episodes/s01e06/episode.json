@@ -1,0 +1,432 @@
+{
+ "id": "s01e06",
+ "number": 6,
+ "title": "His Name Is Leo",
+ "next_title": "Two Girls on a Beach",
+ "youtube_i18n": {
+  "en": {
+   "line": "She showed me a sleeping baby and said he was her son. Then she told me who held him first.",
+   "title": "Who held my sister's baby first?"
+  },
+  "tr": {
+   "line": "Bana uyuyan bir bebek gösterdi ve onun oğlu olduğunu söyledi. Sonra onu ilk kimin kucağına aldığını anlattı.",
+   "title": "Kardeşimin bebeğini ilk kim kucakladı?"
+  }
+ },
+ "opening": {"beat": "b18", "from": "end"},
+ "cover": {"loc": "nora_cottage", "refs": ["nora", "clara"], "prompt": "{nora} lifting a tiny sleeping newborn from a wooden crib, {clara} beside her staring at the baby in disbelief, grey sea light from the window", "hook": "His name is Leo", "hook_i18n": {"tr": "Onun adı Leo"}},
+ "beats": [
+  {
+   "id": "b01",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "clara_flat",
+   "text": "I had not slept. My wedding dress was still hanging on my door.",
+   "text_i18n": {
+    "tr": "Hiç uyumamıştım. Gelinliğim hâlâ kapımda asılı duruyordu."
+   },
+   "shots": [
+    {
+     "id": "b01a",
+     "refs": [],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "An ivory lace wedding dress with a veil hangs on the back of a door in {loc}, grey morning light, no people.",
+     "i2v": "Pale morning light shifts slowly across the lace. The camera holds still.",
+     "i2v_rank": 1
+    }
+   ]
+  },
+  {
+   "id": "b02",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "clara_flat",
+   "text": "Adrian had not called. Not once, all night. At seven I put on my camel coat and went down to the car.",
+   "text_i18n": {
+    "tr": "Adrian aramamıştı. Bütün gece bir kez bile. Saat yedide deve tüyü paltomu giydim ve arabaya indim."
+   },
+   "shots": [
+    {
+     "id": "b02a",
+     "refs": [
+      "clara"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{clara} stands by the window of {loc}, seen in profile, looking out at the grey morning, lips closed."
+    }
+   ]
+  },
+  {
+   "id": "b03",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "coast_road",
+   "text": "Nora had written her address on a place card from my own wedding. A cottage by the sea.",
+   "text_i18n": {
+    "tr": "Nora adresini kendi düğünümün masa kartlarından birine yazmıştı. Deniz kenarında küçük bir ev."
+   },
+   "shots": [
+    {
+     "id": "b03a",
+     "refs": [],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{loc} winding above a grey morning sea, empty, low clouds over the water."
+    }
+   ]
+  },
+  {
+   "id": "b04",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "nora_cottage",
+   "text": "She opened the door before I knocked, as if she had been waiting all night too.",
+   "text_i18n": {
+    "tr": "Kapıyı ben çalmadan açtı. Sanki o da bütün gece beni beklemişti."
+   },
+   "shots": [
+    {
+     "id": "b04a",
+     "refs": [
+      "nora"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{nora} stands in the open doorway of {loc}, looking out, lips closed.",
+     "i2v": "She takes a slow breath and lowers her eyes. The camera holds still.",
+     "i2v_rank": 2
+    }
+   ]
+  },
+  {
+   "id": "b05",
+   "speaker": "nora",
+   "kind": "dialogue",
+   "loc": "nora_cottage",
+   "text": "You came. I honestly did not think you would, not after yesterday.",
+   "text_i18n": {
+    "tr": "Geldin. Dünden sonra geleceğini açıkçası hiç sanmıyordum."
+   },
+   "shots": [
+    {
+     "id": "b05a",
+     "refs": [
+      "nora"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "{nora} stands in the narrow hallway of {loc}, facing the camera."
+    }
+   ]
+  },
+  {
+   "id": "b06",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "nora_cottage",
+   "text": "I came for the truth, Nora. Not for tea, and not for apologies. Everyone has offered me both since yesterday.",
+   "text_i18n": {
+    "tr": "Gerçek için geldim, Nora. Çay için de, özür için de değil. Dünden beri herkes bana ikisini de sunuyor."
+   },
+   "shots": [
+    {
+     "id": "b06a",
+     "refs": [
+      "clara"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{clara} stands in the hallway of {loc}, facing the camera, her chin raised."
+    }
+   ]
+  },
+  {
+   "id": "b07",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "nora_cottage",
+   "text": "She did not answer. She led me into a small room where the curtains were still drawn.",
+   "text_i18n": {
+    "tr": "Cevap vermedi. Beni perdeleri hâlâ kapalı, küçük bir odaya götürdü."
+   },
+   "shots": [
+    {
+     "id": "b07a",
+     "refs": [],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "A small dim room in {loc}, pale curtains drawn, soft light at their edges, no people."
+    }
+   ]
+  },
+  {
+   "id": "b08",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "nora_cottage",
+   "text": "There was a white crib by the window. Inside it, a baby slept under a blue blanket.",
+   "text_i18n": {
+    "tr": "Pencerenin yanında beyaz bir beşik vardı. İçinde, mavi bir battaniyenin altında bir bebek uyuyordu."
+   },
+   "shots": [
+    {
+     "id": "b08a",
+     "refs": [],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "A tiny baby asleep under a pale blue blanket in a white crib in {loc}, soft light through drawn curtains.",
+     "i2v": "The curtain moves faintly and the light shifts over the crib. Slow camera push-in.",
+     "i2v_rank": 3
+    }
+   ]
+  },
+  {
+   "id": "b09",
+   "speaker": "nora",
+   "kind": "dialogue",
+   "loc": "nora_cottage",
+   "text": "His name is Leo. He is three weeks old. He is my son, Clara. Mine.",
+   "text_i18n": {
+    "tr": "Adı Leo. Üç haftalık. O benim oğlum, Clara. Benim."
+   },
+   "shots": [
+    {
+     "id": "b09a",
+     "refs": [
+      "nora"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "{nora} stands beside a white crib in {loc}, seen in profile, looking down into it."
+    }
+   ]
+  },
+  {
+   "id": "b10",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "nora_cottage",
+   "text": "Three weeks. The same days Adrian had vanished and come back wearing a hospital wristband.",
+   "text_i18n": {
+    "tr": "Üç hafta. Adrian'ın ortadan kaybolup bileğinde bir hastane bilekliğiyle döndüğü günler."
+   },
+   "shots": [
+    {
+     "id": "b10a",
+     "refs": [
+      "clara"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara} stands in {loc}, looking down towards the crib, her face pale, lips closed.",
+     "i2v": "Her eyes lower slowly and she draws a breath. The camera holds still.",
+     "i2v_rank": 4
+    }
+   ]
+  },
+  {
+   "id": "b11",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "nora_cottage",
+   "text": "The photograph in the envelope. The man holding him in that hospital corridor. That was Adrian.",
+   "text_i18n": {
+    "tr": "Zarftaki o fotoğraf. O hastane koridorunda onu kucağında tutan adam. O Adrian'dı."
+   },
+   "shots": [
+    {
+     "id": "b11a",
+     "refs": [
+      "clara",
+      "nora"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{clara} on the left, {nora} on the right, facing each other across the crib in {loc}."
+    }
+   ]
+  },
+  {
+   "id": "b12",
+   "speaker": "nora",
+   "kind": "dialogue",
+   "loc": "nora_cottage",
+   "text": "I know what it looks like. Please, Clara, keep your voice down. He has only just gone to sleep.",
+   "text_i18n": {
+    "tr": "Neye benzediğini biliyorum. Lütfen Clara, sesini alçalt. Daha yeni uyudu."
+   },
+   "shots": [
+    {
+     "id": "b12a",
+     "refs": [
+      "nora"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{nora} stands by the crib in {loc}, facing the camera, worried."
+    }
+   ]
+  },
+  {
+   "id": "b13",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "nora_cottage",
+   "text": "Then tell me quietly, Nora. Yes or no. Is he Adrian's son?",
+   "text_i18n": {
+    "tr": "O zaman sessizce söyle, Nora. Evet ya da hayır. Adrian'ın oğlu mu?"
+   },
+   "shots": [
+    {
+     "id": "b13a",
+     "refs": [
+      "clara"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "{clara} stands in {loc}, facing the camera, her voice low."
+    }
+   ]
+  },
+  {
+   "id": "b14",
+   "speaker": "nora",
+   "kind": "dialogue",
+   "loc": "nora_cottage",
+   "text": "He is my son. That is the only thing I can tell you today. Please do not ask me for more.",
+   "text_i18n": {
+    "tr": "O benim oğlum. Bugün sana söyleyebileceğim tek şey bu. Lütfen benden fazlasını isteme."
+   },
+   "shots": [
+    {
+     "id": "b14a",
+     "refs": [
+      "nora"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{nora} stands by the curtained window of {loc}, facing the camera."
+    }
+   ]
+  },
+  {
+   "id": "b15",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "nora_cottage",
+   "text": "She sounded exactly like Adrian. Not yet. Not today. I was tired of others choosing my days.",
+   "text_i18n": {
+    "tr": "Tıpkı Adrian gibi konuşuyordu. Daha değil. Bugün değil. Günlerimi başkalarının seçmesinden bıkmıştım."
+   },
+   "shots": [
+    {
+     "id": "b15a",
+     "refs": [
+      "clara"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara} stands in {loc}, seen in profile, jaw set, lips closed."
+    }
+   ]
+  },
+  {
+   "id": "b16",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "nora_cottage",
+   "text": "Who was with you when he was born, Nora? Who held him first?",
+   "text_i18n": {
+    "tr": "Doğduğunda yanında kim vardı, Nora? Onu ilk kim kucağına aldı?"
+   },
+   "shots": [
+    {
+     "id": "b16a",
+     "refs": [
+      "clara"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "{clara} stands in {loc}, facing the camera, eyes fixed and steady."
+    }
+   ]
+  },
+  {
+   "id": "b17",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "nora_cottage",
+   "text": "She looked at the crib for a long time, as if the answer were sleeping in it.",
+   "text_i18n": {
+    "tr": "Uzun süre beşiğe baktı. Sanki cevap orada, battaniyenin altında uyuyordu."
+   },
+   "shots": [
+    {
+     "id": "b17a",
+     "refs": [
+      "nora"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{nora} looks down at the crib in {loc}, seen in profile, lips closed.",
+     "i2v": "Her eyes lower and her shoulders sink slightly. The camera holds still.",
+     "i2v_rank": 5
+    }
+   ]
+  },
+  {
+   "id": "b18",
+   "speaker": "nora",
+   "kind": "dialogue",
+   "loc": "nora_cottage",
+   "text": "Not me. I was too weak, I could not. The first arms that ever held Leo were Adrian's.",
+   "text_i18n": {
+    "tr": "Ben değil. Çok halsizdim, yapamadım. Leo'yu ilk kucağına alan Adrian'dı."
+   },
+   "shots": [
+    {
+     "id": "b18a",
+     "refs": [
+      "nora"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{nora} stands by the crib in {loc}, facing the camera, her eyes wet.",
+     "i2v": "A tear gathers in her eye and she blinks slowly. Slow camera push-in.",
+     "i2v_rank": 6
+    }
+   ]
+  },
+  {
+   "id": "b19",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "nora_cottage",
+   "text": "I asked her why. Why Adrian, of all people. She turned to the window and did not say another word.",
+   "text_i18n": {
+    "tr": "Nedenini sordum. Neden onca insan içinden Adrian. Pencereye döndü ve tek kelime daha etmedi."
+   },
+   "shots": [
+    {
+     "id": "b19a",
+     "refs": [
+      "clara"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara} stands in the dim room of {loc}, looking towards the window, lips closed.",
+     "i2v": "She stays very still as the curtain light shifts on her face. Slow camera push-in.",
+     "i2v_rank": 7
+    }
+   ]
+  }
+ ],
+ "title_i18n": {
+  "tr": "Onun Adı Leo"
+ },
+ "next_title_i18n": {
+  "tr": "Kumsaldaki İki Kız"
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id_prefix": "t01",
+ "weeks": 2,
+ "first_day_episode": 3,
+ "episodes_per_day": 3,
+ "canon_episodes": [
+  1,
+  2
+ ],
+ "length_window_seconds": [
+  8,
+  14
+ ],
+ "hard_limit_seconds": 16,
+ "max_clips": 2,
+ "narrator": "lee",
+ "threads": {
+  "A": "Kim learns what the lab hides.",
+  "B": "Someone else wants the key."
+ },
+ "cliff_types": [
+  "reveal",
+  "arrival",
+  "threat",
+  "choice",
+  "discovery",
+  "betrayal",
+  "question",
+  "danger"
+ ],
+ "turning_points": [
+  {
+   "week": 1,
+   "what": "Kim finds the brass key."
+  },
+  {
+   "week": 2,
+   "what": "The hall door opens."
+  }
+ ],
+ "secrets": [
+  {
+   "id": "S01",
+   "question": "Where is the key?",
+   "answer": "In the hall.",
+   "reveal_week": 1
+  },
+  {
+   "id": "S02",
+   "question": "Who hums?",
+   "answer": "The machine.",
+   "reveal_week": 2
+  },
+  {
+   "id": "S03",
+   "question": "Who is on the stairs?",
+   "answer": "Lee.",
+   "reveal_week": 2
+  }
+ ],
+ "finale": "Kim opens the hall door and the hum stops.",
+ "start_state": {
+  "last_day": 0,
+  "last_episode": 2,
+  "clock": {
+   "story_day": 1,
+   "time": "09:00"
+  },
+  "characters": {
+   "kim": {
+    "where": "lab",
+    "outfit": "plain",
+    "injury": null,
+    "knows": []
+   }
+  }
+ }
+}

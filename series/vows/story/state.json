@@ -1,0 +1,80 @@
+{
+ "last_day": 7,
+ "last_episode": 23,
+ "clock": {
+  "story_day": 7,
+  "time": "12:00"
+ },
+ "characters": {
+  "clara": {
+   "where": "library",
+   "outfit": "coat",
+   "injury": null,
+   "knows": [
+    "S01",
+    "S02"
+   ]
+  },
+  "adrian": {
+   "where": "library",
+   "outfit": "casual",
+   "injury": null,
+   "knows": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S08",
+    "S09"
+   ]
+  },
+  "nora": {
+   "where": "library",
+   "outfit": "coat",
+   "injury": null,
+   "knows": [
+    "S01",
+    "S02",
+    "S03",
+    "S04"
+   ]
+  },
+  "vivienne": {
+   "where": "library",
+   "outfit": "black",
+   "injury": null,
+   "knows": [
+    "S02",
+    "S05",
+    "S07",
+    "S08",
+    "S09",
+    "S12"
+   ]
+  },
+  "thomas": {
+   "where": "library",
+   "outfit": "suit",
+   "injury": null,
+   "knows": [
+    "S07",
+    "S10",
+    "S11"
+   ]
+  },
+  "elena": {
+   "where": "care_home",
+   "outfit": "cardigan",
+   "injury": null,
+   "knows": [
+    "S02",
+    "S05",
+    "S06",
+    "S08",
+    "S09",
+    "S10",
+    "S12"
+   ]
+  }
+ }
+}

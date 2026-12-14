@@ -1,0 +1,397 @@
+{"day": 3, "episodes": [
+  {"number": 9,
+   "summary": "The car that followed Clara to the bend belonged to Thomas Reed, the Hale family lawyer, who asks her to come to his office in the morning. There he refuses to say a word about her mother but admits that Richard Hale left papers which concern her and which he is not yet permitted to open. When Clara asks about the paper with the red seal, the door opens without a knock and Vivienne walks in, in her navy suit.",
+   "tags": ["thomas", "lawyer", "headlights", "richard", "papers", "red seal", "vivienne", "law office"],
+   "cliff_type": "arrival",
+   "youtube": {"en": {"line": "The lawyer knows something about my mother. Then the one person who never knocks walked in."},
+               "tr": {"line": "Avukat annem hakkında bir şey biliyor. Sonra kapıyı asla çalmayan o kişi içeri girdi."}},
+   "clock": {"story_day": 3, "time": "09:20"},
+   "state_changes": [
+     {"who": "thomas", "where": "coast_road"},
+     {"who": "clara", "where": "law_office"},
+     {"who": "thomas", "where": "law_office"},
+     {"who": "vivienne", "where": "law_office", "outfit": "suit"}
+   ],
+   "beats": [
+     {"speaker": "clara", "loc": "coast_road",
+      "text": {"en": "The headlights that frightened me belonged to a man with a briefcase.",
+               "tr": "Beni korkutan farlar, elinde evrak çantası olan bir adama aitti."},
+      "shots": [
+        {"desc": "{thomas} stands beside a dark car on {loc} at night, one hand holding a briefcase, headlight glare behind him, lips closed.", "chars": ["thomas"], "plate": true,
+         "clip": "The headlight glare flickers softly behind him. The camera holds still."}
+      ]},
+     {"speaker": "clara", "loc": "coast_road",
+      "text": {"en": "I had pulled over at the bend, shaking. He stopped behind me and got out slowly, like a man who had done nothing wrong.",
+               "tr": "Virajda kenara çekmiştim, titriyordum. Arkamda durdu ve hiçbir yanlış yapmamış biri gibi ağır ağır arabadan indi."},
+      "shots": [
+        {"desc": "{clara} stands beside her car on {loc} at night, seen in profile, breathing hard, lips closed.", "chars": ["clara"], "plate": true}
+      ]},
+     {"speaker": "thomas", "loc": "coast_road",
+      "text": {"en": "Forgive me, Clara. I did not mean to frighten you. I only wanted to be sure you reached home safely.",
+               "tr": "Bağışlayın Clara. Sizi korkutmak istemedim. Yalnızca eve sağ salim vardığınızdan emin olmak istedim."},
+      "shots": [
+        {"desc": "{thomas} stands on {loc} at night, facing the camera, his glasses catching the light.", "chars": ["thomas"], "plate": true}
+      ]},
+     {"speaker": "clara", "loc": "coast_road",
+      "text": {"en": "Thomas Reed. The Hale family's lawyer for thirty years. A man who never drove anywhere without a reason.",
+               "tr": "Thomas Reed. Otuz yıldır Hale ailesinin avukatı. Hiçbir yere sebepsiz gitmeyen bir adam."},
+      "shots": [
+        {"desc": "{thomas} stands by his car on {loc} at night, seen in profile, lips closed.", "chars": ["thomas"], "plate": true}
+      ]},
+     {"speaker": "clara", "loc": "coast_road",
+      "text": {"en": "Were you following me, Mr Reed? On this road, of all the roads in the world?",
+               "tr": "Beni mi takip ediyordunuz, Bay Reed? Dünyada onca yol varken, hem de bu yolda?"},
+      "shots": [
+        {"desc": "{clara} stands on {loc} at night, facing the camera, angry and pale.", "chars": ["clara"], "plate": true}
+      ]},
+     {"speaker": "thomas", "loc": "coast_road",
+      "text": {"en": "Not here, and not at night. Come to my office in the morning, at nine. Alone, if you please.",
+               "tr": "Burada olmaz, gece hiç olmaz. Sabah dokuzda büroma gelin. Mümkünse yalnız."},
+      "shots": [
+        {"desc": "{thomas} stands on {loc} at night, facing the camera, calm and careful.", "chars": ["thomas"], "plate": true}
+      ]},
+     {"speaker": "clara", "loc": "law_office",
+      "text": {"en": "I was there at a quarter to nine. His office smelled of old paper and cold coffee.",
+               "tr": "Dokuza çeyrek kala oradaydım. Bürosu eski kâğıt ve soğumuş kahve kokuyordu."},
+      "shots": [
+        {"desc": "{loc} in morning light, shelves of old files and a heavy wooden desk, no people.", "chars": [], "plate": true,
+         "clip": "Dust drifts slowly through a beam of morning light. The camera holds still."}
+      ]},
+     {"speaker": "thomas", "loc": "law_office",
+      "text": {"en": "Sit down, please. I will tell you what I can, and you will not like how little that is.",
+               "tr": "Lütfen oturun. Size söyleyebileceğim ne varsa söyleyeceğim. Ne kadar az olduğunu sevmeyeceksiniz."},
+      "shots": [
+        {"desc": "{thomas} sits behind his desk in {loc}, facing the camera.", "chars": ["thomas"], "plate": true}
+      ]},
+     {"speaker": "clara", "loc": "law_office",
+      "text": {"en": "Then start with my mother. You have worked for the Hales for thirty years. You must have known her.",
+               "tr": "O zaman annemden başlayın. Otuz yıldır Hale'ler için çalışıyorsunuz. Onu tanımış olmalısınız."},
+      "shots": [
+        {"desc": "{clara} sits in a chair facing the desk in {loc}, seen in profile.", "chars": ["clara"], "plate": true}
+      ]},
+     {"speaker": "thomas", "loc": "law_office",
+      "text": {"en": "I cannot speak about your mother, Clara. Not one word. I am bound, and I have always kept my word.",
+               "tr": "Anneniz hakkında konuşamam Clara. Tek kelime bile. Elim kolum bağlı ve ben verdiğim sözü hep tuttum."},
+      "shots": [
+        {"desc": "{thomas} sits behind his desk in {loc}, facing the camera, his face unreadable.", "chars": ["thomas"], "plate": true}
+      ]},
+     {"speaker": "clara", "loc": "law_office",
+      "text": {"en": "He took off his glasses and looked at them for a long moment. A man buying himself time.",
+               "tr": "Gözlüğünü çıkardı ve uzun süre ona baktı. Kendine zaman kazanmaya çalışan bir adam gibi."},
+      "shots": [
+        {"desc": "{thomas} sits at his desk in {loc}, seen in profile, eyes lowered, lips closed.", "chars": ["thomas"], "plate": true,
+         "clip": "He lowers his eyes and breathes out slowly. The camera holds still."}
+      ]},
+     {"speaker": "thomas", "loc": "law_office",
+      "text": {"en": "But I can tell you this much. Richard Hale left papers. Some of them concern you.",
+               "tr": "Ama size şu kadarını söyleyebilirim. Richard Hale geride bazı belgeler bıraktı. Bir kısmı sizinle ilgili."},
+      "shots": [
+        {"desc": "{thomas} sits behind his desk in {loc}, facing the camera, speaking quietly.", "chars": ["thomas"], "plate": true}
+      ]},
+     {"speaker": "clara", "loc": "law_office",
+      "text": {"en": "Me? What could Richard Hale possibly have left that concerns me?",
+               "tr": "Benimle mi? Richard Hale benimle ilgili ne bırakmış olabilir ki?"},
+      "shots": [
+        {"desc": "{clara} sits in the chair in {loc}, facing the camera, stunned.", "chars": ["clara"], "plate": true}
+      ]},
+     {"speaker": "thomas", "loc": "law_office",
+      "text": {"en": "That is the question. I am not yet permitted to open them. There are conditions, and they have not been met.",
+               "tr": "Asıl soru da bu. Onları açmama henüz izin yok. Bazı şartlar var ve o şartlar daha yerine gelmedi."},
+      "shots": [
+        {"desc": "{thomas} sits at his desk in {loc}, seen in profile, glasses in front of him.", "chars": ["thomas"], "plate": true}
+      ]},
+     {"speaker": "clara", "loc": "library",
+      "text": {"en": "Conditions. Vivienne had said almost the same in the library. Some papers are opened only at weddings or funerals.",
+               "tr": "Şartlar. Vivienne de kütüphanede neredeyse aynısını söylemişti. Bazı belgeler yalnızca düğünlerde ya da cenazelerde açılır."},
+      "shots": [
+        {"desc": "A document with a red seal lying in a dark desk drawer in {loc}, no people.", "chars": [], "plate": true,
+         "clip": "Faint lamplight shifts over the red seal. Slow camera push-in."}
+      ]},
+     {"speaker": "clara", "loc": "law_office",
+      "text": {"en": "Is it the paper with the red seal? The one Vivienne locked in his desk on my wedding day?",
+               "tr": "Kırmızı mühürlü belge mi? Vivienne'in düğün günümde onun masasına kilitlediği belge mi?"},
+      "shots": [
+        {"desc": "{clara} leans forward in the chair in {loc}, facing the camera, urgent.", "chars": ["clara"], "plate": true}
+      ]},
+     {"speaker": "thomas", "loc": "law_office",
+      "text": {"en": "I did not hear that question. And I would advise you not to ask it in this building again.",
+               "tr": "O soruyu duymadım. Bu binada bir daha sormamanızı da tavsiye ederim."},
+      "shots": [
+        {"desc": "{thomas} sits behind his desk in {loc}, facing the camera, his voice very low.", "chars": ["thomas"], "plate": true}
+      ]},
+     {"speaker": "clara", "loc": "law_office",
+      "text": {"en": "Then the door opened. No knock. Nobody walked into Thomas Reed's office without knocking. Nobody but one.",
+               "tr": "Sonra kapı açıldı. Çalınmadan. Kimse Thomas Reed'in bürosuna kapıyı çalmadan girmezdi. Biri hariç."},
+      "shots": [
+        {"desc": "{clara} sits in the chair in {loc}, turning her head towards the door, lips closed.", "chars": ["clara"], "plate": true,
+         "clip": "She turns her head slowly towards the door. The camera holds still."}
+      ]},
+     {"speaker": "clara", "loc": "law_office",
+      "text": {"en": "Vivienne stood in the doorway in her navy suit, as if she had been expected all along.",
+               "tr": "Vivienne lacivert takımıyla kapıda duruyordu. Sanki baştan beri onu bekliyorlarmış gibi."},
+      "shots": [
+        {"desc": "{vivienne} stands in the open doorway of {loc}, composed and still, lips closed.", "chars": ["vivienne"], "plate": true,
+         "clip": "She lifts her chin very slightly. Slow camera push-in."}
+      ]}
+   ]},
+  {"number": 10,
+   "summary": "Vivienne does not pretend to be surprised to find Clara in Thomas Reed's office. She reveals she has had Thomas draft papers so the family can provide for Nora's child, and offers to pay for Clara's flat for life if she comes back to the wedding. When Clara says Nora will never sign, Vivienne calmly states that the child belongs in her family, and that her family will have him.",
+   "tags": ["vivienne", "thomas", "papers", "leo", "flat", "price", "law office", "claim"],
+   "cliff_type": "reveal",
+   "youtube": {"en": {"line": "She offered to pay for my life if I came back to the wedding. Then she told me what she really wanted."},
+               "tr": {"line": "Düğüne dönersem hayatımın parasını ödemeyi teklif etti. Sonra asıl ne istediğini söyledi."}},
+   "clock": {"story_day": 3, "time": "09:50"},
+   "state_changes": [],
+   "beats": [
+     {"speaker": "clara", "loc": "law_office",
+      "text": {"en": "Vivienne sat down as if the office were hers. Perhaps it was.",
+               "tr": "Vivienne büro onunmuş gibi oturdu. Belki de gerçekten onundu."},
+      "shots": [
+        {"desc": "{vivienne} sits in a leather armchair in {loc}, upright and elegant, lips closed.", "chars": ["vivienne"], "plate": true,
+         "clip": "She settles back slightly and her eyes move to the side. The camera holds still."}
+      ]},
+     {"speaker": "vivienne", "loc": "law_office",
+      "text": {"en": "Good morning, Thomas. Clara. Please, do not get up on my account. Neither of you looks as if you slept at all.",
+               "tr": "Günaydın Thomas. Clara. Lütfen benim için kalkmayın. İkiniz de hiç uyumamış gibi görünüyorsunuz."},
+      "shots": [
+        {"desc": "{vivienne} sits in the armchair in {loc}, facing the camera, a thin smile.", "chars": ["vivienne"], "plate": true}
+      ]},
+     {"speaker": "clara", "loc": "law_office",
+      "text": {"en": "She did not ask why I was there. She did not pretend to be surprised. Vivienne never wasted a performance on people she had already measured.",
+               "tr": "Neden orada olduğumu sormadı. Şaşırmış gibi de yapmadı. Vivienne, çoktan ölçüp biçtiği insanlar için rol yapmaya hiç zahmet etmezdi."},
+      "shots": [
+        {"desc": "{clara} sits in a chair in {loc}, seen in profile, watching someone across the room, lips closed.", "chars": ["clara"], "plate": true}
+      ]},
+     {"speaker": "clara", "loc": "law_office",
+      "text": {"en": "You knew I would come here this morning. You knew before I did.",
+               "tr": "Bu sabah buraya geleceğimi biliyordunuz. Hem de benden önce."},
+      "shots": [
+        {"desc": "{clara} sits in the chair in {loc}, facing the camera, cool and polite.", "chars": ["clara"], "plate": true}
+      ]},
+     {"speaker": "vivienne", "loc": "law_office",
+      "text": {"en": "In this family, we do not follow people, Clara. We simply know where they will go.",
+               "tr": "Bu ailede kimsenin peşine düşmeyiz Clara. Nereye gideceklerini zaten biliriz."},
+      "shots": [
+        {"desc": "{vivienne} sits in the armchair in {loc}, facing the camera, perfectly calm.", "chars": ["vivienne"], "plate": true}
+      ]},
+     {"speaker": "vivienne", "loc": "law_office",
+      "text": {"en": "Now, Thomas. The papers I asked you for last week. Are they ready?",
+               "tr": "Evet, Thomas. Geçen hafta senden istediğim belgeler. Hazır mı?"},
+      "shots": [
+        {"desc": "{vivienne} sits in the armchair in {loc}, seen in profile, looking towards the desk.", "chars": ["vivienne"], "plate": true}
+      ]},
+     {"speaker": "thomas", "loc": "law_office",
+      "text": {"en": "Drafted, Vivienne. Not signed. You asked me to draft them, not to like them.",
+               "tr": "Taslağı hazır, Vivienne. İmzalanmadı. Benden hazırlamamı istediniz, beğenmemi değil."},
+      "shots": [
+        {"desc": "{thomas} sits behind his desk in {loc}, facing the camera, dry and tired.", "chars": ["thomas"], "plate": true}
+      ]},
+     {"speaker": "clara", "loc": "law_office",
+      "text": {"en": "What papers? What have you asked him to draw up behind everyone's back?",
+               "tr": "Ne belgesi? Herkesten gizli ona neyi hazırlattınız?"},
+      "shots": [
+        {"desc": "{clara} sits in the chair in {loc}, facing the camera, alarmed.", "chars": ["clara"], "plate": true}
+      ]},
+     {"speaker": "vivienne", "loc": "law_office",
+      "text": {"en": "Papers that allow this family to provide for your sister's child. Schooling. A proper home. A future.",
+               "tr": "Bu ailenin, ablanın çocuğunun bütün ihtiyaçlarını karşılamasını sağlayacak belgeler. Okul. Düzgün bir ev. Bir gelecek."},
+      "shots": [
+        {"desc": "{vivienne} sits in the armchair in {loc}, facing the camera, gracious and cold.", "chars": ["vivienne"], "plate": true}
+      ]},
+     {"speaker": "clara", "loc": "law_office",
+      "text": {"en": "Provide for. What a kind way to say buy. You want to buy my sister's son.",
+               "tr": "İhtiyaçlarını karşılamak. Satın almak için ne kibar bir söz. Ablamın oğlunu satın almak istiyorsunuz."},
+      "shots": [
+        {"desc": "{clara} sits in the chair in {loc}, facing the camera, a bitter smile.", "chars": ["clara"], "plate": true}
+      ]},
+     {"speaker": "vivienne", "loc": "law_office",
+      "text": {"en": "Everything has a price, my dear. The only vulgar thing is pretending otherwise. You will learn that, as I did.",
+               "tr": "Her şeyin bir bedeli vardır, canım. Tek bayağılık, öyle değilmiş gibi davranmaktır. Sen de öğreneceksin, benim öğrendiğim gibi."},
+      "shots": [
+        {"desc": "{vivienne} sits in the armchair in {loc}, facing the camera, pearls at her throat.", "chars": ["vivienne"], "plate": true}
+      ]},
+     {"speaker": "clara", "loc": "law_office",
+      "text": {"en": "Then she turned the price on me, the way she always did.",
+               "tr": "Sonra o bedeli, her zaman yaptığı gibi bana çevirdi."},
+      "shots": [
+        {"desc": "{vivienne} sits in the armchair in {loc}, seen in profile, eyes narrowing, lips closed.", "chars": ["vivienne"], "plate": true,
+         "clip": "Her eyes narrow slightly as she turns her head. The camera holds still."}
+      ]},
+     {"speaker": "vivienne", "loc": "law_office",
+      "text": {"en": "Your little flat in town. I will pay for it, for the rest of your life. All you need to do is come back to the wedding.",
+               "tr": "Kasabadaki o küçük dairen. Ömrünün sonuna kadar parasını ben öderim. Tek yapman gereken düğüne geri dönmek."},
+      "shots": [
+        {"desc": "{vivienne} sits in the armchair in {loc}, facing the camera, almost kind.", "chars": ["vivienne"], "plate": true}
+      ]},
+     {"speaker": "clara", "loc": "law_office",
+      "text": {"en": "Two days ago you offered me my mother for a wedding. Today, a flat. What will it be tomorrow?",
+               "tr": "İki gün önce düğün karşılığında bana annemi teklif ettiniz. Bugün bir daire. Yarın ne olacak?"},
+      "shots": [
+        {"desc": "{clara} sits upright in the chair in {loc}, facing the camera, her voice shaking.", "chars": ["clara"], "plate": true}
+      ]},
+     {"speaker": "clara", "loc": "law_office",
+      "text": {"en": "Thomas was looking at his desk. He had said almost nothing since she came in, and I understood that silence was his only protest.",
+               "tr": "Thomas masasına bakıyordu. O içeri girdiğinden beri neredeyse hiçbir şey söylememişti. Bu sessizliğin onun tek itirazı olduğunu anladım."},
+      "shots": [
+        {"desc": "{thomas} sits behind his desk in {loc}, looking down at it, lips closed.", "chars": ["thomas"], "plate": true,
+         "clip": "His eyes stay lowered as the light shifts across the desk. The camera holds still."}
+      ]},
+     {"speaker": "clara", "loc": "law_office",
+      "text": {"en": "Nora will never sign your papers. She does not need your money, and neither do I.",
+               "tr": "Nora belgelerinizi asla imzalamaz. Sizin paranıza ihtiyacı yok. Benim de yok."},
+      "shots": [
+        {"desc": "{clara} sits in the chair in {loc}, facing the camera, chin raised.", "chars": ["clara"], "plate": true}
+      ]},
+     {"speaker": "vivienne", "loc": "law_office",
+      "text": {"en": "Need has nothing to do with it, Clara. It never has, not in this family.",
+               "tr": "Bunun ihtiyaçla hiçbir ilgisi yok, Clara. Bu ailede hiçbir zaman olmadı."},
+      "shots": [
+        {"desc": "{vivienne} sits in the armchair in {loc}, facing the camera, unmoved.", "chars": ["vivienne"], "plate": true}
+      ]},
+     {"speaker": "clara", "loc": "law_office",
+      "text": {"en": "She rose, smoothed her navy skirt and looked at me the way she looked at the portraits in her corridor.",
+               "tr": "Ayağa kalktı, lacivert eteğini düzeltti ve bana koridorundaki portrelere baktığı gibi baktı."},
+      "shots": [
+        {"desc": "{vivienne} stands in the middle of {loc}, seen in profile, looking down at someone seated, lips closed.", "chars": ["vivienne"], "plate": true}
+      ]},
+     {"speaker": "vivienne", "loc": "law_office",
+      "text": {"en": "That child belongs in my family, Clara. And my family will have him, whatever it costs.",
+               "tr": "O çocuk benim aileme ait, Clara. Ve bedeli ne olursa olsun, ailem onu alacak."},
+      "shots": [
+        {"desc": "{vivienne} stands in {loc}, facing the camera, calm and cold.", "chars": ["vivienne"], "plate": true,
+         "clip": "She lifts her chin slightly and holds the gaze. Slow camera push-in."}
+      ]}
+   ]},
+  {"number": 11,
+   "summary": "Clara drives to the cottage and warns Nora about Vivienne's papers and her claim on Leo. Nora is frightened but stubborn: she was sent away once as a child and will not run again, and she still refuses to tell Clara what she knows about Adrian. Then she shows Clara a letter from her landlord: the cottage was sold that morning, and the buyer is Vivienne Hale.",
+   "tags": ["nora", "cottage", "leo", "landlord", "letter", "sold", "vivienne", "threat"],
+   "cliff_type": "threat",
+   "youtube": {"en": {"line": "My sister refused to run. Then a letter told us who had bought the roof over her son's head."},
+               "tr": {"line": "Ablam kaçmayı reddetti. Sonra bir mektup, oğlunun başını sokacağı evi kimin satın aldığını söyledi."}},
+   "clock": {"story_day": 3, "time": "12:30"},
+   "state_changes": [
+     {"who": "clara", "where": "nora_cottage"},
+     {"who": "nora", "outfit": "sweater"}
+   ],
+   "beats": [
+     {"speaker": "clara", "loc": "nora_cottage",
+      "text": {"en": "Nora was folding tiny clothes when I told her.",
+               "tr": "Ona anlattığımda Nora minicik giysileri katlıyordu."},
+      "shots": [
+        {"desc": "{nora} sits at a wooden table in {loc} beside a small pile of folded baby clothes, seen in profile, lips closed.", "chars": ["nora"], "plate": true,
+         "clip": "Soft window light shifts across her face. The camera holds still."}
+      ]},
+     {"speaker": "clara", "loc": "nora_cottage",
+      "text": {"en": "Every word of it. The papers, the flat, the way Vivienne said my family as if it were a country.",
+               "tr": "Her kelimesini. Belgeleri, daireyi, Vivienne'in ailem derken sanki bir ülkeden söz eder gibi konuşmasını."},
+      "shots": [
+        {"desc": "{clara} stands by the table in {loc}, facing the camera, still in her coat.", "chars": ["clara"], "plate": true}
+      ]},
+     {"speaker": "nora", "loc": "nora_cottage",
+      "text": {"en": "She said that? She actually said they will have him?",
+               "tr": "Bunu mu dedi? Gerçekten onu alacaklarını mı söyledi?"},
+      "shots": [
+        {"desc": "{nora} sits at the table in {loc}, looking up at the camera, frightened.", "chars": ["nora"], "plate": true}
+      ]},
+     {"speaker": "clara", "loc": "nora_cottage",
+      "text": {"en": "In front of her own lawyer, Nora. She did not even lower her voice.",
+               "tr": "Kendi avukatının önünde, Nora. Sesini bile alçaltmadı."},
+      "shots": [
+        {"desc": "{clara} stands in {loc}, facing the camera, grave.", "chars": ["clara"], "plate": true}
+      ]},
+     {"speaker": "clara", "loc": "nora_cottage",
+      "text": {"en": "Nora stopped folding. Then she began again, slower, folding the same small sleeve twice.",
+               "tr": "Nora katlamayı bıraktı. Sonra yeniden başladı, daha yavaş. Aynı küçük kolu iki kez katladı."},
+      "shots": [
+        {"desc": "A tiny folded baby sleeve on a wooden table in {loc}, soft light, no people.", "chars": [], "plate": true}
+      ]},
+     {"speaker": "clara", "loc": "nora_cottage",
+      "text": {"en": "Nora, you have to take Leo and go. Somewhere far from here. Today, if you can.",
+               "tr": "Nora, Leo'yu alıp gitmelisin. Buradan uzak bir yere. Mümkünse bugün."},
+      "shots": [
+        {"desc": "{clara} on the left, {nora} on the right, facing each other across the table in {loc}.", "chars": ["clara", "nora"], "plate": true}
+      ]},
+     {"speaker": "nora", "loc": "nora_cottage",
+      "text": {"en": "Go where, Clara? I have done that once already. I was four years old.",
+               "tr": "Nereye, Clara? Bunu bir kez yaptım zaten. Dört yaşındaydım."},
+      "shots": [
+        {"desc": "{nora} sits at the table in {loc}, facing the camera, her voice tight.", "chars": ["nora"], "plate": true}
+      ]},
+     {"speaker": "nora", "loc": "nora_cottage",
+      "text": {"en": "Nobody asked me then. One morning I was simply somewhere else, with strangers who said they were my parents now.",
+               "tr": "O zaman kimse bana sormadı. Bir sabah kendimi başka bir yerde buldum, artık annem babam olduklarını söyleyen yabancıların yanında."},
+      "shots": [
+        {"desc": "{nora} sits at the table in {loc}, seen in profile, looking at nothing, lips closed.", "chars": ["nora"], "plate": true,
+         "clip": "Her eyes lower and she draws a slow breath. The camera holds still."}
+      ]},
+     {"speaker": "clara", "loc": "nora_cottage",
+      "text": {"en": "I looked at my sister and saw a stubbornness I knew. I saw it every morning in my own face.",
+               "tr": "Ablama baktım ve tanıdığım bir inat gördüm. Her sabah kendi yüzümde gördüğüm inadı."},
+      "shots": [
+        {"desc": "{clara} stands in {loc}, seen in profile, looking down at someone seated, lips closed.", "chars": ["clara"], "plate": true}
+      ]},
+     {"speaker": "nora", "loc": "nora_cottage",
+      "text": {"en": "I was sent away once, Clara. I will not run again. Not from her, and not with my son.",
+               "tr": "Bir kez uzaklara gönderildim, Clara. Bir daha kaçmayacağım. Ne ondan, ne de oğlumla."},
+      "shots": [
+        {"desc": "{nora} sits at the table in {loc}, facing the camera, stubborn and shaking.", "chars": ["nora"], "plate": true}
+      ]},
+     {"speaker": "clara", "loc": "nora_cottage",
+      "text": {"en": "Then let me help you. Tell me what you know about Adrian, and we can fight her together.",
+               "tr": "O zaman yardım etmeme izin ver. Adrian hakkında bildiklerini anlat, ona karşı birlikte savaşalım."},
+      "shots": [
+        {"desc": "{clara} stands by the table in {loc}, facing the camera, pleading.", "chars": ["clara"], "plate": true}
+      ]},
+     {"speaker": "nora", "loc": "nora_cottage",
+      "text": {"en": "You can help me by staying, Clara. That is all I can ask of you today.",
+               "tr": "Kalarak yardım edebilirsin, Clara. Bugün senden isteyebileceğim tek şey bu."},
+      "shots": [
+        {"desc": "{nora} sits at the table in {loc}, facing the camera, eyes wet.", "chars": ["nora"], "plate": true}
+      ]},
+     {"speaker": "clara", "loc": "nora_cottage",
+      "text": {"en": "From the next room came a small sound. Leo, turning in his sleep. Nora was on her feet before I had properly heard it.",
+               "tr": "Yan odadan küçük bir ses geldi. Leo uykusunda dönmüştü. Ben sesi doğru dürüst duymadan Nora ayağa fırlamıştı."},
+      "shots": [
+        {"desc": "A tiny baby asleep under a pale blue blanket in a white crib in {loc}, soft curtained light, no people.", "chars": [], "plate": true,
+         "clip": "The blanket rises gently with a sleeping breath. Slow camera push-in."}
+      ]},
+     {"speaker": "clara", "loc": "nora_cottage",
+      "text": {"en": "When she came back, she was not holding baby clothes. She was holding a letter.",
+               "tr": "Geri döndüğünde elinde bebek giysileri yoktu. Bir mektup vardı."},
+      "shots": [
+        {"desc": "{nora} stands in a doorway of {loc}, one hand holding a folded letter, lips closed.", "chars": ["nora"], "plate": true}
+      ]},
+     {"speaker": "nora", "loc": "nora_cottage",
+      "text": {"en": "This came an hour ago, from my landlord. I did not understand it, so I put it away.",
+               "tr": "Bu bir saat önce geldi, ev sahibimden. Anlamadım, o yüzden kaldırdım."},
+      "shots": [
+        {"desc": "{nora} stands in {loc}, facing the camera, confused and pale.", "chars": ["nora"], "plate": true}
+      ]},
+     {"speaker": "clara", "loc": "nora_cottage",
+      "text": {"en": "Two short paragraphs on good paper. Polite, apologetic and final.",
+               "tr": "Kaliteli bir kâğıda yazılmış iki kısa paragraf. Kibar, mahcup ve kesin."},
+      "shots": [
+        {"desc": "A folded letter lying open on the wooden table of {loc}, no people.", "chars": [], "plate": true,
+         "clip": "A draught lifts one edge of the letter. The camera holds still."}
+      ]},
+     {"speaker": "clara", "loc": "nora_cottage",
+      "text": {"en": "The cottage was sold this morning, Nora. Sold, with you and Leo still living inside it.",
+               "tr": "Ev bu sabah satılmış, Nora. Sen ve Leo hâlâ içinde yaşarken satılmış."},
+      "shots": [
+        {"desc": "{clara} stands by the table in {loc}, facing the camera, horrified.", "chars": ["clara"], "plate": true}
+      ]},
+     {"speaker": "nora", "loc": "nora_cottage",
+      "text": {"en": "Sold? To whom? Who buys a little house like this in a single morning?",
+               "tr": "Satılmış mı? Kime? Böyle küçük bir evi tek bir sabahta kim alır?"},
+      "shots": [
+        {"desc": "{nora} stands in {loc}, facing the camera, her voice breaking.", "chars": ["nora"], "plate": true}
+      ]},
+     {"speaker": "clara", "loc": "nora_cottage",
+      "text": {"en": "I read the buyer's name twice, though I knew it before I reached the end of the line. Vivienne Hale.",
+               "tr": "Alıcının adını iki kez okudum, gerçi satırın sonuna gelmeden biliyordum. Vivienne Hale."},
+      "shots": [
+        {"desc": "{clara} stands in {loc}, looking down, her face frozen, lips closed.", "chars": ["clara"], "plate": true,
+         "clip": "Her eyes lift slowly from the table. Slow camera push-in."}
+      ]}
+   ]}
+]}

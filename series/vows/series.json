@@ -1,0 +1,301 @@
+{
+  "series": "Vows & Lies",
+  "series_i18n": {
+    "tr": "Yeminler ve Yalanlar"
+  },
+  "title_prefix": "Vows & Lies",
+  "style": "Cinematic polished digital illustration with realistic proportions, lifelike skin, light and fabric materials, smooth clean rendering with no visible brushstrokes, glossy romantic drama mood, warm golden rim light, shallow depth of field, rich jewel tones.",
+  "clip_style_tag": "Polished realistic digital animation. ",
+  "visual_look": {"subject": "a painted-style drama", "style": "soft or painterly rendering"},
+  "speech_i18n": {
+    "tr": {
+      "voice": "design",
+      "delivery": false,
+      "spoken_names": {"Clara": "Klara", "Vivienne": "Viviyen", "Richard": "Riçırd", "Hale": "Heyl", "Thomas": "Tomas", "Reed": "Riid"},
+      "pauses": {"same_speaker": 0.35, "new_speaker": 0.6, "new_place": 0.9}
+    }
+  },
+  "voices": {
+    "clara": {
+      "design": "A woman in her late twenties, soft low intimate voice, slow pace, tense and emotional, like a quiet confession",
+      "ref_text": "I remember every detail of that morning. The light, the flowers, the silence in the house. I thought it was the happiest day of my life.",
+      "ref_text_i18n": {
+        "tr": "O sabahın her ayrıntısını hatırlıyorum. Işık, çiçekler, evdeki sessizlik. Hayatımın en mutlu günü olduğunu sanmıştım."
+      },
+      "caption_color": "FFFFFF",
+      "words_per_second": 2.13
+    },
+    "vivienne": {
+      "design": "An elegant woman in her sixties, cold refined commanding voice, slow precise diction, upper class and composed",
+      "ref_text": "In this family, we do not raise our voices. We do not explain ourselves. And we never, ever, apologise in public.",
+      "ref_text_i18n": {
+        "tr": "Bu ailede sesimizi yükseltmeyiz. Kendimizi açıklamayız. Ve asla, ama asla, herkesin önünde özür dilemeyiz."
+      },
+      "caption_color": "F2D48A",
+      "words_per_second": 2.92
+    },
+    "adrian": {
+      "design": "A man in his early thirties, deep warm voice, quiet and strained, speaking under his breath",
+      "ref_text": "I never meant for you to find out like this. I wanted to tell you. I tried, so many times, and every time I lost my nerve.",
+      "ref_text_i18n": {
+        "tr": "Bunu böyle öğrenmeni hiç istemedim. Sana anlatmak istedim. Denedim, defalarca, ama her seferinde cesaretimi kaybettim."
+      },
+      "caption_color": "9CC8FF",
+      "words_per_second": 2.84
+    },
+    "nora": {
+      "design": "A young woman in her late twenties, gentle clear voice, nervous but determined",
+      "ref_text": "I have been looking for you for a very long time. I almost turned back at the gate. But I could not leave without seeing your face.",
+      "ref_text_i18n": {
+        "tr": "Seni çok uzun zamandır arıyorum. Kapıda neredeyse geri dönüyordum. Ama yüzünü görmeden gidemezdim."
+      },
+      "caption_color": "A8F0C8",
+      "words_per_second": 2.73
+    },
+    "thomas": {
+      "design": "A man in his fifties, dry measured baritone, polite and careful, a lawyer choosing every word",
+      "ref_text": "I can tell you what the documents say. What they mean is a different question, and that one costs more.",
+      "ref_text_i18n": {
+        "tr": "Size belgelerde ne yazdığını söyleyebilirim. Ne anlama geldikleri ise ayrı bir soru ve onun bedeli daha yüksek."
+      },
+      "caption_color": "D9D9D9",
+      "words_per_second": 2.8
+    },
+    "elena": {
+      "design": "A woman in her fifties, soft husky voice, slow and fragile but clear, someone who has not spoken freely for years",
+      "ref_text": "They told me you would forget me. I counted the years by your birthdays. Every one of them, I lit a candle.",
+      "ref_text_i18n": {
+        "tr": "Bana beni unutacağını söylediler. Yılları senin doğum günlerinle saydım. Her birinde bir mum yaktım."
+      },
+      "caption_color": "F5B8C8",
+      "words_per_second": 2.4
+    }
+  },
+  "characters": {
+    "clara": {
+      "noun": "the auburn-haired bride",
+      "look": "a bride in her late twenties with auburn hair pinned in a low bun with loose strands, green eyes and light freckles, wearing an ivory lace wedding dress with long sleeves and a thin veil"
+    },
+    "adrian": {
+      "noun": "the dark-haired groom",
+      "look": "a tall man in his early thirties with short dark brown hair, a clean-shaven strong jaw and grey eyes, wearing a navy three-piece suit with a white rose boutonniere"
+    },
+    "vivienne": {
+      "noun": "the older woman in black with a silver chignon",
+      "look": "an elegant woman in her sixties with silver hair in a tight chignon, sharp cheekbones and pale blue eyes, wearing a black high-collared dress and a triple-strand pearl necklace"
+    },
+    "nora": {
+      "noun": "the blonde woman in the white coat",
+      "look": "a woman in her late twenties with shoulder-length honey-blonde hair, green eyes and light freckles, wearing a long white wool coat and a pale blue scarf"
+    },
+    "clara@casual": {
+      "noun": "the auburn-haired woman",
+      "look": "a woman in her late twenties with auburn hair in a loose low bun with loose strands, green eyes and light freckles, wearing a cream cable-knit sweater and blue jeans"
+    },
+    "clara@coat": {
+      "noun": "the auburn-haired woman in the camel coat",
+      "look": "a woman in her late twenties with auburn hair in a loose low bun with loose strands, green eyes and light freckles, wearing a long camel wool coat over a cream sweater"
+    },
+    "adrian@casual": {
+      "noun": "the dark-haired man in the navy sweater",
+      "look": "a tall man in his early thirties with short dark brown hair, a clean-shaven strong jaw and grey eyes, wearing a light blue shirt under a navy crew-neck sweater"
+    },
+    "vivienne@suit": {
+      "noun": "the older woman in the navy suit",
+      "look": "an elegant woman in her sixties with silver hair in a tight chignon, sharp cheekbones and pale blue eyes, wearing a tailored navy skirt suit and a single strand of pearls"
+    },
+    "nora@sweater": {
+      "noun": "the blonde woman in the grey sweater",
+      "look": "a woman in her late twenties with shoulder-length honey-blonde hair, green eyes and light freckles, wearing a soft grey knit sweater"
+    },
+    "thomas": {
+      "noun": "the grey-suited lawyer with glasses",
+      "look": "a lean man in his fifties with short greying hair, thin rimless glasses and a neat grey beard, wearing a charcoal grey suit, white shirt and dark tie"
+    },
+    "elena": {
+      "noun": "the auburn-greying woman in the beige cardigan",
+      "look": "a slender woman in her fifties with long auburn hair streaked with grey, green eyes and fine freckles, wearing a beige knit cardigan over a long dark skirt"
+    }
+  },
+  "locations": {
+    "dressing_room": {
+      "noun": "the bridal dressing room",
+      "look": "a bright bridal dressing room in a seaside mansion with a tall arched window, sheer white curtains, a vanity with an oval gilded mirror and vases of white peonies",
+      "seed": 349762371
+    },
+    "corridor": {
+      "noun": "the mansion corridor",
+      "look": "a long mansion corridor with a red runner carpet, tall windows on one side and gilded oil portraits on the other"
+    },
+    "rose_garden": {
+      "noun": "the rose garden",
+      "look": "a walled rose garden above the sea with a stone path and a white pergola covered in white and blush roses, in late-morning sun"
+    },
+    "chapel_gate": {
+      "noun": "the chapel gate",
+      "look": "a tall wrought-iron gate at the end of a cypress-lined gravel drive, with a small stone chapel and its bell tower behind"
+    },
+    "terrace": {
+      "noun": "the stone terrace",
+      "look": "wide grey stone terrace steps of a seaside mansion with a table of champagne flutes and white flowers"
+    },
+    "library": {
+      "noun": "the dark library",
+      "look": "a dark wood-panelled library in a seaside mansion with tall bookshelves, a green leather armchair, a marble fireplace and a vase of white lilies, lit by one tall window"
+    },
+    "clara_flat": {
+      "noun": "the small flat",
+      "look": "a small bright city flat with white walls, a worn blue sofa, a kitchen counter with two mugs, stacked books and a rain-streaked window"
+    },
+    "nora_cottage": {
+      "noun": "the seaside cottage",
+      "look": "a small whitewashed seaside cottage room with a wooden crib, a faded armchair, a low table with baby bottles and a window over grey sea"
+    },
+    "law_office": {
+      "noun": "the law office",
+      "look": "an old-fashioned law office with dark oak panelling, a large desk with neat files and a green banker's lamp, framed diplomas and a window over a rainy street"
+    },
+    "coast_road": {
+      "noun": "the coast road",
+      "look": "a narrow winding coastal road on a cliff above the sea with a white metal guardrail, low grey clouds and wind-bent grass"
+    },
+    "hospital": {
+      "noun": "the hospital corridor",
+      "look": "a quiet hospital maternity corridor with pale green walls, a polished floor, a nurses' desk and a window into a nursery"
+    },
+    "care_home": {
+      "noun": "the care home room",
+      "look": "a simple room in an old countryside care home with a narrow bed, a chair by a lace-curtained window, a small table with a candle and a garden outside"
+    }
+  },
+  "music": {
+    "tags": "slow emotional piano and warm strings, suspenseful romantic drama underscore, minor key, tension building toward the end, cinematic, intimate, no drums",
+    "bpm": 66,
+    "seconds": 180
+  },
+  "end_card_seconds": 2.6,
+  "youtube": {
+    "channel_id": null,
+    "playlist_id": null,
+    "category_id": "24",
+    "tags": [
+      "drama",
+      "romance",
+      "soap opera",
+      "wedding",
+      "family secrets",
+      "story",
+      "series",
+      "ai animation"
+    ],
+    "publish_times_utc": [
+      "13:00",
+      "18:00",
+      "23:00"
+    ],
+    "description_footer": "A new episode every day. Made with AI-generated images, video and voices.",
+    "hashtags": {"en": ["#aidrama", "#shortdrama", "#vowsandlies"], "tr": ["#shorts", "#dizi", "#yeminlerveyalanlar"]},
+    "publish_delay_days": 1,
+    "compilation_note": "Weekly compilation (ruling 61): blocks of 21 episodes, one long video per channel. With schedule false a compilation goes up private with no publish time (look at it in Studio first); with true every week gets publish_time_utc after its last episode.",
+    "compilation": {"episodes": 21, "publish_time_utc": "20:30", "schedule": true},
+    "channels_note": "Put your channel id (UC...) and season playlist id (PL...) here. A placeholder YOUR_... counts as not set: no channel id means no real upload (a dry run still works); no playlist id means no playlist.",
+    "channels": {
+      "en": {
+        "key": "main",
+        "channel_id": "YOUR_CHANNEL_ID",
+        "playlist_id": "YOUR_PLAYLIST_ID"
+      }
+    },
+    "channels_parked_note": "Turkish upload is off. To turn it on, move channels_parked.tr back into channels and fill its ids; Turkish is still produced every night.",
+    "channels_parked": {
+      "tr": {
+        "key": "tr",
+        "channel_id": null,
+        "playlist_id": null
+      }
+    }
+  },
+  "cover_style": {
+    "shot": "first",
+    "title_color": "F2D48A",
+    "band_color": "000000"
+  },
+  "wardrobe": {
+    "clara": {
+      "wedding": "clara",
+      "casual": "clara@casual",
+      "coat": "clara@coat"
+    },
+    "adrian": {
+      "wedding": "adrian",
+      "casual": "adrian@casual"
+    },
+    "vivienne": {
+      "black": "vivienne",
+      "suit": "vivienne@suit"
+    },
+    "nora": {
+      "coat": "nora",
+      "sweater": "nora@sweater"
+    },
+    "thomas": {
+      "suit": "thomas"
+    },
+    "elena": {
+      "cardigan": "elena"
+    }
+  },
+  "languages": [
+    "en",
+    "tr"
+  ],
+  "names": {
+    "en": [
+      "Clara",
+      "Adrian",
+      "Vivienne",
+      "Nora",
+      "Thomas",
+      "Reed",
+      "Elena",
+      "Richard",
+      "Hale",
+      "Hales",
+      "Leo",
+      "Mrs",
+      "Mr",
+      "Mum",
+      "Mother",
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "tr": [
+      "Clara",
+      "Adrian",
+      "Vivienne",
+      "Nora",
+      "Thomas",
+      "Reed",
+      "Elena",
+      "Richard",
+      "Hale",
+      "Hale'ler",
+      "Leo",
+      "Bayan",
+      "Bay",
+      "Anne",
+      "Pazartesi",
+      "Salı",
+      "Çarşamba",
+      "Perşembe",
+      "Cuma",
+      "Cumartesi",
+      "Pazar"
+    ]
+  }
+}

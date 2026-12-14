@@ -1,0 +1,428 @@
+{
+ "id": "s01e20",
+ "number": 20,
+ "title": "Her Signature",
+ "next_title": "The Car at Dawn",
+ "title_i18n": {
+  "tr": "Onun İmzası"
+ },
+ "next_title_i18n": {
+  "tr": "Şafaktaki Araba"
+ },
+ "youtube_i18n": {
+  "en": {
+   "line": "A midnight look at the paper meant to take the baby, and a signature that should not be there.",
+   "title": "My sister would never sign this"
+  },
+  "tr": {
+   "line": "Bebeği almak için hazırlanan kâğıda gece yarısı bir bakış, ve orada olmaması gereken bir imza.",
+   "title": "Kardeşim bunu asla imzalamaz"
+  }
+ },
+ "opening": {"beat": "b19", "from": "start"},
+ "cover": {"loc": "library", "refs": ["clara@coat"], "prompt": "{clara@coat} at night by lamplight staring at the last page of a document with a signature at the bottom, her hand over her mouth", "hook": "She already signed", "hook_i18n": {"tr": "Çoktan imzalamış"}},
+ "beats": [
+  {
+   "id": "b01",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "library",
+   "text": "The library lamp was on. Thomas had not gone home.",
+   "text_i18n": {
+    "tr": "Kütüphanenin lambası yanıyordu. Thomas eve gitmemişti."
+   },
+   "shots": [
+    {
+     "id": "b01a",
+     "refs": [
+      "thomas"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{thomas} sits at a long table in {loc} under a single lamp, seen in profile, lips closed.",
+     "i2v": "The lamplight flickers faintly across his face. Slow camera push-in.",
+     "i2v_rank": 1
+    }
+   ]
+  },
+  {
+   "id": "b02",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "library",
+   "text": "Nora had barely spoken to me all evening. Once she and Leo were asleep in my flat, I drove back to the mansion.",
+   "text_i18n": {
+    "tr": "Nora bütün akşam benimle neredeyse hiç konuşmamıştı. O ve Leo benim evde uyuyunca arabaya binip konağa geri döndüm."
+   },
+   "shots": [
+    {
+     "id": "b02a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{clara@coat} stands in the doorway of {loc}, seen in profile, lips closed."
+    }
+   ]
+  },
+  {
+   "id": "b03",
+   "speaker": "thomas",
+   "kind": "dialogue",
+   "loc": "library",
+   "text": "Clara. You shouldn't be here at this hour. Mrs Hale is upstairs, and she does not sleep deeply.",
+   "text_i18n": {
+    "tr": "Clara. Bu saatte burada olmamalısınız. Bayan Hale yukarıda, ve uykusu hafiftir."
+   },
+   "shots": [
+    {
+     "id": "b03a",
+     "refs": [
+      "thomas"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{thomas} sits at the table in {loc}, looking up, startled."
+    }
+   ]
+  },
+  {
+   "id": "b04",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "library",
+   "text": "Neither do I, these days. You're getting ready for tomorrow, aren't you? For noon.",
+   "text_i18n": {
+    "tr": "Benimki de öyle, bu aralar. Yarına hazırlanıyorsunuz, değil mi? Öğlene."
+   },
+   "shots": [
+    {
+     "id": "b04a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "{clara@coat} stands just inside {loc}, coat still on, steady."
+    }
+   ]
+  },
+  {
+   "id": "b05",
+   "speaker": "thomas",
+   "kind": "dialogue",
+   "loc": "library",
+   "text": "I read what I must read aloud at noon. I like to know my words before I say them.",
+   "text_i18n": {
+    "tr": "Öğlen yüksek sesle okumam gerekeni okuyorum. Söylemeden önce sözlerimi bilmeyi severim."
+   },
+   "shots": [
+    {
+     "id": "b05a",
+     "refs": [
+      "thomas"
+     ],
+     "move": "drift",
+     "prompt": "Close on {thomas} in {loc}, glasses low on his nose."
+    }
+   ]
+  },
+  {
+   "id": "b06",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "library",
+   "text": "Three cups of cold tea stood beside him. He had been here for hours, reading the same pages.",
+   "text_i18n": {
+    "tr": "Yanında üç fincan soğumuş çay duruyordu. Saatlerdir buradaydı, aynı sayfaları okuyordu."
+   },
+   "shots": [
+    {
+     "id": "b06a",
+     "refs": [],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "Three cups of cold tea on the long table in {loc} beside a stack of papers, lamplight."
+    }
+   ]
+  },
+  {
+   "id": "b07",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "library",
+   "text": "Behind him the safe in the wall stood open. Folders, envelopes, a small box tied with ribbon.",
+   "text_i18n": {
+    "tr": "Arkasında duvardaki kasa açıktı. Dosyalar, zarflar, kurdeleyle bağlanmış küçük bir kutu."
+   },
+   "shots": [
+    {
+     "id": "b07a",
+     "refs": [],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "A steel safe set into the wood panelling of {loc}, its heavy door open, folders and envelopes inside.",
+     "i2v": "Lamplight glints on the open steel door. Slow camera push-in.",
+     "i2v_rank": 2
+    }
+   ]
+  },
+  {
+   "id": "b08",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "library",
+   "text": "Is that the paper she wants read? Let me see it, Thomas. Only that one, nothing else.",
+   "text_i18n": {
+    "tr": "Okunmasını istediği kâğıt bu mu? Göreyim onu, Thomas. Sadece onu, başka hiçbir şeyi değil."
+   },
+   "shots": [
+    {
+     "id": "b08a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "{clara@coat} stands beside the table in {loc}, looking down at him."
+    }
+   ]
+  },
+  {
+   "id": "b09",
+   "speaker": "thomas",
+   "kind": "dialogue",
+   "loc": "library",
+   "text": "Yesterday I asked you to choose. Your mother, or the child's papers. Have you chosen?",
+   "text_i18n": {
+    "tr": "Dün sizden bir seçim yapmanızı istedim. Anneniz mi, çocuğun belgeleri mi. Seçtiniz mi?"
+   },
+   "shots": [
+    {
+     "id": "b09a",
+     "refs": [
+      "thomas"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{thomas} sits at the table in {loc}, watching her carefully."
+    }
+   ]
+  },
+  {
+   "id": "b10",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "library",
+   "text": "I choose Nora. My mother has waited thirty years. Leo can't wait until noon.",
+   "text_i18n": {
+    "tr": "Nora'yı seçiyorum. Annem otuz yıl bekledi. Leo öğlene kadar bekleyemez."
+   },
+   "shots": [
+    {
+     "id": "b10a",
+     "refs": [
+      "clara@coat"
+     ],
+     "move": "push_in",
+     "prompt": "Close on {clara@coat} in {loc}, eyes wet but certain.",
+     "i2v": "She draws a slow breath and holds his gaze. The camera holds still.",
+     "i2v_rank": 3
+    }
+   ]
+  },
+  {
+   "id": "b11",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "library",
+   "text": "He looked at me for a long time. Then he looked at the door to the corridor.",
+   "text_i18n": {
+    "tr": "Uzun uzun yüzüme baktı. Sonra koridora açılan kapıya baktı."
+   },
+   "shots": [
+    {
+     "id": "b11a",
+     "refs": [
+      "thomas"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{thomas} sits at the table in {loc}, turning his head toward the door, uneasy, lips closed.",
+     "i2v": "He turns his head slowly toward the door. The camera holds still.",
+     "i2v_rank": 4
+    }
+   ]
+  },
+  {
+   "id": "b12",
+   "speaker": "thomas",
+   "kind": "dialogue",
+   "loc": "library",
+   "text": "This one paper. Not the rest of the safe. Whatever else is in there stays in there.",
+   "text_i18n": {
+    "tr": "Sadece bu kâğıt. Kasanın geri kalanı değil. İçinde ne varsa orada kalacak."
+   },
+   "shots": [
+    {
+     "id": "b12a",
+     "refs": [
+      "thomas"
+     ],
+     "move": "push_in",
+     "prompt": "Close on {thomas} in {loc}, voice low, firm."
+    }
+   ]
+  },
+  {
+   "id": "b13",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "library",
+   "text": "He closed the safe before he gave it to me. I heard the lock turn, and something in me turned with it.",
+   "text_i18n": {
+    "tr": "Kâğıdı bana vermeden önce kasayı kapattı. Kilidin döndüğünü duydum, içimde de bir şey döndü."
+   },
+   "shots": [
+    {
+     "id": "b13a",
+     "refs": [],
+     "plate": true,
+     "move": "hold",
+     "prompt": "The closed steel safe set into the wood panelling of {loc}, lamplight."
+    }
+   ]
+  },
+  {
+   "id": "b14",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "library",
+   "text": "It was a transfer of care. Leo's care, given to Vivienne Hale, to be raised as a Hale.",
+   "text_i18n": {
+    "tr": "Bir vesayet devriydi. Leo'nun bakımı Vivienne Hale'e veriliyordu, bir Hale olarak büyütülecekti."
+   },
+   "shots": [
+    {
+     "id": "b14a",
+     "refs": [],
+     "plate": true,
+     "move": "drift",
+     "prompt": "A thick document lying open on the long table in {loc} under the lamp."
+    }
+   ]
+  },
+  {
+   "id": "b15",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "library",
+   "text": "She can't do this. The mother has to agree. Nora would never agree to this, never.",
+   "text_i18n": {
+    "tr": "Bunu yapamaz. Annenin onay vermesi gerekir. Nora buna asla razı olmaz, asla."
+   },
+   "shots": [
+    {
+     "id": "b15a",
+     "refs": [
+      "clara@coat"
+     ],
+     "move": "push_in",
+     "prompt": "Close on {clara@coat} in {loc}, shaking her head."
+    }
+   ]
+  },
+  {
+   "id": "b16",
+   "speaker": "thomas",
+   "kind": "dialogue",
+   "loc": "library",
+   "text": "Read to the end, Clara. That is why I let you see it. Read to the very end.",
+   "text_i18n": {
+    "tr": "Sonuna kadar okuyun, Clara. Görmenize bu yüzden izin verdim. En sonuna kadar."
+   },
+   "shots": [
+    {
+     "id": "b16a",
+     "refs": [
+      "thomas"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "{thomas} sits at the table in {loc}, eyes lowered, troubled."
+    }
+   ]
+  },
+  {
+   "id": "b17",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "library",
+   "text": "Pages of polite words. Welfare, and provision, and the best interests of the child.",
+   "text_i18n": {
+    "tr": "Sayfalarca kibar kelime. Refah, güvence ve çocuğun üstün yararı."
+   },
+   "shots": [
+    {
+     "id": "b17a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara@coat} sits at the long table in {loc}, reading, face lit by the lamp, lips closed.",
+     "i2v": "Her eyes move slowly down the page. Slow camera push-in.",
+     "i2v_rank": 5
+    }
+   ]
+  },
+  {
+   "id": "b18",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "library",
+   "text": "Then the last page. A line for the mother's signature. It was not empty.",
+   "text_i18n": {
+    "tr": "Sonra son sayfa. Annenin imzası için bir satır. Boş değildi."
+   },
+   "shots": [
+    {
+     "id": "b18a",
+     "refs": [],
+     "plate": true,
+     "move": "drift",
+     "prompt": "The last page of a document on the table in {loc}, a single line near the bottom, lamplight."
+    }
+   ]
+  },
+  {
+   "id": "b19",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "library",
+   "text": "Nora's signature was already there. Neat and careful, and dated today.",
+   "text_i18n": {
+    "tr": "Nora'nın imzası zaten oradaydı. Düzgün, özenli ve bugünün tarihiyle."
+   },
+   "shots": [
+    {
+     "id": "b19a",
+     "refs": [],
+     "move": "push_in",
+     "prompt": "Close-up of the bottom of a document, a dark ink signature above a line, warm lamplight.",
+     "i2v": "The lamplight trembles over the ink. Slow camera push-in.",
+     "i2v_rank": 6
+    },
+    {
+     "id": "b19b",
+     "refs": [
+      "clara@coat"
+     ],
+     "move": "push_in",
+     "prompt": "Close on {clara@coat} in {loc}, frozen, lips closed."
+    }
+   ]
+  }
+ ]
+}

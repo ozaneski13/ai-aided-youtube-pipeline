@@ -1,0 +1,18 @@
+{
+  "id": "t01e01",
+  "number": 1,
+  "title": "First Fixture",
+  "next_title": "Second Fixture",
+  "title_i18n": {"tr": "İlk Fikstür"},
+  "next_title_i18n": {"tr": "İkinci Fikstür"},
+  "youtube_i18n": {"en": {"line": "A fixture hook."}, "tr": {"line": "Bir fikstür kancası."}},
+  "cover": {"loc": "lab", "refs": ["kim"], "prompt": "Close-up of {kim} in {loc}, startled.", "hook": "Too quiet?",
+            "hook_i18n": {"tr": "Fazla sessiz mi?"}},
+  "beats": [
+    {"id": "b01", "speaker": "kim", "kind": "narration", "loc": "lab", "text": "The lab was quiet.", "text_i18n": {"tr": "Laboratuvar sessizdi."},
+     "shots": [{"id": "b01a", "refs": ["kim"], "plate": true, "move": "push_in",
+                "prompt": "{kim} stands in {loc}.", "i2v": "She breathes. The camera holds.", "i2v_rank": 1}]},
+    {"id": "b02", "speaker": "lee", "kind": "dialogue", "loc": "lab", "text": "Too quiet.", "text_i18n": {"tr": "Fazla sessiz."},
+     "shots": [{"id": "b02a", "refs": [], "move": "hold", "prompt": "A white door in {loc}."}]}
+  ]
+}

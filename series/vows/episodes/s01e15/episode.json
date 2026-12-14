@@ -1,0 +1,432 @@
+{
+ "id": "s01e15",
+ "number": 15,
+ "title": "Mother or Child",
+ "next_title": "The Fever",
+ "title_i18n": {
+  "tr": "Anne mi, Çocuk mu"
+ },
+ "next_title_i18n": {
+  "tr": "Ateş"
+ },
+ "youtube_i18n": {
+  "en": {
+   "line": "The lawyer admits where the baby's papers are hidden, then makes Clara choose between her mother and the child.",
+   "title": "Choose: my mother or the baby"
+  },
+  "tr": {
+   "line": "Avukat bebeğin belgelerinin nerede saklandığını itiraf ediyor, sonra Clara'yı annesiyle çocuk arasında seçime zorluyor.",
+   "title": "Seç: annem mi, bebek mi?"
+  }
+ },
+ "opening": {"beat": "b18", "from": "start"},
+ "cover": {"loc": "law_office", "refs": ["thomas", "clara@coat"], "prompt": "{thomas} at a rain-streaked window, his glasses catching the light, {clara@coat} facing him with tense, torn eyes", "hook": "Mother or child?", "hook_i18n": {"tr": "Anne mi, çocuk mu?"}},
+ "beats": [
+  {
+   "id": "b01",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "law_office",
+   "text": "A man in a grey suit, Nora had said. I knew only one, and I knew where he worked.",
+   "text_i18n": {
+    "tr": "Gri takım elbiseli bir adam, demişti Nora. Ben öyle tek bir adam tanıyordum ve nerede çalıştığını biliyordum."
+   },
+   "shots": [
+    {
+     "id": "b01a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara@coat} stands in the doorway of {loc}, seen in profile, lips closed.",
+     "i2v": "Her hair moves slightly as she draws a breath. The camera holds still.",
+     "i2v_rank": 1
+    }
+   ]
+  },
+  {
+   "id": "b02",
+   "speaker": "thomas",
+   "kind": "dialogue",
+   "loc": "law_office",
+   "text": "Clara. I wondered which of you would come through that door first. You, or Mrs Hale.",
+   "text_i18n": {
+    "tr": "Clara. O kapıdan önce hanginizin gireceğini merak ediyordum. Siz mi, Bayan Hale mi?"
+   },
+   "shots": [
+    {
+     "id": "b02a",
+     "refs": [
+      "thomas"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{thomas} sits behind a wide wooden desk in {loc}, looking up over his glasses.",
+     "i2v": "He lowers his eyes slowly. The camera holds still.",
+     "i2v_rank": 2
+    }
+   ]
+  },
+  {
+   "id": "b03",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "law_office",
+   "text": "You collected Leo's birth certificate from the hospital. You signed for it. Don't tell me you didn't.",
+   "text_i18n": {
+    "tr": "Leo'nun doğum belgesini hastaneden siz aldınız. İmzayı siz attınız. Sakın inkâr etmeyin."
+   },
+   "shots": [
+    {
+     "id": "b03a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{clara@coat} stands in front of the desk in {loc}, chin raised, eyes fixed ahead."
+    }
+   ]
+  },
+  {
+   "id": "b04",
+   "speaker": "thomas",
+   "kind": "dialogue",
+   "loc": "law_office",
+   "text": "I won't deny it. I have never lied to you, Clara, not once. I have only kept quiet, which in this family is worse.",
+   "text_i18n": {
+    "tr": "İnkâr etmeyeceğim. Size hiç yalan söylemedim, Clara, bir kez bile. Sadece sustum, bu ailede bu daha da kötüsü."
+   },
+   "shots": [
+    {
+     "id": "b04a",
+     "refs": [
+      "thomas"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{thomas} sits behind the desk in {loc}, face calm and grave."
+    }
+   ]
+  },
+  {
+   "id": "b05",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "law_office",
+   "text": "He took off his glasses and rubbed his eyes. It was the first time he looked tired to me.",
+   "text_i18n": {
+    "tr": "Gözlüğünü çıkardı, gözlerini ovuşturdu. Onu ilk kez yorgun görüyordum."
+   },
+   "shots": [
+    {
+     "id": "b05a",
+     "refs": [
+      "thomas"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{thomas} sits behind the desk in {loc}, head lowered, eyes tired, lips closed.",
+     "i2v": "He breathes out slowly. Slow camera push-in.",
+     "i2v_rank": 3
+    }
+   ]
+  },
+  {
+   "id": "b06",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "law_office",
+   "text": "Who told you to collect it? Say her name. I want to hear you say it out loud.",
+   "text_i18n": {
+    "tr": "Kim söyledi size? Adını söyleyin. Sizin ağzınızdan duymak istiyorum."
+   },
+   "shots": [
+    {
+     "id": "b06a",
+     "refs": [
+      "clara@coat"
+     ],
+     "move": "hold",
+     "prompt": "Close on {clara@coat} in {loc}, jaw tight, eyes hard."
+    }
+   ]
+  },
+  {
+   "id": "b07",
+   "speaker": "thomas",
+   "kind": "dialogue",
+   "loc": "law_office",
+   "text": "Mrs Hale asked me to collect every paper concerning the child. I did what I was asked.",
+   "text_i18n": {
+    "tr": "Bayan Hale çocukla ilgili bütün belgeleri toplamamı istedi. Ben de isteneni yaptım."
+   },
+   "shots": [
+    {
+     "id": "b07a",
+     "refs": [
+      "thomas"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{thomas} sits behind the desk in {loc}, meeting her gaze steadily."
+    }
+   ]
+  },
+  {
+   "id": "b08",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "law_office",
+   "text": "And where are they now? In this office? In that drawer? In your pocket, next to your pen?",
+   "text_i18n": {
+    "tr": "Peki şimdi neredeler? Bu ofiste mi? Şu çekmecede mi? Cebinizde mi, kaleminizin yanında mı?"
+   },
+   "shots": [
+    {
+     "id": "b08a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara@coat} stands beside a tall bookcase in {loc}, looking around the room."
+    }
+   ]
+  },
+  {
+   "id": "b09",
+   "speaker": "thomas",
+   "kind": "dialogue",
+   "loc": "law_office",
+   "text": "In the library safe at the mansion. Locked. They stay there until Mrs Hale says otherwise.",
+   "text_i18n": {
+    "tr": "Konaktaki kütüphanenin kasasında. Kilitli. Bayan Hale aksini söyleyene kadar orada kalacaklar."
+   },
+   "shots": [
+    {
+     "id": "b09a",
+     "refs": [
+      "thomas"
+     ],
+     "move": "hold",
+     "prompt": "Close on {thomas} in {loc}, speaking quietly."
+    }
+   ]
+  },
+  {
+   "id": "b10",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "library",
+   "text": "The library again. Every road in that family ended in the same dark room.",
+   "text_i18n": {
+    "tr": "Yine kütüphane. O ailede bütün yollar aynı karanlık odaya çıkıyordu."
+   },
+   "shots": [
+    {
+     "id": "b10a",
+     "refs": [],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "A heavy dark steel safe set into the wood panelling of {loc}, lit by a single lamp.",
+     "i2v": "Lamplight flickers faintly on the steel door. Slow camera push-in.",
+     "i2v_rank": 4
+    }
+   ]
+  },
+  {
+   "id": "b11",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "law_office",
+   "text": "What does the certificate say, Thomas? Just tell me what is written on it.",
+   "text_i18n": {
+    "tr": "Belgede ne yazıyor, Thomas? Sadece üzerinde ne yazdığını söyleyin bana."
+   },
+   "shots": [
+    {
+     "id": "b11a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{clara@coat} stands in front of the desk in {loc}, leaning forward slightly."
+    }
+   ]
+  },
+  {
+   "id": "b12",
+   "speaker": "thomas",
+   "kind": "dialogue",
+   "loc": "law_office",
+   "text": "That is not mine to tell. It belongs to your sister, and she has not asked me to.",
+   "text_i18n": {
+    "tr": "Onu söylemek bana düşmez. O belge ablanızın, ve o benden böyle bir şey istemedi."
+   },
+   "shots": [
+    {
+     "id": "b12a",
+     "refs": [
+      "thomas"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{thomas} sits behind the desk in {loc}, shaking his head slightly."
+    }
+   ]
+  },
+  {
+   "id": "b13",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "law_office",
+   "text": "Then tell me about my mother. You've been with this family thirty years. You were there.",
+   "text_i18n": {
+    "tr": "O zaman bana annemi anlatın. Otuz yıldır bu ailenin yanındasınız. Oradaydınız."
+   },
+   "shots": [
+    {
+     "id": "b13a",
+     "refs": [
+      "clara@coat"
+     ],
+     "move": "hold",
+     "prompt": "Close on {clara@coat} in {loc}, voice breaking, eyes glistening."
+    }
+   ]
+  },
+  {
+   "id": "b14",
+   "speaker": "thomas",
+   "kind": "dialogue",
+   "loc": "law_office",
+   "text": "I was there. And Mrs Hale has paid me for every single one of those years.",
+   "text_i18n": {
+    "tr": "Oradaydım. Ve o yılların her birinin parasını Bayan Hale ödedi."
+   },
+   "shots": [
+    {
+     "id": "b14a",
+     "refs": [
+      "thomas"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{thomas} sits behind the desk in {loc}, looking down at a closed folder."
+    }
+   ]
+  },
+  {
+   "id": "b15",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "law_office",
+   "text": "So that is your loyalty. Thirty years of it, and every single day bought and paid for.",
+   "text_i18n": {
+    "tr": "Demek sadakatiniz bu. Otuz yıl boyunca, her bir günü satın alınmış, parası ödenmiş."
+   },
+   "shots": [
+    {
+     "id": "b15a",
+     "refs": [
+      "clara@coat"
+     ],
+     "move": "push_in",
+     "prompt": "Close on {clara@coat} in {loc}, cold and bitter."
+    }
+   ]
+  },
+  {
+   "id": "b16",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "law_office",
+   "text": "He stood at the window. The sea behind him was grey, the same grey as his suit.",
+   "text_i18n": {
+    "tr": "Pencerenin önünde duruyordu. Arkasındaki deniz griydi, takımıyla aynı griydi."
+   },
+   "shots": [
+    {
+     "id": "b16a",
+     "refs": [
+      "thomas"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{thomas} stands at the window of {loc}, seen in profile, a grey sea beyond the glass, lips closed.",
+     "i2v": "Grey light shifts slowly across his face. The camera holds still.",
+     "i2v_rank": 5
+    }
+   ]
+  },
+  {
+   "id": "b17",
+   "speaker": "thomas",
+   "kind": "dialogue",
+   "loc": "law_office",
+   "text": "I can help you, Clara, or I can help Mrs Hale. Never both. Not after this week.",
+   "text_i18n": {
+    "tr": "Ya size yardım edebilirim, Clara, ya Bayan Hale'e. İkinize birden asla. Bu haftadan sonra olmaz."
+   },
+   "shots": [
+    {
+     "id": "b17a",
+     "refs": [
+      "thomas"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "{thomas} stands by the window of {loc}, turned toward the room."
+    }
+   ]
+  },
+  {
+   "id": "b18",
+   "speaker": "thomas",
+   "kind": "dialogue",
+   "loc": "law_office",
+   "text": "So decide what you want first. Your mother, or the child's papers. I can open one door, not two.",
+   "text_i18n": {
+    "tr": "O yüzden önce neyi istediğinize karar verin. Annenizi mi, yoksa çocuğun belgelerini mi? Tek bir kapı açabilirim, iki değil."
+   },
+   "shots": [
+    {
+     "id": "b18a",
+     "refs": [
+      "thomas"
+     ],
+     "move": "push_in",
+     "prompt": "Close on {thomas} in {loc}, eyes steady behind his glasses.",
+     "i2v": "He tilts his head very slightly. Slow camera push-in.",
+     "i2v_rank": 6
+    }
+   ]
+  },
+  {
+   "id": "b19",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "law_office",
+   "text": "He waited. And for the first time in my life, I did not know which truth I wanted more.",
+   "text_i18n": {
+    "tr": "Bekledi. Ve hayatımda ilk kez, hangi gerçeği daha çok istediğimi bilmiyordum."
+   },
+   "shots": [
+    {
+     "id": "b19a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara@coat} stands alone in the middle of {loc}, face still, eyes wide, lips closed.",
+     "i2v": "Her eyes lower slowly. Slow camera push-in.",
+     "i2v_rank": 7
+    }
+   ]
+  }
+ ]
+}

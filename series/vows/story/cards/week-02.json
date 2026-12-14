@@ -1,0 +1,322 @@
+{
+ "week": 2,
+ "cards": [
+  {
+   "episode": 24,
+   "day": 8,
+   "thread": "A",
+   "title": {
+    "en": "Under Her Roof",
+    "tr": "Onun Çatısı Altında"
+   },
+   "event": "The morning after Clara said yes in the library and Vivienne tore the paper in two, Clara moves into the mansion under Vivienne's rule that a Hale bride stays under the family roof until Saturday; the wedding dress is back in the dressing room, and Clara tells herself she is only here for the library.",
+   "hook": "I said yes. Vivienne tore the paper in two before I had finished the word.",
+   "cliff": "From the dressing-room window Clara sees Nora's car come up the drive: Vivienne has invited Nora and Leo to stay at the mansion too.",
+   "cliff_type": "arrival",
+   "reveals": [],
+   "turning_point": false
+  },
+  {
+   "episode": 25,
+   "day": 8,
+   "thread": "B",
+   "title": {
+    "en": "Who Sent for Her",
+    "tr": "Onu Kim Çağırdı"
+   },
+   "event": "In the rose garden Clara asks Nora why she would sleep under Vivienne's roof; Nora says the cottage is gone, she has nowhere else, and a house full of people is safer for Leo than a road at night.",
+   "hook": "Nora carried Leo up the steps as if the house might bite.",
+   "cliff": "Nora admits it was not Vivienne's invitation that brought her but Adrian's: he asked her to come, and asked her not to tell Clara.",
+   "cliff_type": "reveal",
+   "reveals": [],
+   "turning_point": false
+  },
+  {
+   "episode": 26,
+   "day": 8,
+   "thread": "C",
+   "title": {
+    "en": "Every Week",
+    "tr": "Her Hafta"
+   },
+   "event": "On the terrace at dusk Clara asks Adrian about the white lilies at the bend; he says fresh lilies have been left there every week for as long as he can remember, paid from the household account, and he always thought it was his father's grief, but his father is long dead and the lilies still come.",
+   "hook": "I asked him about the lilies before he could ask me about anything else.",
+   "cliff": "Vivienne steps out of the dark and says that in this family we do not discuss the dead before a wedding; if Clara goes near the bend again before Saturday, Nora's room will be empty in the morning.",
+   "cliff_type": "threat",
+   "reveals": [],
+   "turning_point": false
+  },
+  {
+   "episode": 27,
+   "day": 9,
+   "thread": "A",
+   "title": {
+    "en": "The Week Is Up",
+    "tr": "Bir Hafta Doldu"
+   },
+   "event": "In the rose garden Clara reminds Adrian that the week she gave him is over; he asks for more time and admits the birth certificate exists, begging her not to read it before Saturday, and Clara realises she cannot give back the ring now without giving Leo back to Vivienne.",
+   "hook": "Seven days, I had said on the coast road. This was the seventh.",
+   "cliff": "A cry comes from the house: Nora is in the corridor, and Leo's crib in the guest room is empty.",
+   "cliff_type": "danger",
+   "reveals": [],
+   "turning_point": false
+  },
+  {
+   "episode": 28,
+   "day": 9,
+   "thread": "B",
+   "title": {
+    "en": "Richard's Brow",
+    "tr": "Richard'ın Alnı"
+   },
+   "event": "The sisters find Vivienne in the library with Leo asleep in a blanket in her arms under Richard's portrait; she says the child needed quiet, that he has Richard's brow, and hands him back to Nora as if lending him.",
+   "hook": "Nora ran. I walked, because I already knew where he was.",
+   "cliff": "Behind Vivienne the safe stands open, and inside it Clara sees the paper with Nora's signature, whole, the same paper Vivienne tore in two the day before.",
+   "cliff_type": "discovery",
+   "reveals": [],
+   "turning_point": false
+  },
+  {
+   "episode": 29,
+   "day": 9,
+   "thread": "D",
+   "title": {
+    "en": "A Copy for the Fire",
+    "tr": "Ateşlik Kopya"
+   },
+   "event": "Clara follows Thomas Reed's car to the chapel where Saturday's wedding is to be held and stops him at the gate with the two torn halves from the library hearth: Nora's signature on them is printed, not ink. Cornered, Thomas admits Vivienne tore a copy he made for her, and that the signed original stays in the safe until the wedding is over.",
+   "hook": "I kept the two halves in my coat all morning. Paper remembers more than people do.",
+   "cliff": "The chapel door opens behind Thomas and Adrian steps out; he has been inside with him all along and heard everything.",
+   "cliff_type": "betrayal",
+   "reveals": [],
+   "turning_point": false
+  },
+  {
+   "episode": 30,
+   "day": 10,
+   "thread": "A",
+   "title": {
+    "en": "Something Unforgivable",
+    "tr": "Affedilmeyecek Bir Şey"
+   },
+   "event": "On the terrace Adrian swears he learned about the copy only that morning and went to Thomas to demand the original be destroyed, and that Thomas would not act without his mother; Clara cannot tell whether he is lying.",
+   "hook": "He said he had gone there to help me. He always says that.",
+   "cliff": "Adrian asks whether she would still marry him if the other paper in that safe said something she could never forgive, and walks away before she can answer.",
+   "cliff_type": "question",
+   "reveals": [],
+   "turning_point": false
+  },
+  {
+   "episode": 31,
+   "day": 10,
+   "thread": "C",
+   "title": {
+    "en": "The Man with the Lilies",
+    "tr": "Zambaklı Adam"
+   },
+   "event": "Despite Vivienne's warning, Clara drives to the bend on the coast road at dusk and waits in her car to see who brings the lilies.",
+   "hook": "I broke Vivienne's rule at six o'clock in the evening. It felt like breathing.",
+   "cliff": "A car stops at the railing and Thomas Reed gets out with a bunch of white lilies in his hand.",
+   "cliff_type": "arrival",
+   "reveals": [],
+   "turning_point": false
+  },
+  {
+   "episode": 32,
+   "day": 10,
+   "thread": "D",
+   "title": {
+    "en": "Opened at a Wedding",
+    "tr": "Bir Düğünde Açılır"
+   },
+   "event": "At the bend Thomas admits he has laid lilies there every week for thirty years on Richard Hale's written instruction, an instruction that did not end with Richard's death; he will not say for whom they are.",
+   "hook": "Thomas did not look surprised to see me. Only tired.",
+   "cliff": "Thomas reveals that the instruction is part of Richard's sealed papers, which Richard ordered to be opened only at the next Hale wedding.",
+   "cliff_type": "reveal",
+   "reveals": [],
+   "turning_point": false
+  },
+  {
+   "episode": 33,
+   "day": 11,
+   "thread": "B",
+   "title": {
+    "en": "The Hale Name",
+    "tr": "Hale Adı"
+   },
+   "event": "In the library Vivienne lets Clara know she was seen at the bend; she does not empty Nora's room and asks for nothing. She slides a printed order of service across the table: on the morning of the wedding Leo will be christened in the chapel with the Hale name. It is already arranged; there is nothing to agree to.",
+   "hook": "Vivienne poured two cups of tea. That was how I knew it would be bad.",
+   "cliff": "Vivienne says that if Clara breaks one more rule, the signed original goes to the court the same day.",
+   "cliff_type": "threat",
+   "reveals": [],
+   "turning_point": false
+  },
+  {
+   "episode": 34,
+   "day": 11,
+   "thread": "A",
+   "title": {
+    "en": "A Promise to Break",
+    "tr": "Bozulacak Bir Söz"
+   },
+   "event": "In the portrait corridor Clara tells Adrian about Thomas, the lilies and the papers that open at a wedding; he did not know about the seal, and for the first time she sees him angry with his mother.",
+   "hook": "I told him everything. It was the first time one of us had.",
+   "cliff": "Adrian says he can stop the christening, but only by telling his mother something he promised Nora never to say, and Clara must decide whether to ask him to break that promise.",
+   "cliff_type": "choice",
+   "reveals": [],
+   "turning_point": false
+  },
+  {
+   "episode": 35,
+   "day": 11,
+   "thread": "C",
+   "title": {
+    "en": "Two Girls on the Terrace",
+    "tr": "Terastaki İki Kız"
+   },
+   "event": "That night in the guest room Clara shows Nora the photograph of their young mother in pearls on the terrace; Nora touches it as if it were warm and remembers a song, the same one Clara thought she had made up.",
+   "hook": "Leo slept in his crib beside us, like a secret we both kept.",
+   "cliff": "Inside the photograph's old paper sleeve Clara finds a second, smaller picture: two little girls on the same stone terrace. They had been in this house before.",
+   "cliff_type": "discovery",
+   "reveals": [],
+   "turning_point": false
+  },
+  {
+   "episode": 36,
+   "day": 12,
+   "thread": "B",
+   "title": {
+    "en": "Rain on the Drive",
+    "tr": "Yoldaki Yağmur"
+   },
+   "event": "Clara did not ask Adrian to break his promise; in the rose garden Nora learns of the christening and says no one will give her son a name for Vivienne's convenience, and Clara begs her to wait three more days.",
+   "hook": "I kept Adrian's promise for him. Nora paid for it.",
+   "cliff": "By evening rain is falling, Nora's car is gone from the drive towards the coast road, and Leo's crib is empty.",
+   "cliff_type": "danger",
+   "reveals": [],
+   "turning_point": false
+  },
+  {
+   "episode": 37,
+   "day": 12,
+   "thread": "A",
+   "title": {
+    "en": "Nobody Leaves",
+    "tr": "Kimse Gitmiyor"
+   },
+   "event": "Clara and Adrian drive to the bend in the rain and find Nora's car stopped at the railing beside the lilies, Nora crying and Leo asleep; Adrian talks her into coming back, promising that on Saturday it ends.",
+   "hook": "Adrian drove the bend the way my mother never got to.",
+   "cliff": "Back at the mansion Clara hears Adrian go straight to his mother in the library and say: she is back, and nobody leaves before Saturday.",
+   "cliff_type": "betrayal",
+   "reveals": [],
+   "turning_point": false
+  },
+  {
+   "episode": 38,
+   "day": 12,
+   "thread": "D",
+   "title": {
+    "en": "Saturday's Date",
+    "tr": "Cumartesinin Tarihi"
+   },
+   "event": "Late at night Clara waits in the rain by Thomas's car on the drive and shows him the picture of the two girls on the terrace; she asks him to open the safe for her. He refuses: he has kept Richard Hale's instructions for thirty years and will not break them for anyone, not even for her.",
+   "hook": "I waited for the lawyer by his car in the rain, like a girl outside a dance.",
+   "cliff": "Through the open car window Thomas says the safe opens to Saturday's date, Vivienne set it herself, and asks whether Clara has ever wondered why a man would sign a paper that could cost him everything.",
+   "cliff_type": "question",
+   "reveals": [],
+   "turning_point": false
+  },
+  {
+   "episode": 39,
+   "day": 13,
+   "thread": "A",
+   "title": {
+    "en": "The Ring on the Paper",
+    "tr": "Kâğıdın Üstündeki Yüzük"
+   },
+   "event": "Just after midnight Clara opens the safe and finds Leo's birth certificate: under father it names Adrian Hale. She takes off her engagement ring and leaves it lying on the certificate.",
+   "hook": "The library clock struck twelve as I opened the safe.",
+   "cliff": "Adrian is standing in the library doorway; he looks at the ring on the certificate, and Clara walks past him without a word.",
+   "cliff_type": "arrival",
+   "reveals": [
+    "S03"
+   ],
+   "turning_point": true
+  },
+  {
+   "episode": 40,
+   "day": 13,
+   "thread": "B",
+   "title": {
+    "en": "She Knew",
+    "tr": "Biliyordu"
+   },
+   "event": "At dawn Clara packs in the dressing room; Nora comes in and admits she always knew what the certificate says, begs Clara to wait for Adrian to explain, and will not explain it herself.",
+   "hook": "I folded the sweater I came in. I left the dress where it hung.",
+   "cliff": "Vivienne appears in the doorway and says calmly that a bride who leaves this house before Saturday leaves her sister's son to the Hales.",
+   "cliff_type": "threat",
+   "reveals": [],
+   "turning_point": false
+  },
+  {
+   "episode": 41,
+   "day": 13,
+   "thread": "D",
+   "title": {
+    "en": "Before She Knew",
+    "tr": "O Bilmeden Önce"
+   },
+   "event": "Clara leaves anyway and drives to the hospital where Leo was born to read the birth register herself; the entry is genuine and registered, and the clerk shows her the father's signature: Adrian's own hand, written the morning Leo was born.",
+   "hook": "I left anyway. Nobody stopped me. That frightened me more.",
+   "cliff": "The clerk remembers that morning: Adrian came with a lawyer, Thomas Reed, weeks before Vivienne knew the child existed, and asked that no one named Hale ever be told.",
+   "cliff_type": "reveal",
+   "reveals": [],
+   "turning_point": false
+  },
+  {
+   "episode": 42,
+   "day": 14,
+   "thread": "A",
+   "title": {
+    "en": "Noon on the Terrace",
+    "tr": "Terasta Öğlen"
+   },
+   "event": "Adrian comes to Clara's flat with the ring; he does not deny the name on the certificate, only says it is there because he put it there, and asks her to trust what she cannot see yet.",
+   "hook": "He knocked the way he used to, twice and soft.",
+   "cliff": "Adrian leaves the ring on her table: if it is on her finger at noon tomorrow, his mother's paper is torn for real; if not, it goes to the court and he cannot stop her.",
+   "cliff_type": "choice",
+   "reveals": [],
+   "turning_point": false
+  },
+  {
+   "episode": 43,
+   "day": 14,
+   "thread": "B",
+   "title": {
+    "en": "The Missing Face",
+    "tr": "Eksik Yüz"
+   },
+   "event": "In the evening Nora brings Leo asleep in his blanket to Clara's flat; she says the secret is not only hers to tell and begs Clara to be on the terrace tomorrow, for Leo if not for Adrian.",
+   "hook": "My sister came up my stairs with the only Hale who could not lie.",
+   "cliff": "When Nora has gone, Clara finds a photograph left behind in the folds of the blanket: Nora, heavily pregnant, beside a man whose face has been cut away.",
+   "cliff_type": "discovery",
+   "reveals": [],
+   "turning_point": false
+  },
+  {
+   "episode": 44,
+   "day": 14,
+   "thread": "C",
+   "title": {
+    "en": "In Her Own Hand",
+    "tr": "Kendi El Yazısıyla"
+   },
+   "event": "Late that night Vivienne climbs the stairs to Clara's flat for the first time; for once she asks for nothing and offers nothing, and says only that a bride should not marry on a lie about her own mother.",
+   "hook": "Vivienne Hale had never climbed stairs for anyone. She climbed mine, and wanted nothing.",
+   "cliff": "Vivienne lays an old letter on the table in Clara's mother's handwriting, saying she was leaving the girls and that no one should look for her.",
+   "cliff_type": "betrayal",
+   "reveals": [],
+   "turning_point": false
+  }
+ ]
+}

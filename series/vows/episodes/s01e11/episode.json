@@ -1,0 +1,430 @@
+{
+ "id": "s01e11",
+ "number": 11,
+ "title": "Sold This Morning",
+ "next_title": "The Pearls",
+ "youtube_i18n": {
+  "en": {
+   "line": "My sister refused to run. Then a letter told us who had bought the roof over her son's head.",
+   "title": "Who bought my sister's house?"
+  },
+  "tr": {
+   "line": "Ablam kaçmayı reddetti. Sonra bir mektup, oğlunun başını sokacağı evi kimin satın aldığını söyledi.",
+   "title": "Kardeşimin evini kim satın aldı?"
+  }
+ },
+ "opening": {"beat": "b17", "from": "start"},
+ "cover": {"loc": "nora_cottage", "refs": ["nora", "clara@coat"], "prompt": "{nora} clutching a letter to her chest in shock, {clara@coat} gripping her shoulder, an empty wooden crib behind them", "hook": "She bought their home", "hook_i18n": {"tr": "Evlerini satın aldı"}},
+ "beats": [
+  {
+   "id": "b01",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "nora_cottage",
+   "text": "Nora was folding tiny clothes when I told her.",
+   "text_i18n": {
+    "tr": "Ona anlattığımda Nora minicik giysileri katlıyordu."
+   },
+   "shots": [
+    {
+     "id": "b01a",
+     "refs": [
+      "nora"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{nora} sits at a wooden table in {loc} beside a small pile of folded baby clothes, seen in profile, lips closed.",
+     "i2v": "Soft window light shifts across her face. The camera holds still.",
+     "i2v_rank": 1
+    }
+   ]
+  },
+  {
+   "id": "b02",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "nora_cottage",
+   "text": "Every word of it. The papers, the flat, the way Vivienne said my family as if it were a country.",
+   "text_i18n": {
+    "tr": "Her kelimesini. Belgeleri, daireyi, Vivienne'in ailem derken sanki bir ülkeden söz eder gibi konuşmasını."
+   },
+   "shots": [
+    {
+     "id": "b02a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{clara@coat} stands by the table in {loc}, facing the camera, still in her coat."
+    }
+   ]
+  },
+  {
+   "id": "b03",
+   "speaker": "nora",
+   "kind": "dialogue",
+   "loc": "nora_cottage",
+   "text": "She said that? She actually said they will have him?",
+   "text_i18n": {
+    "tr": "Bunu mu dedi? Gerçekten onu alacaklarını mı söyledi?"
+   },
+   "shots": [
+    {
+     "id": "b03a",
+     "refs": [
+      "nora"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{nora} sits at the table in {loc}, looking up at the camera, frightened."
+    }
+   ]
+  },
+  {
+   "id": "b04",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "nora_cottage",
+   "text": "In front of her own lawyer, Nora. She did not even lower her voice.",
+   "text_i18n": {
+    "tr": "Kendi avukatının önünde, Nora. Sesini bile alçaltmadı."
+   },
+   "shots": [
+    {
+     "id": "b04a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "{clara@coat} stands in {loc}, facing the camera, grave."
+    }
+   ]
+  },
+  {
+   "id": "b05",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "nora_cottage",
+   "text": "Nora stopped folding. Then she began again, slower, folding the same small sleeve twice.",
+   "text_i18n": {
+    "tr": "Nora katlamayı bıraktı. Sonra yeniden başladı, daha yavaş. Aynı küçük kolu iki kez katladı."
+   },
+   "shots": [
+    {
+     "id": "b05a",
+     "refs": [],
+     "plate": true,
+     "move": "drift",
+     "prompt": "A tiny folded baby sleeve on a wooden table in {loc}, soft light, no people."
+    }
+   ]
+  },
+  {
+   "id": "b06",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "nora_cottage",
+   "text": "Nora, you have to take Leo and go. Somewhere far from here. Today, if you can.",
+   "text_i18n": {
+    "tr": "Nora, Leo'yu alıp gitmelisin. Buradan uzak bir yere. Mümkünse bugün."
+   },
+   "shots": [
+    {
+     "id": "b06a",
+     "refs": [
+      "clara@coat",
+      "nora"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara@coat} on the left, {nora} on the right, facing each other across the table in {loc}."
+    }
+   ]
+  },
+  {
+   "id": "b07",
+   "speaker": "nora",
+   "kind": "dialogue",
+   "loc": "nora_cottage",
+   "text": "Go where, Clara? I have done that once already. I was four years old.",
+   "text_i18n": {
+    "tr": "Nereye, Clara? Bunu bir kez yaptım zaten. Dört yaşındaydım."
+   },
+   "shots": [
+    {
+     "id": "b07a",
+     "refs": [
+      "nora"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "{nora} sits at the table in {loc}, facing the camera, her voice tight."
+    }
+   ]
+  },
+  {
+   "id": "b08",
+   "speaker": "nora",
+   "kind": "dialogue",
+   "loc": "nora_cottage",
+   "text": "Nobody asked me then. One morning I was simply somewhere else, with strangers who said they were my parents now.",
+   "text_i18n": {
+    "tr": "O zaman kimse bana sormadı. Bir sabah kendimi başka bir yerde buldum, artık annem babam olduklarını söyleyen yabancıların yanında."
+   },
+   "shots": [
+    {
+     "id": "b08a",
+     "refs": [
+      "nora"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{nora} sits at the table in {loc}, seen in profile, looking at nothing, lips closed.",
+     "i2v": "Her eyes lower and she draws a slow breath. The camera holds still.",
+     "i2v_rank": 2
+    }
+   ]
+  },
+  {
+   "id": "b09",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "nora_cottage",
+   "text": "I looked at my sister and saw a stubbornness I knew. I saw it every morning in my own face.",
+   "text_i18n": {
+    "tr": "Ablama baktım ve tanıdığım bir inat gördüm. Her sabah kendi yüzümde gördüğüm inadı."
+   },
+   "shots": [
+    {
+     "id": "b09a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{clara@coat} stands in {loc}, seen in profile, looking down at someone seated, lips closed."
+    }
+   ]
+  },
+  {
+   "id": "b10",
+   "speaker": "nora",
+   "kind": "dialogue",
+   "loc": "nora_cottage",
+   "text": "I was sent away once, Clara. I will not run again. Not from her, and not with my son.",
+   "text_i18n": {
+    "tr": "Bir kez uzaklara gönderildim, Clara. Bir daha kaçmayacağım. Ne ondan, ne de oğlumla."
+   },
+   "shots": [
+    {
+     "id": "b10a",
+     "refs": [
+      "nora"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{nora} sits at the table in {loc}, facing the camera, stubborn and shaking."
+    }
+   ]
+  },
+  {
+   "id": "b11",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "nora_cottage",
+   "text": "Then let me help you. Tell me what you know about Adrian, and we can fight her together.",
+   "text_i18n": {
+    "tr": "O zaman yardım etmeme izin ver. Adrian hakkında bildiklerini anlat, ona karşı birlikte savaşalım."
+   },
+   "shots": [
+    {
+     "id": "b11a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "{clara@coat} stands by the table in {loc}, facing the camera, pleading."
+    }
+   ]
+  },
+  {
+   "id": "b12",
+   "speaker": "nora",
+   "kind": "dialogue",
+   "loc": "nora_cottage",
+   "text": "You can help me by staying, Clara. That is all I can ask of you today.",
+   "text_i18n": {
+    "tr": "Kalarak yardım edebilirsin, Clara. Bugün senden isteyebileceğim tek şey bu."
+   },
+   "shots": [
+    {
+     "id": "b12a",
+     "refs": [
+      "nora"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{nora} sits at the table in {loc}, facing the camera, eyes wet."
+    }
+   ]
+  },
+  {
+   "id": "b13",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "nora_cottage",
+   "text": "From the next room came a small sound. Leo, turning in his sleep. Nora was on her feet before I had properly heard it.",
+   "text_i18n": {
+    "tr": "Yan odadan küçük bir ses geldi. Leo uykusunda dönmüştü. Ben sesi doğru dürüst duymadan Nora ayağa fırlamıştı."
+   },
+   "shots": [
+    {
+     "id": "b13a",
+     "refs": [],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "A tiny baby asleep under a pale blue blanket in a white crib in {loc}, soft curtained light, no people.",
+     "i2v": "The blanket rises gently with a sleeping breath. Slow camera push-in.",
+     "i2v_rank": 3
+    }
+   ]
+  },
+  {
+   "id": "b14",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "nora_cottage",
+   "text": "When she came back, she was not holding baby clothes. She was holding a letter.",
+   "text_i18n": {
+    "tr": "Geri döndüğünde elinde bebek giysileri yoktu. Bir mektup vardı."
+   },
+   "shots": [
+    {
+     "id": "b14a",
+     "refs": [
+      "nora"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{nora} stands in a doorway of {loc}, one hand holding a folded letter, lips closed."
+    }
+   ]
+  },
+  {
+   "id": "b15",
+   "speaker": "nora",
+   "kind": "dialogue",
+   "loc": "nora_cottage",
+   "text": "This came an hour ago, from my landlord. I did not understand it, so I put it away.",
+   "text_i18n": {
+    "tr": "Bu bir saat önce geldi, ev sahibimden. Anlamadım, o yüzden kaldırdım."
+   },
+   "shots": [
+    {
+     "id": "b15a",
+     "refs": [
+      "nora"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "{nora} stands in {loc}, facing the camera, confused and pale."
+    }
+   ]
+  },
+  {
+   "id": "b16",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "nora_cottage",
+   "text": "Two short paragraphs on good paper. Polite, apologetic and final.",
+   "text_i18n": {
+    "tr": "Kaliteli bir kâğıda yazılmış iki kısa paragraf. Kibar, mahcup ve kesin."
+   },
+   "shots": [
+    {
+     "id": "b16a",
+     "refs": [],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "A folded letter lying open on the wooden table of {loc}, no people.",
+     "i2v": "A draught lifts one edge of the letter. The camera holds still.",
+     "i2v_rank": 4
+    }
+   ]
+  },
+  {
+   "id": "b17",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "nora_cottage",
+   "text": "The cottage was sold this morning, Nora. Sold, with you and Leo still living inside it.",
+   "text_i18n": {
+    "tr": "Ev bu sabah satılmış, Nora. Sen ve Leo hâlâ içinde yaşarken satılmış."
+   },
+   "shots": [
+    {
+     "id": "b17a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{clara@coat} stands by the table in {loc}, facing the camera, horrified."
+    }
+   ]
+  },
+  {
+   "id": "b18",
+   "speaker": "nora",
+   "kind": "dialogue",
+   "loc": "nora_cottage",
+   "text": "Sold? To whom? Who buys a little house like this in a single morning?",
+   "text_i18n": {
+    "tr": "Satılmış mı? Kime? Böyle küçük bir evi tek bir sabahta kim alır?"
+   },
+   "shots": [
+    {
+     "id": "b18a",
+     "refs": [
+      "nora"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{nora} stands in {loc}, facing the camera, her voice breaking."
+    }
+   ]
+  },
+  {
+   "id": "b19",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "nora_cottage",
+   "text": "I read the buyer's name twice, though I knew it before I reached the end of the line. Vivienne Hale.",
+   "text_i18n": {
+    "tr": "Alıcının adını iki kez okudum, gerçi satırın sonuna gelmeden biliyordum. Vivienne Hale."
+   },
+   "shots": [
+    {
+     "id": "b19a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara@coat} stands in {loc}, looking down, her face frozen, lips closed.",
+     "i2v": "Her eyes lift slowly from the table. Slow camera push-in.",
+     "i2v_rank": 5
+    }
+   ]
+  }
+ ],
+ "title_i18n": {
+  "tr": "Bu Sabah Satıldı"
+ },
+ "next_title_i18n": {
+  "tr": "İnciler"
+ }
+}

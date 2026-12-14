@@ -1,0 +1,441 @@
+{
+ "id": "s01e16",
+ "number": 16,
+ "title": "The Fever",
+ "next_title": "Midnight Visitor",
+ "title_i18n": {
+  "tr": "Ateş"
+ },
+ "next_title_i18n": {
+  "tr": "Gece Yarısı Gelen"
+ },
+ "youtube_i18n": {
+  "en": {
+   "line": "Two sisters find their lost mother in a forgotten song, until the baby will not wake.",
+   "title": "The baby is burning and won't wake"
+  },
+  "tr": {
+   "line": "İki kız kardeş kayıp annelerini unutulmuş bir şarkıda buluyor, ta ki bebek uyanmayana kadar.",
+   "title": "Bebek ateşler içinde, uyanmıyor"
+  }
+ },
+ "opening": {"beat": "b17", "from": "end"},
+ "cover": {"loc": "clara_flat", "refs": ["nora", "clara@coat"], "prompt": "{nora} holding a feverish baby close in a dark small flat at midnight, her face terrified, {clara@coat} grabbing car keys behind her", "hook": "He won't wake up", "hook_i18n": {"tr": "Bebek uyanmıyor"}},
+ "beats": [
+  {
+   "id": "b01",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "clara_flat",
+   "text": "My flat had never held three people before. One of them weighed less than my wedding bouquet.",
+   "text_i18n": {
+    "tr": "Evim daha önce hiç üç kişiyi birden ağırlamamıştı. Birinin ağırlığı gelin buketimden bile azdı."
+   },
+   "shots": [
+    {
+     "id": "b01a",
+     "refs": [],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "A baby asleep in a pale blue blanket in a small travel crib in {loc}, warm lamplight.",
+     "i2v": "The blanket rises gently with each breath. The camera holds still.",
+     "i2v_rank": 1
+    }
+   ]
+  },
+  {
+   "id": "b02",
+   "speaker": "nora",
+   "kind": "dialogue",
+   "loc": "clara_flat",
+   "text": "I'm sorry. The new owner wanted the keys by noon. I had nowhere else to take him.",
+   "text_i18n": {
+    "tr": "Özür dilerim. Yeni sahibi anahtarları öğlene kadar istedi. Onu götürecek başka bir yerim yoktu."
+   },
+   "shots": [
+    {
+     "id": "b02a",
+     "refs": [
+      "nora"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{nora} stands just inside the door of {loc}, eyes lowered."
+    }
+   ]
+  },
+  {
+   "id": "b03",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "clara_flat",
+   "text": "Don't you ever apologise for coming here. This is the one door Vivienne doesn't own.",
+   "text_i18n": {
+    "tr": "Buraya geldiğin için sakın özür dileme. Vivienne'in sahip olmadığı tek kapı bu."
+   },
+   "shots": [
+    {
+     "id": "b03a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara@coat} stands by the small kitchen counter in {loc}, warm and firm."
+    }
+   ]
+  },
+  {
+   "id": "b04",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "clara_flat",
+   "text": "We ate toast at my little table, because it was all I had. Neither of us minded.",
+   "text_i18n": {
+    "tr": "Küçük masamda kızarmış ekmek yedik, çünkü evde başka bir şey yoktu. İkimiz de aldırmadık."
+   },
+   "shots": [
+    {
+     "id": "b04a",
+     "refs": [
+      "clara@coat",
+      "nora"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara@coat} on the left, {nora} on the right, sitting across a small kitchen table in {loc}, lamplight, lips closed.",
+     "i2v": "Lamplight flickers softly over the table. The camera holds still.",
+     "i2v_rank": 2
+    }
+   ]
+  },
+  {
+   "id": "b05",
+   "speaker": "nora",
+   "kind": "dialogue",
+   "loc": "clara_flat",
+   "text": "He's never slept anywhere this small. But he went straight off. I think he likes it here. I think he likes you.",
+   "text_i18n": {
+    "tr": "Hiç bu kadar küçük bir yerde uyumamıştı. Ama hemen daldı. Sanırım burayı sevdi. Sanırım seni sevdi."
+   },
+   "shots": [
+    {
+     "id": "b05a",
+     "refs": [
+      "nora"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "{nora} sits at the small table in {loc}, glancing toward the crib, a tired smile."
+    }
+   ]
+  },
+  {
+   "id": "b06",
+   "speaker": "nora",
+   "kind": "dialogue",
+   "loc": "clara_flat",
+   "text": "What do you remember about her? Anything at all. I only have the photograph, and I was four.",
+   "text_i18n": {
+    "tr": "Ondan aklında ne kaldı? Ne olursa. Bende sadece o fotoğraf var, ben de dört yaşındaydım."
+   },
+   "shots": [
+    {
+     "id": "b06a",
+     "refs": [
+      "nora"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{nora} sits at the small table in {loc}, leaning forward, hopeful."
+    }
+   ]
+  },
+  {
+   "id": "b07",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "clara_flat",
+   "text": "Almost nothing. A colour, maybe. Something yellow. A kitchen window that was always open.",
+   "text_i18n": {
+    "tr": "Neredeyse hiçbir şey. Bir renk belki. Sarı bir şey. Hep açık duran bir mutfak penceresi."
+   },
+   "shots": [
+    {
+     "id": "b07a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara@coat} sits at the small table in {loc}, looking away into the distance."
+    }
+   ]
+  },
+  {
+   "id": "b08",
+   "speaker": "nora",
+   "kind": "dialogue",
+   "loc": "clara_flat",
+   "text": "I remember her hair. The same colour as yours. I used to hold a piece of it to fall asleep.",
+   "text_i18n": {
+    "tr": "Ben saçlarını hatırlıyorum. Seninkiyle aynı renkti. Uyuyabilmek için bir tutamını tutardım."
+   },
+   "shots": [
+    {
+     "id": "b08a",
+     "refs": [
+      "nora"
+     ],
+     "move": "hold",
+     "prompt": "Close on {nora} in {loc}, smiling sadly, eyes wet."
+    }
+   ]
+  },
+  {
+   "id": "b09",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "clara_flat",
+   "text": "All my life I had been told I looked like no one. That night I looked like someone.",
+   "text_i18n": {
+    "tr": "Bütün hayatım boyunca kimseye benzemediğimi duymuştum. O gece birine benziyordum."
+   },
+   "shots": [
+    {
+     "id": "b09a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara@coat} stands by the dark window of {loc}, seen in profile, lips closed.",
+     "i2v": "Her hair stirs faintly as she breathes. Slow camera push-in.",
+     "i2v_rank": 3
+    }
+   ]
+  },
+  {
+   "id": "b10",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "clara_flat",
+   "text": "Was she happy? Do you remember that? Did she ever look happy?",
+   "text_i18n": {
+    "tr": "Mutlu muydu? Bunu hatırlıyor musun? Hiç mutlu göründüğü olur muydu?"
+   },
+   "shots": [
+    {
+     "id": "b10a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{clara@coat} sits at the small table in {loc}, voice quiet, eyes searching."
+    }
+   ]
+  },
+  {
+   "id": "b11",
+   "speaker": "nora",
+   "kind": "dialogue",
+   "loc": "clara_flat",
+   "text": "She laughed with her whole face. And she sang when we couldn't sleep. Always the same song.",
+   "text_i18n": {
+    "tr": "Bütün yüzüyle gülerdi. Uyuyamadığımızda da şarkı söylerdi. Hep aynı şarkıyı."
+   },
+   "shots": [
+    {
+     "id": "b11a",
+     "refs": [
+      "nora"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{nora} sits at the small table in {loc}, a soft smile on her face."
+    }
+   ]
+  },
+  {
+   "id": "b12",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "clara_flat",
+   "text": "Something moved inside me. A tune I had hummed in empty rooms since I was a child.",
+   "text_i18n": {
+    "tr": "İçimde bir şey kıpırdadı. Çocukluğumdan beri boş odalarda mırıldandığım bir ezgi."
+   },
+   "shots": [
+    {
+     "id": "b12a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara@coat} sits alone at the table in {loc}, eyes closed, lips closed.",
+     "i2v": "She tilts her head slightly, as if listening. Slow camera push-in.",
+     "i2v_rank": 4
+    }
+   ]
+  },
+  {
+   "id": "b13",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "clara_flat",
+   "text": "A song about a little boat that comes home when the lights come on along the shore?",
+   "text_i18n": {
+    "tr": "Kıyıda ışıklar yanınca eve dönen küçük bir kayıkla ilgili bir şarkı mı?"
+   },
+   "shots": [
+    {
+     "id": "b13a",
+     "refs": [
+      "clara@coat"
+     ],
+     "move": "hold",
+     "prompt": "Close on {clara@coat} in {loc}, eyes opening wide."
+    }
+   ]
+  },
+  {
+   "id": "b14",
+   "speaker": "nora",
+   "kind": "dialogue",
+   "loc": "clara_flat",
+   "text": "You remember it. Clara, you remember her. That was her song. She made it up for us.",
+   "text_i18n": {
+    "tr": "Hatırlıyorsun. Clara, onu hatırlıyorsun. O onun şarkısıydı. Bizim için uydurmuştu."
+   },
+   "shots": [
+    {
+     "id": "b14a",
+     "refs": [
+      "nora"
+     ],
+     "move": "push_in",
+     "prompt": "Close on {nora} in {loc}, tears running, smiling.",
+     "i2v": "A tear runs slowly down her cheek. The camera holds still.",
+     "i2v_rank": 5
+    }
+   ]
+  },
+  {
+   "id": "b15",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "clara_flat",
+   "text": "I thought I'd made it up. I thought it was the only thing in my life that was mine.",
+   "text_i18n": {
+    "tr": "Ben uydurdum sanıyordum. Hayatımda sadece bana ait tek şey o sanıyordum."
+   },
+   "shots": [
+    {
+     "id": "b15a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{clara@coat} sits at the small table in {loc}, eyes wet, a broken smile."
+    }
+   ]
+  },
+  {
+   "id": "b16",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "clara_flat",
+   "text": "We sat with that for a long time, neither of us speaking. Then Nora went to check on Leo, as she did every hour.",
+   "text_i18n": {
+    "tr": "Uzun süre öylece oturduk, ikimiz de konuşmadan. Sonra Nora her saat yaptığı gibi Leo'ya bakmaya gitti."
+   },
+   "shots": [
+    {
+     "id": "b16a",
+     "refs": [
+      "nora"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{nora} stands over the small crib in {loc}, seen from behind, lamplight."
+    }
+   ]
+  },
+  {
+   "id": "b17",
+   "speaker": "nora",
+   "kind": "dialogue",
+   "loc": "clara_flat",
+   "text": "Clara. He's burning. He's so hot, and he won't wake up for his feed.",
+   "text_i18n": {
+    "tr": "Clara. Yanıyor. Ateşler içinde, emmek için bile uyanmıyor."
+   },
+   "shots": [
+    {
+     "id": "b17a",
+     "refs": [
+      "nora"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "{nora} bends over the small crib in {loc}, seen in profile, face frightened."
+    }
+   ]
+  },
+  {
+   "id": "b18",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "clara_flat",
+   "text": "I had never heard her voice like that. Thin, like glass about to break.",
+   "text_i18n": {
+    "tr": "Sesini hiç böyle duymamıştım. İncecik, kırılmak üzere olan bir cam gibi."
+   },
+   "shots": [
+    {
+     "id": "b18a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara@coat} stands beside the table in {loc}, face pale, lips closed.",
+     "i2v": "Her breath catches and her eyes widen. Slow camera push-in.",
+     "i2v_rank": 6
+    }
+   ]
+  },
+  {
+   "id": "b19",
+   "speaker": "nora",
+   "kind": "dialogue",
+   "loc": "clara_flat",
+   "text": "Get your keys. I'm taking him to the hospital. Now, Clara. Right now.",
+   "text_i18n": {
+    "tr": "Anahtarlarını al. Onu hastaneye götürüyorum. Hemen, Clara. Şimdi."
+   },
+   "shots": [
+    {
+     "id": "b19a",
+     "refs": [
+      "nora"
+     ],
+     "move": "drift",
+     "prompt": "Close on {nora} in {loc}, eyes wide with fear."
+    },
+    {
+     "id": "b19b",
+     "refs": [],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "A white coat and a pale blue scarf hanging on a hook by the door of {loc}, dim lamplight.",
+     "i2v": "The scarf sways slightly. Slow camera push-in.",
+     "i2v_rank": 7
+    }
+   ]
+  }
+ ]
+}

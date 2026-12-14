@@ -1,0 +1,15 @@
+{
+  "id": "t01e02",
+  "number": 2,
+  "title": "Second Fixture",
+  "next_title": "Third Fixture",
+  "title_i18n": {"tr": "İkinci Fikstür"},
+  "next_title_i18n": {"tr": "Üçüncü Fikstür"},
+  "locations": {
+    "roof": {"noun": "the fixture roof", "look": "a flat grey fixture roof"}
+  },
+  "beats": [
+    {"id": "b01", "speaker": "lee", "kind": "narration", "loc": "roof", "text": "Then came the roof.", "text_i18n": {"tr": "Sonra çatı geldi."},
+     "shots": [{"id": "b01a", "refs": [], "plate": true, "move": "drift", "prompt": "Wide view of {loc}."}]}
+  ]
+}

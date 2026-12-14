@@ -1,0 +1,433 @@
+{
+ "id": "s01e10",
+ "number": 10,
+ "title": "A Hale Is Raised Here",
+ "next_title": "Sold This Morning",
+ "youtube_i18n": {
+  "en": {
+   "line": "She offered to pay for my life if I came back to the wedding. Then she told me what she really wanted.",
+   "title": "His mother wants my sister's baby"
+  },
+  "tr": {
+   "line": "Düğüne dönersem hayatımın parasını ödemeyi teklif etti. Sonra asıl ne istediğini söyledi.",
+   "title": "Kayınvalidem kardeşimin bebeğini istiyor"
+  }
+ },
+ "opening": {"beat": "b19", "from": "start"},
+ "cover": {"loc": "law_office", "refs": ["vivienne@suit"], "prompt": "Close-up of {vivienne@suit} seated at a desk, her face low in the frame just above a legal document she holds up in both hands, icy eyes looking straight at the viewer", "hook": "She wants the baby", "hook_i18n": {"tr": "Bebeği istiyor"}, "seed": 218678435},
+ "beats": [
+  {
+   "id": "b01",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "law_office",
+   "text": "Vivienne sat down as if the office were hers. Perhaps it was.",
+   "text_i18n": {
+    "tr": "Vivienne büro onunmuş gibi oturdu. Belki de gerçekten onundu."
+   },
+   "shots": [
+    {
+     "id": "b01a",
+     "refs": [
+      "vivienne@suit"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{vivienne@suit} sits in a leather armchair in {loc}, upright and elegant, lips closed.",
+     "i2v": "She settles back slightly and her eyes move to the side. The camera holds still.",
+     "i2v_rank": 1
+    }
+   ]
+  },
+  {
+   "id": "b02",
+   "speaker": "vivienne",
+   "kind": "dialogue",
+   "loc": "law_office",
+   "text": "Good morning, Thomas. Clara. Please, do not get up on my account. Neither of you looks as if you slept at all.",
+   "text_i18n": {
+    "tr": "Günaydın Thomas. Clara. Lütfen benim için kalkmayın. İkiniz de hiç uyumamış gibi görünüyorsunuz."
+   },
+   "shots": [
+    {
+     "id": "b02a",
+     "refs": [
+      "vivienne@suit"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{vivienne@suit} sits in the armchair in {loc}, facing the camera, a thin smile."
+    }
+   ]
+  },
+  {
+   "id": "b03",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "law_office",
+   "text": "She did not ask why I was there. She did not pretend to be surprised. Vivienne never wasted a performance on people she had already measured.",
+   "text_i18n": {
+    "tr": "Neden orada olduğumu sormadı. Şaşırmış gibi de yapmadı. Vivienne, çoktan ölçüp biçtiği insanlar için rol yapmaya hiç zahmet etmezdi."
+   },
+   "shots": [
+    {
+     "id": "b03a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara@coat} sits in a chair in {loc}, seen in profile, watching someone across the room, lips closed."
+    }
+   ]
+  },
+  {
+   "id": "b04",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "law_office",
+   "text": "You knew I would come here this morning. You knew before I did.",
+   "text_i18n": {
+    "tr": "Bu sabah buraya geleceğimi biliyordunuz. Hem de benden önce."
+   },
+   "shots": [
+    {
+     "id": "b04a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "{clara@coat} sits in the chair in {loc}, facing the camera, cool and polite."
+    }
+   ]
+  },
+  {
+   "id": "b05",
+   "speaker": "vivienne",
+   "kind": "dialogue",
+   "loc": "law_office",
+   "text": "In this family, we do not follow people, Clara. We simply know where they will go.",
+   "text_i18n": {
+    "tr": "Bu ailede kimsenin peşine düşmeyiz Clara. Nereye gideceklerini zaten biliriz."
+   },
+   "shots": [
+    {
+     "id": "b05a",
+     "refs": [
+      "vivienne@suit"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{vivienne@suit} sits in the armchair in {loc}, facing the camera, perfectly calm."
+    }
+   ]
+  },
+  {
+   "id": "b06",
+   "speaker": "vivienne",
+   "kind": "dialogue",
+   "loc": "law_office",
+   "text": "Now, Thomas. The papers I asked you for last week. Are they ready?",
+   "text_i18n": {
+    "tr": "Evet, Thomas. Geçen hafta senden istediğim belgeler. Hazır mı?"
+   },
+   "shots": [
+    {
+     "id": "b06a",
+     "refs": [
+      "vivienne@suit"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{vivienne@suit} sits in the armchair in {loc}, seen in profile, looking towards the desk."
+    }
+   ]
+  },
+  {
+   "id": "b07",
+   "speaker": "thomas",
+   "kind": "dialogue",
+   "loc": "law_office",
+   "text": "Drafted, Vivienne. Not signed. You asked me to draft them, not to like them.",
+   "text_i18n": {
+    "tr": "Taslağı hazır, Vivienne. İmzalanmadı. Benden hazırlamamı istediniz, beğenmemi değil."
+   },
+   "shots": [
+    {
+     "id": "b07a",
+     "refs": [
+      "thomas"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "{thomas} sits behind his desk in {loc}, facing the camera, dry and tired."
+    }
+   ]
+  },
+  {
+   "id": "b08",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "law_office",
+   "text": "What papers? What have you asked him to draw up behind everyone's back?",
+   "text_i18n": {
+    "tr": "Ne belgesi? Herkesten gizli ona neyi hazırlattınız?"
+   },
+   "shots": [
+    {
+     "id": "b08a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{clara@coat} sits in the chair in {loc}, facing the camera, alarmed."
+    }
+   ]
+  },
+  {
+   "id": "b09",
+   "speaker": "vivienne",
+   "kind": "dialogue",
+   "loc": "law_office",
+   "text": "Papers that allow this family to provide for your sister's child. Schooling. A proper home. A future.",
+   "text_i18n": {
+    "tr": "Bu ailenin, ablanın çocuğunun bütün ihtiyaçlarını karşılamasını sağlayacak belgeler. Okul. Düzgün bir ev. Bir gelecek."
+   },
+   "shots": [
+    {
+     "id": "b09a",
+     "refs": [
+      "vivienne@suit"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{vivienne@suit} sits in the armchair in {loc}, facing the camera, gracious and cold."
+    }
+   ]
+  },
+  {
+   "id": "b10",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "law_office",
+   "text": "Provide for. What a kind way to say buy. You want to buy my sister's son.",
+   "text_i18n": {
+    "tr": "İhtiyaçlarını karşılamak. Satın almak için ne kibar bir söz. Ablamın oğlunu satın almak istiyorsunuz."
+   },
+   "shots": [
+    {
+     "id": "b10a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "{clara@coat} sits in the chair in {loc}, facing the camera, a bitter smile."
+    }
+   ]
+  },
+  {
+   "id": "b11",
+   "speaker": "vivienne",
+   "kind": "dialogue",
+   "loc": "law_office",
+   "text": "Everything has a price, my dear. The only vulgar thing is pretending otherwise. You will learn that, as I did.",
+   "text_i18n": {
+    "tr": "Her şeyin bir bedeli vardır, canım. Tek bayağılık, öyle değilmiş gibi davranmaktır. Sen de öğreneceksin, benim öğrendiğim gibi."
+   },
+   "shots": [
+    {
+     "id": "b11a",
+     "refs": [
+      "vivienne@suit"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{vivienne@suit} sits in the armchair in {loc}, facing the camera, pearls at her throat."
+    }
+   ]
+  },
+  {
+   "id": "b12",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "law_office",
+   "text": "Then she turned the price on me, the way she always did.",
+   "text_i18n": {
+    "tr": "Sonra o bedeli, her zaman yaptığı gibi bana çevirdi."
+   },
+   "shots": [
+    {
+     "id": "b12a",
+     "refs": [
+      "vivienne@suit"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{vivienne@suit} sits in the armchair in {loc}, seen in profile, eyes narrowing, lips closed.",
+     "i2v": "Her eyes narrow slightly as she turns her head. The camera holds still.",
+     "i2v_rank": 2
+    }
+   ]
+  },
+  {
+   "id": "b13",
+   "speaker": "vivienne",
+   "kind": "dialogue",
+   "loc": "law_office",
+   "text": "Your little flat in town. I will pay for it, for the rest of your life. All you need to do is come back to the wedding.",
+   "text_i18n": {
+    "tr": "Kasabadaki o küçük dairen. Ömrünün sonuna kadar parasını ben öderim. Tek yapman gereken düğüne geri dönmek."
+   },
+   "shots": [
+    {
+     "id": "b13a",
+     "refs": [
+      "vivienne@suit"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{vivienne@suit} sits in the armchair in {loc}, facing the camera, almost kind."
+    }
+   ]
+  },
+  {
+   "id": "b14",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "law_office",
+   "text": "Two days ago you offered me my mother for a wedding. Today, a flat. What will it be tomorrow?",
+   "text_i18n": {
+    "tr": "İki gün önce düğün karşılığında bana annemi teklif ettiniz. Bugün bir daire. Yarın ne olacak?"
+   },
+   "shots": [
+    {
+     "id": "b14a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "{clara@coat} sits upright in the chair in {loc}, facing the camera, her voice shaking."
+    }
+   ]
+  },
+  {
+   "id": "b15",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "law_office",
+   "text": "Thomas was looking at his desk. He had said almost nothing since she came in, and I understood that silence was his only protest.",
+   "text_i18n": {
+    "tr": "Thomas masasına bakıyordu. O içeri girdiğinden beri neredeyse hiçbir şey söylememişti. Bu sessizliğin onun tek itirazı olduğunu anladım."
+   },
+   "shots": [
+    {
+     "id": "b15a",
+     "refs": [
+      "thomas"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{thomas} sits behind his desk in {loc}, looking down at it, lips closed.",
+     "i2v": "His eyes stay lowered as the light shifts across the desk. The camera holds still.",
+     "i2v_rank": 3
+    }
+   ]
+  },
+  {
+   "id": "b16",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "law_office",
+   "text": "Nora will never sign your papers. She does not need your money, and neither do I.",
+   "text_i18n": {
+    "tr": "Nora belgelerinizi asla imzalamaz. Sizin paranıza ihtiyacı yok. Benim de yok."
+   },
+   "shots": [
+    {
+     "id": "b16a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{clara@coat} sits in the chair in {loc}, facing the camera, chin raised."
+    }
+   ]
+  },
+  {
+   "id": "b17",
+   "speaker": "vivienne",
+   "kind": "dialogue",
+   "loc": "law_office",
+   "text": "Need has nothing to do with it, Clara. It never has, not in this family.",
+   "text_i18n": {
+    "tr": "Bunun ihtiyaçla hiçbir ilgisi yok, Clara. Bu ailede hiçbir zaman olmadı."
+   },
+   "shots": [
+    {
+     "id": "b17a",
+     "refs": [
+      "vivienne@suit"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{vivienne@suit} sits in the armchair in {loc}, facing the camera, unmoved."
+    }
+   ]
+  },
+  {
+   "id": "b18",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "law_office",
+   "text": "She rose, smoothed her navy skirt and looked at me the way she looked at the portraits in her corridor.",
+   "text_i18n": {
+    "tr": "Ayağa kalktı, lacivert eteğini düzeltti ve bana koridorundaki portrelere baktığı gibi baktı."
+   },
+   "shots": [
+    {
+     "id": "b18a",
+     "refs": [
+      "vivienne@suit"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "{vivienne@suit} stands in the middle of {loc}, seen in profile, looking down at someone seated, lips closed."
+    }
+   ]
+  },
+  {
+   "id": "b19",
+   "speaker": "vivienne",
+   "kind": "dialogue",
+   "loc": "law_office",
+   "text": "That child belongs in my family, Clara. And my family will have him, whatever it costs.",
+   "text_i18n": {
+    "tr": "O çocuk benim aileme ait, Clara. Ve bedeli ne olursa olsun, ailem onu alacak."
+   },
+   "shots": [
+    {
+     "id": "b19a",
+     "refs": [
+      "vivienne@suit"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{vivienne@suit} stands in {loc}, facing the camera, calm and cold.",
+     "i2v": "She lifts her chin slightly and holds the gaze. Slow camera push-in.",
+     "i2v_rank": 4
+    }
+   ]
+  }
+ ],
+ "title_i18n": {
+  "tr": "Bir Hale Burada Büyür"
+ },
+ "next_title_i18n": {
+  "tr": "Bu Sabah Satıldı"
+ }
+}

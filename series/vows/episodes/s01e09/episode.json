@@ -1,0 +1,433 @@
+{
+ "id": "s01e09",
+ "number": 9,
+ "title": "The Lawyer's Silence",
+ "next_title": "A Hale Is Raised Here",
+ "youtube_i18n": {
+  "en": {
+   "line": "The lawyer knows something about my mother. Then the one person who never knocks walked in.",
+   "title": "The family lawyer knows about my mother"
+  },
+  "tr": {
+   "line": "Avukat annem hakkında bir şey biliyor. Sonra kapıyı asla çalmayan o kişi içeri girdi.",
+   "title": "Aile avukatı annemi biliyor"
+  }
+ },
+ "opening": {"beat": "b12", "from": "end"},
+ "cover": {"loc": "law_office", "refs": ["clara@coat", "vivienne"], "prompt": "{clara@coat} at a lawyer's desk turning in alarm towards the door, where {vivienne} stands cold and composed, rain on the window", "hook": "The lawyer knows", "hook_i18n": {"tr": "Avukat biliyor"}},
+ "beats": [
+  {
+   "id": "b01",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "coast_road",
+   "text": "The headlights that frightened me belonged to a man with a briefcase.",
+   "text_i18n": {
+    "tr": "Beni korkutan farlar, elinde evrak çantası olan bir adama aitti."
+   },
+   "shots": [
+    {
+     "id": "b01a",
+     "refs": [
+      "thomas"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{thomas} stands beside a dark car on {loc} at night, one hand holding a briefcase, headlight glare behind him, lips closed.",
+     "i2v": "The headlight glare flickers softly behind him. The camera holds still.",
+     "i2v_rank": 1
+    }
+   ]
+  },
+  {
+   "id": "b02",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "coast_road",
+   "text": "I had pulled over at the bend, shaking. He stopped behind me and got out slowly, like a man who had done nothing wrong.",
+   "text_i18n": {
+    "tr": "Virajda kenara çekmiştim, titriyordum. Arkamda durdu ve hiçbir yanlış yapmamış biri gibi ağır ağır arabadan indi."
+   },
+   "shots": [
+    {
+     "id": "b02a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{clara@coat} stands beside her car on {loc} at night, seen in profile, breathing hard, lips closed."
+    }
+   ]
+  },
+  {
+   "id": "b03",
+   "speaker": "thomas",
+   "kind": "dialogue",
+   "loc": "coast_road",
+   "text": "Forgive me, Clara. I did not mean to frighten you. I only wanted to be sure you reached home safely.",
+   "text_i18n": {
+    "tr": "Bağışlayın Clara. Sizi korkutmak istemedim. Yalnızca eve sağ salim vardığınızdan emin olmak istedim."
+   },
+   "shots": [
+    {
+     "id": "b03a",
+     "refs": [
+      "thomas"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{thomas} stands on {loc} at night, facing the camera, his glasses catching the light."
+    }
+   ]
+  },
+  {
+   "id": "b04",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "coast_road",
+   "text": "Thomas Reed. The Hale family's lawyer for thirty years. A man who never drove anywhere without a reason.",
+   "text_i18n": {
+    "tr": "Thomas Reed. Otuz yıldır Hale ailesinin avukatı. Hiçbir yere sebepsiz gitmeyen bir adam."
+   },
+   "shots": [
+    {
+     "id": "b04a",
+     "refs": [
+      "thomas"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "{thomas} stands by his car on {loc} at night, seen in profile, lips closed."
+    }
+   ]
+  },
+  {
+   "id": "b05",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "coast_road",
+   "text": "Were you following me, Mr Reed? On this road, of all the roads in the world?",
+   "text_i18n": {
+    "tr": "Beni mi takip ediyordunuz, Bay Reed? Dünyada onca yol varken, hem de bu yolda?"
+   },
+   "shots": [
+    {
+     "id": "b05a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{clara@coat} stands on {loc} at night, facing the camera, angry and pale."
+    }
+   ]
+  },
+  {
+   "id": "b06",
+   "speaker": "thomas",
+   "kind": "dialogue",
+   "loc": "coast_road",
+   "text": "Not here, and not at night. Come to my office in the morning, at nine. Alone, if you please.",
+   "text_i18n": {
+    "tr": "Burada olmaz, gece hiç olmaz. Sabah dokuzda büroma gelin. Mümkünse yalnız."
+   },
+   "shots": [
+    {
+     "id": "b06a",
+     "refs": [
+      "thomas"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{thomas} stands on {loc} at night, facing the camera, calm and careful."
+    }
+   ]
+  },
+  {
+   "id": "b07",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "law_office",
+   "text": "I was there at a quarter to nine. His office smelled of old paper and cold coffee.",
+   "text_i18n": {
+    "tr": "Dokuza çeyrek kala oradaydım. Bürosu eski kâğıt ve soğumuş kahve kokuyordu."
+   },
+   "shots": [
+    {
+     "id": "b07a",
+     "refs": [],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{loc} in morning light, shelves of old files and a heavy wooden desk, no people.",
+     "i2v": "Dust drifts slowly through a beam of morning light. The camera holds still.",
+     "i2v_rank": 2
+    }
+   ]
+  },
+  {
+   "id": "b08",
+   "speaker": "thomas",
+   "kind": "dialogue",
+   "loc": "law_office",
+   "text": "Sit down, please. I will tell you what I can, and you will not like how little that is.",
+   "text_i18n": {
+    "tr": "Lütfen oturun. Size söyleyebileceğim ne varsa söyleyeceğim. Ne kadar az olduğunu sevmeyeceksiniz."
+   },
+   "shots": [
+    {
+     "id": "b08a",
+     "refs": [
+      "thomas"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "{thomas} sits behind his desk in {loc}, facing the camera."
+    }
+   ]
+  },
+  {
+   "id": "b09",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "law_office",
+   "text": "Then start with my mother. You have worked for the Hales for thirty years. You must have known her.",
+   "text_i18n": {
+    "tr": "O zaman annemden başlayın. Otuz yıldır Hale'ler için çalışıyorsunuz. Onu tanımış olmalısınız."
+   },
+   "shots": [
+    {
+     "id": "b09a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{clara@coat} sits in a chair facing the desk in {loc}, seen in profile."
+    }
+   ]
+  },
+  {
+   "id": "b10",
+   "speaker": "thomas",
+   "kind": "dialogue",
+   "loc": "law_office",
+   "text": "I cannot speak about your mother, Clara. Not one word. I am bound, and I have always kept my word.",
+   "text_i18n": {
+    "tr": "Anneniz hakkında konuşamam Clara. Tek kelime bile. Elim kolum bağlı ve ben verdiğim sözü hep tuttum."
+   },
+   "shots": [
+    {
+     "id": "b10a",
+     "refs": [
+      "thomas"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{thomas} sits behind his desk in {loc}, facing the camera, his face unreadable."
+    }
+   ]
+  },
+  {
+   "id": "b11",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "law_office",
+   "text": "He took off his glasses and looked at them for a long moment. A man buying himself time.",
+   "text_i18n": {
+    "tr": "Gözlüğünü çıkardı ve uzun süre ona baktı. Kendine zaman kazanmaya çalışan bir adam gibi."
+   },
+   "shots": [
+    {
+     "id": "b11a",
+     "refs": [
+      "thomas"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{thomas} sits at his desk in {loc}, seen in profile, eyes lowered, lips closed.",
+     "i2v": "He lowers his eyes and breathes out slowly. The camera holds still.",
+     "i2v_rank": 3
+    }
+   ]
+  },
+  {
+   "id": "b12",
+   "speaker": "thomas",
+   "kind": "dialogue",
+   "loc": "law_office",
+   "text": "But I can tell you this much. Richard Hale left papers. Some of them concern you.",
+   "text_i18n": {
+    "tr": "Ama size şu kadarını söyleyebilirim. Richard Hale geride bazı belgeler bıraktı. Bir kısmı sizinle ilgili."
+   },
+   "shots": [
+    {
+     "id": "b12a",
+     "refs": [
+      "thomas"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "{thomas} sits behind his desk in {loc}, facing the camera, speaking quietly."
+    }
+   ]
+  },
+  {
+   "id": "b13",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "law_office",
+   "text": "Me? What could Richard Hale possibly have left that concerns me?",
+   "text_i18n": {
+    "tr": "Benimle mi? Richard Hale benimle ilgili ne bırakmış olabilir ki?"
+   },
+   "shots": [
+    {
+     "id": "b13a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{clara@coat} sits in the chair in {loc}, facing the camera, stunned."
+    }
+   ]
+  },
+  {
+   "id": "b14",
+   "speaker": "thomas",
+   "kind": "dialogue",
+   "loc": "law_office",
+   "text": "That is the question. I am not yet permitted to open them. There are conditions, and they have not been met.",
+   "text_i18n": {
+    "tr": "Asıl soru da bu. Onları açmama henüz izin yok. Bazı şartlar var ve o şartlar daha yerine gelmedi."
+   },
+   "shots": [
+    {
+     "id": "b14a",
+     "refs": [
+      "thomas"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{thomas} sits at his desk in {loc}, seen in profile, glasses in front of him."
+    }
+   ]
+  },
+  {
+   "id": "b15",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "library",
+   "text": "Conditions. Vivienne had said almost the same in the library. Some papers are opened only at weddings or funerals.",
+   "text_i18n": {
+    "tr": "Şartlar. Vivienne de kütüphanede neredeyse aynısını söylemişti. Bazı belgeler yalnızca düğünlerde ya da cenazelerde açılır."
+   },
+   "shots": [
+    {
+     "id": "b15a",
+     "refs": [],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "A document with a red seal lying in a dark desk drawer in {loc}, no people.",
+     "i2v": "Faint lamplight shifts over the red seal. Slow camera push-in.",
+     "i2v_rank": 4
+    }
+   ]
+  },
+  {
+   "id": "b16",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "law_office",
+   "text": "Is it the paper with the red seal? The one Vivienne locked in his desk on my wedding day?",
+   "text_i18n": {
+    "tr": "Kırmızı mühürlü belge mi? Vivienne'in düğün günümde onun masasına kilitlediği belge mi?"
+   },
+   "shots": [
+    {
+     "id": "b16a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "{clara@coat} leans forward in the chair in {loc}, facing the camera, urgent."
+    }
+   ]
+  },
+  {
+   "id": "b17",
+   "speaker": "thomas",
+   "kind": "dialogue",
+   "loc": "law_office",
+   "text": "I did not hear that question. And I would advise you not to ask it in this building again.",
+   "text_i18n": {
+    "tr": "O soruyu duymadım. Bu binada bir daha sormamanızı da tavsiye ederim."
+   },
+   "shots": [
+    {
+     "id": "b17a",
+     "refs": [
+      "thomas"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{thomas} sits behind his desk in {loc}, facing the camera, his voice very low."
+    }
+   ]
+  },
+  {
+   "id": "b18",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "law_office",
+   "text": "Then the door opened. No knock. Nobody walked into Thomas Reed's office without knocking. Nobody but one.",
+   "text_i18n": {
+    "tr": "Sonra kapı açıldı. Çalınmadan. Kimse Thomas Reed'in bürosuna kapıyı çalmadan girmezdi. Biri hariç."
+   },
+   "shots": [
+    {
+     "id": "b18a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara@coat} sits in the chair in {loc}, turning her head towards the door, lips closed.",
+     "i2v": "She turns her head slowly towards the door. The camera holds still.",
+     "i2v_rank": 5
+    }
+   ]
+  },
+  {
+   "id": "b19",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "law_office",
+   "text": "Vivienne stood in the doorway in her navy suit, as if she had been expected all along.",
+   "text_i18n": {
+    "tr": "Vivienne lacivert takımıyla kapıda duruyordu. Sanki baştan beri onu bekliyorlarmış gibi."
+   },
+   "shots": [
+    {
+     "id": "b19a",
+     "refs": [
+      "vivienne"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{vivienne} stands in the open doorway of {loc}, composed and still, lips closed.",
+     "i2v": "She lifts her chin very slightly. Slow camera push-in.",
+     "i2v_rank": 6
+    }
+   ]
+  }
+ ],
+ "title_i18n": {
+  "tr": "Avukatın Sessizliği"
+ },
+ "next_title_i18n": {
+  "tr": "Bir Hale Burada Büyür"
+ }
+}

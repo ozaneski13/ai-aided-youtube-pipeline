@@ -1,0 +1,426 @@
+{
+ "id": "s01e18",
+ "number": 18,
+ "title": "Who Called Her",
+ "next_title": "Noon Tomorrow",
+ "title_i18n": {
+  "tr": "Onu Kim Aradı"
+ },
+ "next_title_i18n": {
+  "tr": "Yarın Öğlen"
+ },
+ "youtube_i18n": {
+  "en": {
+   "line": "At dawn the baby is safe, until the family matriarch brings a paper and names who called her.",
+   "title": "Sign it and the baby is safe for good"
+  },
+  "tr": {
+   "line": "Şafakta bebek güvende, ta ki ailenin hanımı elinde bir kâğıtla gelip onu kimin aradığını söyleyene kadar.",
+   "title": "İmzala, bebek sonsuza dek güvende"
+  }
+ },
+ "opening": {"beat": "b19", "from": "start"},
+ "cover": {"loc": "hospital", "refs": ["clara@coat", "vivienne"], "prompt": "{clara@coat} confronting {vivienne} in a hospital corridor at dawn, {vivienne} calm and smug, {clara@coat} shaking with anger", "hook": "Her son called her", "hook_i18n": {"tr": "Oğlu onu aradı"}},
+ "beats": [
+  {
+   "id": "b01",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "hospital",
+   "text": "Vivienne had not slept either. She sat upright all night on that hard chair. She simply did not show it.",
+   "text_i18n": {
+    "tr": "Vivienne de uyumamıştı. Bütün gece o sert sandalyede dimdik oturmuştu. Sadece belli etmiyordu."
+   },
+   "shots": [
+    {
+     "id": "b01a",
+     "refs": [
+      "vivienne"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{vivienne} sits perfectly upright on a plastic chair in {loc}, composed, lips closed.",
+     "i2v": "She blinks slowly, otherwise utterly still. The camera holds still.",
+     "i2v_rank": 1
+    }
+   ]
+  },
+  {
+   "id": "b02",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "hospital",
+   "text": "At dawn the doctor came out. The fever had broken. Leo was asleep, cool, and well.",
+   "text_i18n": {
+    "tr": "Şafakta doktor çıktı. Ateş düşmüştü. Leo uyuyordu, serinlemişti, iyiydi."
+   },
+   "shots": [
+    {
+     "id": "b02a",
+     "refs": [],
+     "move": "push_in",
+     "prompt": "A baby asleep in a pale blue blanket in a small hospital crib, soft grey dawn light from a window.",
+     "i2v": "The blanket rises gently with each breath. Slow camera push-in.",
+     "i2v_rank": 2
+    }
+   ]
+  },
+  {
+   "id": "b03",
+   "speaker": "nora",
+   "kind": "dialogue",
+   "loc": "hospital",
+   "text": "He's all right. The doctor said he's all right. I can breathe again, Clara. I can finally breathe.",
+   "text_i18n": {
+    "tr": "İyi o. Doktor iyi olduğunu söyledi. Yeniden nefes alabiliyorum, Clara. Sonunda nefes alabiliyorum."
+   },
+   "shots": [
+    {
+     "id": "b03a",
+     "refs": [
+      "nora"
+     ],
+     "move": "drift",
+     "prompt": "Close on {nora} in {loc}, crying with relief."
+    }
+   ]
+  },
+  {
+   "id": "b04",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "hospital",
+   "text": "Adrian had gone home an hour before, to change, he said. Vivienne had stayed. Of course she had.",
+   "text_i18n": {
+    "tr": "Adrian bir saat önce üstünü değiştirmeye eve gitmişti, öyle demişti. Vivienne ise kalmıştı. Kalacağı belliydi."
+   },
+   "shots": [
+    {
+     "id": "b04a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara@coat} stands in {loc}, seen in profile, watching the chair down the corridor, lips closed."
+    }
+   ]
+  },
+  {
+   "id": "b05",
+   "speaker": "vivienne",
+   "kind": "dialogue",
+   "loc": "hospital",
+   "text": "I am glad, Nora. Truly. But I hope you understand what last night has shown all of us.",
+   "text_i18n": {
+    "tr": "Sevindim, Nora. Gerçekten. Ama umarım dün gecenin hepimize ne gösterdiğini anlıyorsundur."
+   },
+   "shots": [
+    {
+     "id": "b05a",
+     "refs": [
+      "vivienne"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "{vivienne} rises from her chair in {loc}, smoothing nothing, perfectly calm."
+    }
+   ]
+  },
+  {
+   "id": "b06",
+   "speaker": "nora",
+   "kind": "dialogue",
+   "loc": "hospital",
+   "text": "It showed you that babies get fevers, Vivienne. All babies do. That's all last night showed anyone.",
+   "text_i18n": {
+    "tr": "Bebeklerin ateşlendiğini gösterdi, Vivienne. Bütün bebekler ateşlenir. Dün gecenin gösterdiği tek şey bu."
+   },
+   "shots": [
+    {
+     "id": "b06a",
+     "refs": [
+      "nora"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{nora} stands in {loc}, tired but defiant."
+    }
+   ]
+  },
+  {
+   "id": "b07",
+   "speaker": "vivienne",
+   "kind": "dialogue",
+   "loc": "hospital",
+   "text": "It showed me a child in hospital at midnight, and a mother with no house to take him home to.",
+   "text_i18n": {
+    "tr": "Bana gece yarısı hastanede bir çocuk gösterdi. Bir de onu götürecek bir evi olmayan bir anne."
+   },
+   "shots": [
+    {
+     "id": "b07a",
+     "refs": [
+      "vivienne"
+     ],
+     "move": "push_in",
+     "prompt": "Close on {vivienne} in {loc}, voice soft, eyes cold."
+    }
+   ]
+  },
+  {
+   "id": "b08",
+   "speaker": "nora",
+   "kind": "dialogue",
+   "loc": "hospital",
+   "text": "Because you bought my house out from under me. You did that. And now you call it proof.",
+   "text_i18n": {
+    "tr": "Çünkü evimi ayağımın altından satın aldın. Bunu sen yaptın. Şimdi de bunu kanıt diye önüme koyuyorsun."
+   },
+   "shots": [
+    {
+     "id": "b08a",
+     "refs": [
+      "nora"
+     ],
+     "move": "hold",
+     "prompt": "Close on {nora} in {loc}, eyes flashing with anger."
+    }
+   ]
+  },
+  {
+   "id": "b09",
+   "speaker": "vivienne",
+   "kind": "dialogue",
+   "loc": "hospital",
+   "text": "A child like that needs a proper home. Walls, a name, and a family that does not run away.",
+   "text_i18n": {
+    "tr": "Öyle bir çocuğun düzgün bir yuvaya ihtiyacı var. Duvarlara, bir isme ve kaçıp gitmeyen bir aileye."
+   },
+   "shots": [
+    {
+     "id": "b09a",
+     "refs": [
+      "vivienne"
+     ],
+     "plate": true,
+     "move": "drift",
+     "prompt": "{vivienne} stands in {loc}, pearls catching the light, utterly composed."
+    }
+   ]
+  },
+  {
+   "id": "b10",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "hospital",
+   "text": "She took a folded paper from her handbag, the way another woman might bring flowers to a hospital.",
+   "text_i18n": {
+    "tr": "Çantasından katlanmış bir kâğıt çıkardı, başka bir kadının hastaneye çiçek getirmesi gibi."
+   },
+   "shots": [
+    {
+     "id": "b10a",
+     "refs": [],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "A folded cream document lying on a bench in {loc}.",
+     "i2v": "Pale light shifts across the paper. Slow camera push-in.",
+     "i2v_rank": 3
+    }
+   ]
+  },
+  {
+   "id": "b11",
+   "speaker": "vivienne",
+   "kind": "dialogue",
+   "loc": "hospital",
+   "text": "Thomas has drawn it up. It is ready. You need only sign it, and Leo is safe for good.",
+   "text_i18n": {
+    "tr": "Thomas hazırladı. Her şey hazır. Sadece imzalaman yeter, Leo da ömür boyu güvende olur."
+   },
+   "shots": [
+    {
+     "id": "b11a",
+     "refs": [
+      "vivienne"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{vivienne} stands in {loc}, one hand resting on the strap of her handbag."
+    }
+   ]
+  },
+  {
+   "id": "b12",
+   "speaker": "nora",
+   "kind": "dialogue",
+   "loc": "hospital",
+   "text": "No. I won't sign anything, not today, not ever. He has a home. He has me.",
+   "text_i18n": {
+    "tr": "Hayır. Hiçbir şey imzalamam, ne bugün ne de başka bir gün. Onun bir yuvası var. Ben varım."
+   },
+   "shots": [
+    {
+     "id": "b12a",
+     "refs": [
+      "nora"
+     ],
+     "move": "hold",
+     "prompt": "Close on {nora} in {loc}, chin raised, eyes wet."
+    }
+   ]
+  },
+  {
+   "id": "b13",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "hospital",
+   "text": "Her voice shook. Her chin did not. I stood up and went to stand beside my sister.",
+   "text_i18n": {
+    "tr": "Sesi titriyordu. Çenesi titremiyordu. Kalktım, gidip ablamın yanında durdum."
+   },
+   "shots": [
+    {
+     "id": "b13a",
+     "refs": [
+      "clara@coat",
+      "nora"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara@coat} on the left, {nora} on the right, standing side by side in {loc}, lips closed.",
+     "i2v": "Clara turns her head slowly toward Vivienne. The camera holds still.",
+     "i2v_rank": 4
+    }
+   ]
+  },
+  {
+   "id": "b14",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "hospital",
+   "text": "You heard her, Vivienne. She said no. In this family, I believe no is still a word.",
+   "text_i18n": {
+    "tr": "Duydun, Vivienne. Hayır dedi. Bildiğim kadarıyla bu ailede hayır hâlâ bir kelime."
+   },
+   "shots": [
+    {
+     "id": "b14a",
+     "refs": [
+      "clara@coat"
+     ],
+     "move": "drift",
+     "prompt": "Close on {clara@coat} in {loc}, calm and cold."
+    }
+   ]
+  },
+  {
+   "id": "b15",
+   "speaker": "vivienne",
+   "kind": "dialogue",
+   "loc": "hospital",
+   "text": "You are not family yet, Clara. You made quite sure of that on my terrace, in front of everyone.",
+   "text_i18n": {
+    "tr": "Sen henüz bu ailenin bir parçası değilsin, Clara. Terasımda, herkesin önünde bunu kendin sağladın."
+   },
+   "shots": [
+    {
+     "id": "b15a",
+     "refs": [
+      "vivienne"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{vivienne} stands in {loc}, a thin polite smile."
+    }
+   ]
+  },
+  {
+   "id": "b16",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "hospital",
+   "text": "Then I'm only her sister. I'm afraid that will have to be enough for you.",
+   "text_i18n": {
+    "tr": "O zaman ben sadece onun kardeşiyim. Korkarım bu sana yetmek zorunda."
+   },
+   "shots": [
+    {
+     "id": "b16a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "hold",
+     "prompt": "{clara@coat} stands in {loc}, shoulder to shoulder with her sister, steady."
+    }
+   ]
+  },
+  {
+   "id": "b17",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "hospital",
+   "text": "One thing had bothered me since midnight. Nora had called Adrian. I had called no one at all.",
+   "text_i18n": {
+    "tr": "Gece yarısından beri bir şey kafamı kurcalıyordu. Nora Adrian'ı aramıştı. Ben ise kimseyi aramamıştım."
+   },
+   "shots": [
+    {
+     "id": "b17a",
+     "refs": [
+      "clara@coat"
+     ],
+     "plate": true,
+     "move": "push_in",
+     "prompt": "{clara@coat} stands in {loc}, frowning slightly, eyes narrowing, lips closed.",
+     "i2v": "Her eyes narrow slowly. Slow camera push-in.",
+     "i2v_rank": 5
+    }
+   ]
+  },
+  {
+   "id": "b18",
+   "speaker": "clara",
+   "kind": "narration",
+   "loc": "hospital",
+   "text": "How did you know Leo was here, Vivienne? Who told you about the fever? I want to know who.",
+   "text_i18n": {
+    "tr": "Leo'nun burada olduğunu nereden bildin, Vivienne? Ateşini sana kim söyledi? Kim olduğunu bilmek istiyorum."
+   },
+   "shots": [
+    {
+     "id": "b18a",
+     "refs": [
+      "clara@coat"
+     ],
+     "move": "drift",
+     "prompt": "Close on {clara@coat} in {loc}, demanding."
+    }
+   ]
+  },
+  {
+   "id": "b19",
+   "speaker": "vivienne",
+   "kind": "dialogue",
+   "loc": "hospital",
+   "text": "Adrian telephoned me himself. Did you really think my son would keep something like this from me?",
+   "text_i18n": {
+    "tr": "Adrian beni bizzat aradı. Oğlumun böyle bir şeyi benden saklayacağını gerçekten düşündün mü?"
+   },
+   "shots": [
+    {
+     "id": "b19a",
+     "refs": [
+      "vivienne"
+     ],
+     "move": "push_in",
+     "prompt": "Close on {vivienne} in {loc}, the faintest smile, pearls at her throat.",
+     "i2v": "She tilts her head very slightly. Slow camera push-in.",
+     "i2v_rank": 6
+    }
+   ]
+  }
+ ]
+}

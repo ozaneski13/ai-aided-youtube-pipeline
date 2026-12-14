@@ -1,0 +1,695 @@
+{
+  "id": "s01e01",
+  "number": 1,
+  "title": "The Envelope",
+  "next_title": "The Other Daughter",
+  "title_i18n": {"tr": "Zarf"},
+  "next_title_i18n": {"tr": "Öteki Kız"},
+  "youtube_i18n": {
+    "en": {
+      "title": "A photo of my fiancé with a newborn"
+    },
+    "tr": {
+      "title": "Nişanlımın kucağında bir bebek fotoğrafı"
+    }
+  },
+  "opening": {"beat": "b15", "from": "start"},
+  "cover": {"loc": "dressing_room", "refs": ["clara"], "prompt": "Close-up of {clara} in her wedding veil, staring in shock at a small photograph of a man holding a newborn, her hand trembling", "hook": "Whose baby?", "hook_i18n": {"tr": "Kimin bebeği?"}},
+  "beats": [
+    {
+      "id": "b03",
+      "speaker": "clara",
+      "kind": "narration",
+      "loc": "dressing_room",
+      "delivery": "hushed and shaken, slowing down on the last words",
+      "text": "Inside was a photograph. My fiancé, in a hospital corridor, holding a newborn.",
+      "text_i18n": {"tr": "İçinden bir fotoğraf çıktı. Nişanlım, bir hastane koridorunda, kucağında yeni doğmuş bir bebekle."},
+      "tts_text": "Inside was a photograph. My fiancé, in a hospital corridor, holding a newborn.",
+      "shots": [
+        {
+          "id": "b03a",
+          "refs": [],
+          "move": "push_in",
+          "prompt": "Close-up of a woman's trembling hands in ivory lace sleeves pulling a photograph out of a cream envelope."
+        },
+        {
+          "id": "b03b",
+          "refs": [
+            "adrian"
+          ],
+          "move": "push_in",
+          "prompt": "A printed photograph held in a woman's hands. The photograph shows {adrian} standing in a pale hospital corridor, cradling a newborn wrapped in a white blanket and looking down at the baby."
+        },
+        {
+          "id": "b03c",
+          "refs": [
+            "clara"
+          ],
+          "move": "drift",
+          "optional": true,
+          "prompt": "Close-up of the face of {clara} looking down, lips pressed together, eyes glistening."
+        }
+      ]
+    },
+    {
+      "id": "b04",
+      "speaker": "clara",
+      "kind": "narration",
+      "loc": "dressing_room",
+      "delivery": "flat and quiet, a pause before the last sentence",
+      "text": "And on the back, one line. Ask him about the birth certificate.",
+      "text_i18n": {"tr": "Arkasında tek bir satır vardı. Ona doğum belgesini sor."},
+      "shots": [
+        {
+          "id": "b04a",
+          "seed": 362800411,
+          "refs": [],
+          "move": "push_in",
+          "prompt": "Extreme close-up of a woman's fingers with an ivory lace cuff holding a small photograph by its edge, the photograph seen almost edge-on against bright window light so that its surface is not visible; warm light, very shallow depth of field."
+        },
+        {
+          "id": "b04b",
+          "refs": [
+            "clara"
+          ],
+          "move": "push_in",
+          "optional": true,
+          "prompt": "Extreme close-up of the green eyes of {clara} reading, brows drawn together, a loose strand of auburn hair across her temple."
+        }
+      ]
+    },
+    {
+      "id": "b01",
+      "speaker": "clara",
+      "kind": "narration",
+      "loc": "dressing_room",
+      "delivery": "soft and wistful, like a quiet confession",
+      "text": "In forty minutes, I was supposed to become Mrs. Adrian Hale.",
+      "text_i18n": {"tr": "Kırk dakika sonra Adrian Hale'in karısı olacaktım."},
+      "tts_text": "In forty minutes, I was supposed to become Missus Adrian Hale.",
+      "shots": [
+        {
+          "id": "b01a",
+          "seed": 1760064103,
+          "refs": [
+            "clara"
+          ],
+          "plate": true,
+          "move": "push_in",
+          "prompt": "Back view of {clara} seated at a vanity in {loc}, looking into an oval gilded mirror; her reflected face is calm with lips closed; morning light pours through sheer curtains.",
+          "i2v": "The sheer curtains sway gently, dust motes drift in the sunlight, the bride breathes slowly and lowers her eyes. Slow smooth camera push-in.",
+          "i2v_rank": 2
+        },
+        {
+          "id": "b01b",
+          "refs": [],
+          "move": "drift",
+          "prompt": "Extreme close-up of a woman's hands resting on ivory lace, a diamond engagement ring catching the light, a bouquet of white peonies beside them."
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "speaker": "clara",
+      "kind": "narration",
+      "loc": "dressing_room",
+      "delivery": "low, the mood turning uneasy, slower at the end",
+      "text": "Then someone slid an envelope under my door.",
+      "text_i18n": {"tr": "Sonra biri kapımın altından bir zarf kaydırdı."},
+      "shots": [
+        {
+          "id": "b02a",
+          "refs": [],
+          "move": "push_in",
+          "prompt": "Low angle at floor level: a cream envelope lying half under a white panelled door on a polished wooden floor, a strip of light under the door, the hem of an ivory lace wedding dress at the edge of the frame.",
+          "i2v": "The cream envelope slides slowly across the wooden floor from under the door and comes to rest. The camera holds still.",
+          "i2v_rank": 7
+        },
+        {
+          "id": "b02b",
+          "refs": [
+            "clara"
+          ],
+          "move": "hold",
+          "optional": true,
+          "prompt": "Close-up of {clara} turning her head toward the door, eyes wide with surprise, lips closed, soft window light on her face."
+        }
+      ]
+    },
+    {
+      "id": "b05",
+      "speaker": "clara",
+      "kind": "narration",
+      "loc": "dressing_room",
+      "delivery": "measured and bitter, short pauses between the sentences",
+      "text": "Three weeks ago, Adrian vanished for two days. A business trip, he said. He came home with a hospital wristband in his coat pocket.",
+      "text_i18n": {"tr": "Üç hafta önce Adrian iki gün ortadan kaybolmuştu. İş gezisi, demişti. Eve ceketinin cebinde bir hastane bilekliğiyle döndü."},
+      "shots": [
+        {
+          "id": "b05a",
+          "refs": [],
+          "move": "tilt_down",
+          "prompt": "Memory flashback in muted sepia tones: a man's dark wool coat hanging on a brass hook in a dim hallway at night, rain on the window behind."
+        },
+        {
+          "id": "b05b",
+          "refs": [],
+          "move": "push_in",
+          "prompt": "Memory flashback in muted sepia tones: close-up of a woman's hand pulling a white plastic hospital wristband out of the pocket of a dark wool coat."
+        },
+        {
+          "id": "b05c",
+          "refs": [],
+          "move": "drift",
+          "prompt": "Memory flashback in muted sepia tones: a white hospital wristband lying on a marble kitchen counter beside a set of car keys, the blurred figure of a man standing in the doorway behind."
+        }
+      ]
+    },
+    {
+      "id": "b06",
+      "speaker": "clara",
+      "kind": "narration",
+      "loc": "dressing_room",
+      "delivery": "soft, trying to convince herself, slower at the end",
+      "text": "I told myself there was an explanation. There is always an explanation, when you love someone.",
+      "text_i18n": {"tr": "Kendime bunun bir açıklaması olduğunu söyledim. Birini sevdiğinde, her zaman bir açıklama vardır."},
+      "shots": [
+        {
+          "id": "b06a",
+          "refs": [
+            "clara"
+          ],
+          "plate": true,
+          "move": "pull_out",
+          "prompt": "{clara} standing in profile by the tall arched window of {loc}, holding a photograph against her chest, eyes closed, lips closed, sunlight glowing through her veil.",
+          "i2v": "Her veil and the sheer curtains move softly in the breeze, she breathes in slowly with her eyes closed. Gentle slow camera pull-back.",
+          "i2v_rank": 4
+        },
+        {
+          "id": "b06b",
+          "refs": [],
+          "move": "drift",
+          "prompt": "Close-up of a diamond engagement ring on a woman's finger as her thumb turns it, ivory lace sleeve, soft window light."
+        }
+      ]
+    },
+    {
+      "id": "b07",
+      "speaker": "vivienne",
+      "kind": "dialogue",
+      "loc": "dressing_room",
+      "delivery": "cold and polished, a pause after the name",
+      "text": "Clara, darling. A Hale bride is never late.",
+      "text_i18n": {"tr": "Clara, canım. Bir Hale gelini asla geç kalmaz."},
+      "shots": [
+        {
+          "id": "b07a",
+          "refs": [
+            "vivienne"
+          ],
+          "plate": true,
+          "move": "push_in",
+          "prompt": "A white panelled door opening into {loc}; in the doorway stands {vivienne}, seen full length, one hand on the door handle, lips closed in a thin polite smile."
+        },
+        {
+          "id": "b07b",
+          "refs": [
+            "clara"
+          ],
+          "move": "hold",
+          "optional": true,
+          "prompt": "Close-up of {clara} startled, turning away from a bright window, lips closed, a bouquet of white peonies in her hands."
+        }
+      ]
+    },
+    {
+      "id": "b08",
+      "speaker": "clara",
+      "kind": "narration",
+      "loc": "dressing_room",
+      "delivery": "dry and wary, a beat of silence before the last sentence",
+      "text": "Vivienne Hale. My future mother-in-law. In two years, she had never once called me darling.",
+      "text_i18n": {"tr": "Vivienne Hale. Müstakbel kayınvalidem. İki yıl boyunca bana bir kez bile canım dememişti."},
+      "shots": [
+        {
+          "id": "b08a",
+          "refs": [
+            "vivienne"
+          ],
+          "move": "push_in",
+          "prompt": "Portrait close-up of {vivienne}, chin raised, cold pale blue eyes, lips closed, pearls at her throat, soft window light, dark background."
+        },
+        {
+          "id": "b08b",
+          "refs": [
+            "vivienne",
+            "clara"
+          ],
+          "plate": true,
+          "move": "drift",
+          "prompt": "Over-the-shoulder shot from behind {vivienne}: across {loc}, {clara} stands facing her, small and tense, lips closed."
+        }
+      ]
+    },
+    {
+      "id": "b09",
+      "speaker": "vivienne",
+      "kind": "dialogue",
+      "loc": "dressing_room",
+      "delivery": "sharp and suspicious, slow",
+      "text": "What is that in your hand?",
+      "text_i18n": {"tr": "Elindeki ne öyle?"},
+      "shots": [
+        {
+          "id": "b09a",
+          "refs": [
+            "vivienne"
+          ],
+          "move": "push_in",
+          "prompt": "Extreme close-up of the pale blue eyes of {vivienne} narrowing and looking downward, one eyebrow raised, lips closed."
+        }
+      ]
+    },
+    {
+      "id": "b10",
+      "speaker": "clara",
+      "kind": "narration",
+      "loc": "dressing_room",
+      "delivery": "calm on the surface, tense underneath, a pause before the smile",
+      "text": "I slipped the photograph behind my bouquet. And I smiled. I had learned that from her.",
+      "text_i18n": {"tr": "Fotoğrafı buketimin arkasına sakladım. Ve gülümsedim. Bunu ondan öğrenmiştim."},
+      "shots": [
+        {
+          "id": "b10a",
+          "refs": [],
+          "move": "drift",
+          "prompt": "Close-up of a woman's hands hiding a photograph behind a bouquet of white peonies held against an ivory lace wedding dress."
+        },
+        {
+          "id": "b10b",
+          "refs": [
+            "clara"
+          ],
+          "move": "push_in",
+          "prompt": "Close-up of {clara} with a small composed smile, lips closed, guarded eyes."
+        }
+      ]
+    },
+    {
+      "id": "b11",
+      "speaker": "vivienne",
+      "kind": "dialogue",
+      "loc": "dressing_room",
+      "delivery": "slow and icy, every word placed, a warning",
+      "text": "Whatever you think you know, child, smile through it. That is what the women in this family do.",
+      "text_i18n": {"tr": "Ne bildiğini sanırsan san, çocuğum, gülümse ve geç. Bu ailenin kadınları böyle yapar."},
+      "shots": [
+        {
+          "id": "b11a",
+          "refs": [],
+          "move": "drift",
+          "prompt": "Close-up of an older woman's hands in black sleeves adjusting a bride's thin white veil, a pearl bracelet on her wrist.",
+          "i2v": "The older woman's hands slowly smooth the thin veil, the fabric ripples softly. The camera holds still.",
+          "i2v_rank": 8
+        },
+        {
+          "id": "b11b",
+          "refs": [
+            "clara",
+            "vivienne"
+          ],
+          "move": "push_in",
+          "prompt": "Reflection in an oval gilded mirror: {clara} in front and {vivienne} standing close behind her with her hands on the veil, both with lips closed, the older woman's gaze sharp."
+        },
+        {
+          "id": "b11c",
+          "refs": [
+            "vivienne"
+          ],
+          "move": "pull_out",
+          "optional": true,
+          "prompt": "{vivienne} seen from behind, walking out through a white doorway, straight-backed, silver chignon above a black dress."
+        }
+      ]
+    },
+    {
+      "id": "b12",
+      "speaker": "clara",
+      "kind": "narration",
+      "loc": "dressing_room",
+      "delivery": "quiet and uneasy, a pause in the middle",
+      "text": "It sounded like advice. It felt like a warning.",
+      "text_i18n": {"tr": "Kulağa bir öğüt gibi geldi. Ama bir uyarı gibi hissettirdi."},
+      "shots": [
+        {
+          "id": "b12a",
+          "refs": [
+            "clara"
+          ],
+          "plate": true,
+          "move": "push_in",
+          "prompt": "{clara} alone in {loc}, seen from behind in front of the oval mirror, her reflection staring back at her with lips closed, the white door closed behind her."
+        }
+      ]
+    },
+    {
+      "id": "b13",
+      "speaker": "clara",
+      "kind": "narration",
+      "loc": "corridor",
+      "delivery": "slow and heavy, drifting, a pause before the last sentence",
+      "text": "I walked down the long corridor in my wedding dress, past the portraits of Hale wives. Every one of them was smiling.",
+      "text_i18n": {"tr": "Gelinliğimle uzun koridorda yürüdüm, Hale kadınlarının portrelerinin önünden geçtim. Hepsi gülümsüyordu."},
+      "shots": [
+        {
+          "id": "b13a",
+          "refs": [
+            "clara"
+          ],
+          "plate": true,
+          "move": "push_in",
+          "prompt": "{clara} seen from behind, walking away down {loc}, her veil and the train of her dress trailing on the red carpet.",
+          "i2v": "The bride walks slowly away down the corridor, her veil and train trailing behind her. The camera follows smoothly.",
+          "i2v_rank": 3
+        },
+        {
+          "id": "b13b",
+          "refs": [],
+          "move": "pan_right",
+          "prompt": "A wall of gilded oil portraits of elegant women from different eras, every one of them smiling with closed lips, seen at an angle along a mansion corridor."
+        }
+      ]
+    },
+    {
+      "id": "b14",
+      "speaker": "clara",
+      "kind": "narration",
+      "loc": "rose_garden",
+      "delivery": "soft, almost tender, slowing at the end",
+      "text": "I found Adrian in the rose garden, rehearsing his vows.",
+      "text_i18n": {"tr": "Adrian'ı gül bahçesinde buldum, yeminini prova ediyordu."},
+      "shots": [
+        {
+          "id": "b14a",
+          "refs": [
+            "adrian"
+          ],
+          "plate": true,
+          "move": "push_in",
+          "prompt": "{adrian} seen from behind, standing under the pergola of white roses in {loc}, holding a folded sheet of paper, the sea beyond the garden wall.",
+          "i2v": "The roses and leaves tremble gently in the sea breeze, the man shifts his weight and lowers the paper slightly. Slow smooth camera push-in.",
+          "i2v_seed": 20261205,
+          "i2v_rank": 6
+        },
+        {
+          "id": "b14b",
+          "seed": 223664782,
+          "refs": [],
+          "move": "drift",
+          "optional": true,
+          "prompt": "Close-up of a man's hands holding a sheet of paper folded in four so that no writing shows, a white rose boutonniere on a navy lapel, roses blurred behind."
+        }
+      ]
+    },
+    {
+      "id": "b15",
+      "speaker": "clara",
+      "kind": "dialogue",
+      "loc": "rose_garden",
+      "delivery": "trembling, barely above a whisper",
+      "text": "Whose child is it, Adrian?",
+      "text_i18n": {"tr": "Bu kimin çocuğu, Adrian?"},
+      "shots": [
+        {
+          "id": "b15a",
+          "seed": 222811348,
+          "refs": [
+            "adrian"
+          ],
+          "move": "push_in",
+          "prompt": "{adrian} alone in a rose garden, staring in shock at a small photograph that a woman's hand in an ivory lace sleeve holds up at the edge of the frame; only the blank white back of the photograph is visible; his lips are closed."
+        },
+        {
+          "id": "b15b",
+          "refs": [
+            "adrian"
+          ],
+          "move": "push_in",
+          "optional": true,
+          "prompt": "Close-up of the face of {adrian}, shocked, jaw tight, lips closed, grey eyes fixed on something in front of him, roses blurred behind."
+        }
+      ]
+    },
+    {
+      "id": "b16",
+      "speaker": "adrian",
+      "kind": "dialogue",
+      "loc": "rose_garden",
+      "delivery": "startled, low and tight",
+      "text": "Where did you get that?",
+      "text_i18n": {"tr": "Bunu nereden buldun?"},
+      "shots": [
+        {
+          "id": "b16a",
+          "refs": [
+            "clara"
+          ],
+          "move": "hold",
+          "prompt": "Close-up of {clara} in a rose garden, eyes hard and wet, lips closed, wind moving loose strands of her auburn hair.",
+          "i2v": "Loose strands of her hair and her veil move in the wind, her eyes glisten and she blinks once. The camera holds still.",
+          "i2v_rank": 9
+        }
+      ]
+    },
+    {
+      "id": "b17",
+      "speaker": "clara",
+      "kind": "narration",
+      "loc": "rose_garden",
+      "delivery": "hurt and cold, short pauses between the sentences",
+      "text": "Not “what child.” Not “you're mistaken.” Just: where did I get it.",
+      "text_i18n": {"tr": "Hangi çocuk demedi. Yanılıyorsun demedi. Sadece bunu nereden bulduğumu sordu."},
+      "tts_text": "Not, what child. Not, you're mistaken. Just, where did I get it.",
+      "shots": [
+        {
+          "id": "b17a",
+          "refs": [
+            "adrian"
+          ],
+          "move": "drift",
+          "prompt": "{adrian} looking down and away, one hand at the back of his neck, lips closed, a crumpled sheet of paper in his other hand, roses behind him."
+        },
+        {
+          "id": "b17b",
+          "refs": [],
+          "move": "push_in",
+          "prompt": "Close-up of a photograph gripped in a woman's hand in a lace sleeve, the paper creased under her fingers, roses blurred behind."
+        }
+      ]
+    },
+    {
+      "id": "b18",
+      "speaker": "adrian",
+      "kind": "dialogue",
+      "loc": "rose_garden",
+      "delivery": "pleading and strained, pauses between the short sentences",
+      "text": "I can explain everything. But not today. Please, Clara. Not today.",
+      "text_i18n": {"tr": "Her şeyi açıklayabilirim. Ama bugün değil. Lütfen, Clara. Bugün değil."},
+      "shots": [
+        {
+          "id": "b18a",
+          "refs": [],
+          "move": "drift",
+          "prompt": "Close-up of a man's hand in a navy sleeve reaching for a woman's hand in an ivory lace sleeve; her hand pulls away, an engagement ring catching the sun."
+        },
+        {
+          "id": "b18b",
+          "refs": [
+            "adrian",
+            "clara"
+          ],
+          "move": "push_in",
+          "prompt": "Two-shot from the side in a rose garden: {adrian} leaning toward {clara} with pleading eyes and lips closed; she looks past him, lips closed."
+        },
+        {
+          "id": "b18c",
+          "refs": [
+            "clara"
+          ],
+          "move": "pull_out",
+          "optional": true,
+          "prompt": "Close-up of {clara} stepping back in a rose garden, one hand raised in front of her, lips closed."
+        }
+      ]
+    },
+    {
+      "id": "b19",
+      "speaker": "clara",
+      "kind": "narration",
+      "loc": "chapel_gate",
+      "delivery": "rising tension, a pause before the last sentence",
+      "text": "Then the bells began to ring. Two hundred guests were waiting. And at the gate stood a woman I had never seen.",
+      "text_i18n": {"tr": "Sonra çanlar çalmaya başladı. İki yüz davetli bekliyordu. Ve kapıda hiç görmediğim bir kadın duruyordu."},
+      "shots": [
+        {
+          "id": "b19a",
+          "refs": [],
+          "move": "tilt_up",
+          "prompt": "Low-angle view of a small stone chapel bell tower against a bright sky, a bronze bell swinging, white doves scattering.",
+          "i2v": "The bronze bell swings back and forth, white doves fly across the bright sky. The camera tilts up slowly.",
+          "i2v_rank": 5
+        },
+        {
+          "id": "b19b",
+          "refs": [],
+          "move": "pan_right",
+          "prompt": "Rows of wedding guests seen from behind, seated on white chairs on a lawn, facing a flower arch above the sea."
+        },
+        {
+          "id": "b19c",
+          "refs": [
+            "nora"
+          ],
+          "plate": true,
+          "move": "push_in",
+          "prompt": "At {loc}, {nora} stands beside the open iron gate, small in the frame, hands in her coat pockets, looking toward the camera."
+        }
+      ]
+    },
+    {
+      "id": "b20",
+      "speaker": "clara",
+      "kind": "narration",
+      "loc": "chapel_gate",
+      "delivery": "slow and stunned, a long pause before the last sentence",
+      "text": "She wasn't looking at Adrian. She was looking at me. And she had my mother's eyes.",
+      "text_i18n": {"tr": "Adrian'a bakmıyordu. Bana bakıyordu. Ve annemin gözleri ondaydı."},
+      "shots": [
+        {
+          "id": "b20a",
+          "refs": [
+            "nora"
+          ],
+          "move": "push_in",
+          "prompt": "Close-up of {nora}, tearful green eyes looking straight at the camera, lips closed, wind in her honey-blonde hair, an iron gate blurred behind her.",
+          "i2v": "Wind moves her hair and scarf, a tear rolls down her cheek, she holds her gaze on the camera. Slow camera push-in.",
+          "i2v_rank": 3
+        },
+        {
+          "id": "b20b",
+          "refs": [
+            "clara"
+          ],
+          "move": "push_in",
+          "prompt": "Close-up of {clara} staring ahead in shock, green eyes wide, lips closed, cypress trees blurred behind her."
+        }
+      ]
+    },
+    {
+      "id": "b21",
+      "speaker": "nora",
+      "kind": "dialogue",
+      "loc": "chapel_gate",
+      "delivery": "gentle and nervous, a pause before the second sentence",
+      "text": "I'm not here for him, Clara. I'm here for you.",
+      "text_i18n": {"tr": "Onun için gelmedim, Clara. Senin için geldim."},
+      "shots": [
+        {
+          "id": "b21a",
+          "refs": [
+            "nora"
+          ],
+          "plate": true,
+          "move": "pull_out",
+          "prompt": "{nora} walking up the gravel drive of {loc} toward the camera, her coat moving, an old photograph in one hand, lips closed."
+        },
+        {
+          "id": "b21b",
+          "refs": [],
+          "move": "push_in",
+          "prompt": "Close-up of a woman's hand in a white wool sleeve holding out a faded old photograph of two small girls, one auburn-haired and one blonde, sitting together on a beach."
+        }
+      ]
+    },
+    {
+      "id": "b22",
+      "speaker": "nora",
+      "kind": "dialogue",
+      "loc": "chapel_gate",
+      "delivery": "quiet and steady, slow",
+      "pad_after": 0.9,
+      "text": "I'm your sister.",
+      "text_i18n": {"tr": "Ben senin ablanım."},
+      "shots": [
+        {
+          "id": "b22a",
+          "refs": [
+            "clara"
+          ],
+          "move": "push_in",
+          "prompt": "Extreme close-up of the face of {clara}, eyes wide, stunned, lips closed, the world blurred behind her."
+        }
+      ]
+    },
+    {
+      "id": "b23",
+      "speaker": "clara",
+      "kind": "narration",
+      "loc": "terrace",
+      "delivery": "tense and quickening, then a pause before the last sentence",
+      "text": "Behind me, a champagne glass shattered on the stone. I turned around. It had fallen from Vivienne's hand.",
+      "text_i18n": {"tr": "Arkamda bir şampanya kadehi taşa çarpıp paramparça oldu. Döndüm. Vivienne'in elinden düşmüştü."},
+      "shots": [
+        {
+          "id": "b23a",
+          "seed": 1499176750,
+          "refs": [],
+          "move": "push_in",
+          "prompt": "A broken champagne flute lying on its side on grey stone steps, its bowl smashed into sharp pieces, golden champagne splashing outward with droplets frozen in mid-air, sunlight sparkling through the shards.",
+          "i2v": "The spilled champagne spreads slowly across the stone and the broken glass rocks gently, sparkling in the sun. The camera holds still.",
+          "i2v_rank": 4
+        },
+        {
+          "id": "b23b",
+          "refs": [
+            "clara"
+          ],
+          "move": "pan_left",
+          "prompt": "{clara} turning to look over her shoulder, her veil swinging, lips closed, cypress trees behind her."
+        },
+        {
+          "id": "b23c",
+          "refs": [
+            "vivienne"
+          ],
+          "plate": true,
+          "move": "push_in",
+          "prompt": "{vivienne} standing at the top of {loc}, her empty hand still open in the air, her face drained of colour, lips closed."
+        }
+      ]
+    },
+    {
+      "id": "b24",
+      "speaker": "clara",
+      "kind": "narration",
+      "loc": "terrace",
+      "delivery": "slow and low, a hint of fear",
+      "pad_after": 0.6,
+      "text": "And for the first time in her life, my mother-in-law looked afraid.",
+      "text_i18n": {"tr": "Ve kayınvalidem, hayatında ilk kez, korkmuş görünüyordu."},
+      "shots": [
+        {
+          "id": "b24a",
+          "refs": [
+            "vivienne"
+          ],
+          "move": "push_in",
+          "prompt": "Close-up of the face of {vivienne}, pale blue eyes wide with fear, lips closed, one hand rising toward her pearl necklace, a stone terrace blurred behind her.",
+          "i2v": "Her hand rises slowly to her pearl necklace, her eyes widen with fear, she breathes shallowly. Slow camera push-in.",
+          "i2v_rank": 1,
+          "i2v_frames": 121
+        }
+      ]
+    }
+  ]
+}

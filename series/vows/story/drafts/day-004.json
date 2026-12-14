@@ -1,0 +1,398 @@
+{"day": 4, "episodes": [
+ {"number": 12,
+  "summary": "Clara returns her wedding dress to the mansion while Vivienne is out and slips into the library to search Richard's desk for anything about her mother. The drawer where Vivienne locked the paper with the red seal is empty. At the back of the lowest drawer Clara finds an old photograph of her young mother on the stone terrace, wearing the same pearls Vivienne wears every day.",
+  "tags": ["dress", "library", "richard", "desk", "red seal", "photograph", "mother", "pearls"],
+  "cliff_type": "discovery",
+  "youtube": {"en": {"line": "She came to return a wedding dress and found her dead mother wearing her mother-in-law's pearls."},
+              "tr": {"line": "Gelinliğini geri vermeye geldi, ölen annesini kayınvalidesinin incileriyle buldu."}},
+  "clock": {"story_day": 4, "time": "09:10"},
+  "state_changes": [
+   {"who": "clara", "where": "dressing_room"},
+   {"who": "clara", "where": "corridor"},
+   {"who": "clara", "where": "library"}
+  ],
+  "beats": [
+   {"speaker": "clara", "loc": "dressing_room",
+    "text": {"en": "I told myself I was only returning a dress. Nobody returns a dress at nine in the morning.",
+             "tr": "Kendime sadece gelinliği geri getirdiğimi söyledim. Ama kimse sabahın dokuzunda gelinlik getirmez."},
+    "shots": [
+     {"desc": "{clara} stands beside an ivory lace wedding dress hanging on a wardrobe door in {loc}, lips closed.", "chars": ["clara"], "plate": true,
+      "clip": "She lowers her eyes to the dress. Slow camera push-in."}
+    ]},
+   {"speaker": "clara", "loc": "dressing_room",
+    "text": {"en": "Vivienne's car was gone from the drive. She never left the house without a reason, or for long.",
+             "tr": "Vivienne'in arabası yolda yoktu. O bu evden asla sebepsiz ayrılmazdı, uzun süre de kalmazdı."},
+    "shots": [
+     {"desc": "A tall window of {loc} looking down onto an empty gravel drive in pale morning light.", "chars": [], "plate": true}
+    ]},
+   {"speaker": "clara", "loc": "dressing_room",
+    "text": {"en": "I hung the veil over the dress. It looked like a woman who had changed her mind.",
+             "tr": "Duvağı gelinliğin üstüne astım. Fikrini değiştirmiş bir kadına benziyordu."},
+    "shots": [
+     {"desc": "An ivory veil draped over a lace wedding dress on a hanger in {loc}, soft window light.", "chars": [], "plate": true,
+      "clip": "The veil stirs slightly in a draught. The camera holds still."}
+    ]},
+   {"speaker": "clara", "loc": "corridor",
+    "text": {"en": "Then I walked the long corridor, past every Hale who had ever sat still long enough to be painted.",
+             "tr": "Sonra uzun koridoru yürüdüm, resmi yapılacak kadar uzun süre kıpırdamadan oturmuş bütün Hale'lerin önünden."},
+    "shots": [
+     {"desc": "{clara} seen from behind in {loc}, between two rows of gilded oil portraits.", "chars": ["clara"], "plate": true}
+    ]},
+   {"speaker": "clara", "loc": "library",
+    "text": {"en": "The library door was not locked. In this family, nobody ever expects to be disobeyed.",
+             "tr": "Kütüphanenin kapısı kilitli değildi. Bu ailede kimse kendisine karşı gelinmesini beklemez."},
+    "shots": [
+     {"desc": "The heavy wooden door of {loc} standing ajar, a single lamp glowing inside.", "chars": [], "plate": true}
+    ]},
+   {"speaker": "clara", "loc": "library",
+    "text": {"en": "Richard Hale watched me from his portrait. He had kind eyes, for a man who kept so many secrets.",
+             "tr": "Richard Hale portresinden beni izliyordu. Bu kadar sır saklayan bir adama göre gözleri yumuşaktı."},
+    "shots": [
+     {"desc": "A large oil portrait of a grey-haired man in a dark suit hanging above the fireplace in {loc}, dim light.", "chars": [], "plate": true,
+      "clip": "Soft light flickers across the portrait. Slow camera push-in."}
+    ]},
+   {"speaker": "clara", "loc": "library",
+    "text": {"en": "What did you know about my mother, Mr Hale? What did you lock away in here?",
+             "tr": "Annem hakkında ne biliyordunuz, Bay Hale? Burada neyi kilit altında tuttunuz?"},
+    "shots": [
+     {"desc": "{clara} seen in profile in {loc}, looking up at a portrait above the fireplace.", "chars": ["clara"], "plate": true}
+    ]},
+   {"speaker": "clara", "loc": "library",
+    "text": {"en": "The top drawer was locked. The key lay under the green lamp, as if someone wanted it found.",
+             "tr": "Üst çekmece kilitliydi. Anahtar yeşil lambanın altında duruyordu, sanki biri bulunsun istemiş gibi."},
+    "shots": [
+     {"desc": "A brass desk lamp with a green shade on a dark wooden desk in {loc}, a small brass key beside its base.", "chars": [], "plate": true}
+    ]},
+   {"speaker": "clara", "loc": "library",
+    "text": {"en": "I opened the drawer where Vivienne had put the paper with the red seal on my wedding day.",
+             "tr": "Düğün günümde Vivienne'in kırmızı mühürlü kâğıdı koyduğu çekmeceyi açtım."},
+    "shots": [
+     {"desc": "An open desk drawer in {loc}, lamplight falling into it.", "chars": [], "plate": true}
+    ]},
+   {"speaker": "clara", "loc": "library",
+    "text": {"en": "It was gone. There was only a clean square in the dust, where it had lain for three days.",
+             "tr": "Yoktu. Üç gün durduğu yerde, tozun içinde temiz bir kare kalmıştı sadece."},
+    "shots": [
+     {"desc": "The bottom of an empty wooden drawer in {loc}, a clean rectangle in a thin layer of dust.", "chars": [], "plate": false,
+      "clip": "Lamplight shifts slightly over the empty drawer. Slow camera push-in."}
+    ]},
+   {"speaker": "clara", "loc": "library",
+    "text": {"en": "Of course you moved it. You moved it the moment I said no to you.",
+             "tr": "Tabii ki yerini değiştirdin. Sana hayır dediğim anda değiştirdin."},
+    "shots": [
+     {"desc": "{clara} close up in {loc}, her face lit from below by a desk lamp.", "chars": ["clara"], "plate": false}
+    ]},
+   {"speaker": "clara", "loc": "library",
+    "text": {"en": "I should have left then. Instead I opened every drawer, one after another, like a thief.",
+             "tr": "O an çıkıp gitmeliydim. Onun yerine bütün çekmeceleri tek tek açtım, bir hırsız gibi."},
+    "shots": [
+     {"desc": "{clara} seen from behind, leaning over a large dark desk in {loc}.", "chars": ["clara"], "plate": true}
+    ]},
+   {"speaker": "clara", "loc": "library",
+    "text": {"en": "Household accounts. Old letters. A pen with his initials. Thirty years of a very careful man.",
+             "tr": "Ev hesapları. Eski mektuplar. Baş harfleri işlenmiş bir kalem. Çok dikkatli bir adamın otuz yılı."},
+    "shots": [
+     {"desc": "Stacks of old ledgers and folded letters beside a black fountain pen on a dark desk in {loc}.", "chars": [], "plate": false}
+    ]},
+   {"speaker": "clara", "loc": "library",
+    "text": {"en": "At the very back of the lowest drawer, something stiff had been pushed out of sight.",
+             "tr": "En alt çekmecenin en dibinde, gözden uzak tutulmak için itilmiş sert bir şey vardı."},
+    "shots": [
+     {"desc": "The shadowed back of a deep open drawer in {loc}, the pale corner of an old photograph showing.", "chars": [], "plate": false}
+    ]},
+   {"speaker": "clara", "loc": "library",
+    "text": {"en": "A photograph. Old, the corners gone soft, as if someone had held it very often.",
+             "tr": "Bir fotoğraf. Eskiydi, köşeleri yumuşamıştı, sanki biri onu çok sık eline almış gibi."},
+    "shots": [
+     {"desc": "{clara} in {loc} looking down at something below the frame, lamplight on her face, lips closed.", "chars": ["clara"], "plate": true,
+      "clip": "Her eyes widen slightly. The camera holds still."}
+    ]},
+   {"speaker": "clara", "loc": "library",
+    "text": {"en": "A young woman on the stone terrace, laughing at whoever held the camera. I knew that face.",
+             "tr": "Taş terasta, fotoğrafı çekene gülen genç bir kadın. O yüzü tanıyordum."},
+    "shots": [
+     {"desc": "An old faded head-and-shoulders photograph of a laughing young auburn-haired woman, lying on a dark desk in {loc}.", "chars": [], "plate": false}
+    ]},
+   {"speaker": "clara", "loc": "library",
+    "text": {"en": "It was the face in the only picture of my mother I have ever owned. Younger here. Happier.",
+             "tr": "Annemin elimdeki tek resmindeki yüzdü bu. Burada daha gençti. Daha mutluydu."},
+    "shots": [
+     {"desc": "{clara} close up in {loc}, eyes shining, lips closed.", "chars": ["clara"], "plate": false,
+      "clip": "She draws a slow breath. The camera holds still."}
+    ]},
+   {"speaker": "clara", "loc": "library",
+    "text": {"en": "Around her neck were pearls. The same pearls Vivienne Hale wears every single day.",
+             "tr": "Boynunda inciler vardı. Vivienne Hale'in her gün taktığı incilerin ta kendisi."},
+    "shots": [
+     {"desc": "A close view of an old faded photograph showing a string of pearls at a young woman's neck, on a dark desk in {loc}.", "chars": [], "plate": false,
+      "clip": "Slow camera push-in."}
+    ]}
+  ]},
+ {"number": 13,
+  "summary": "Adrian catches Clara in the portrait corridor with the photograph and does not ask why she was in his father's desk. He swears he has never seen it and does not know how her mother came to wear his mother's pearls, and for a moment they almost find each other again. Walking away, Clara hears him on the phone to Thomas: she must not see the certificate, not until Nora is safe.",
+  "tags": ["adrian", "corridor", "photograph", "pearls", "thomas", "certificate", "nora", "phone"],
+  "cliff_type": "betrayal",
+  "youtube": {"en": {"line": "He held her as if nothing had changed, then whispered on the phone that she must never see the certificate."},
+              "tr": {"line": "Ona hiçbir şey değişmemiş gibi sarıldı, sonra telefonda doğum belgesini asla görmemesi gerektiğini fısıldadı."}},
+  "clock": {"story_day": 4, "time": "10:05"},
+  "state_changes": [
+   {"who": "adrian", "where": "corridor", "outfit": "casual"},
+   {"who": "clara", "where": "corridor"}
+  ],
+  "beats": [
+   {"speaker": "clara", "loc": "corridor",
+    "text": {"en": "He did not ask what I was doing in his father's desk. He asked if I was all right.",
+             "tr": "Babasının masasında ne aradığımı sormadı. İyi olup olmadığımı sordu."},
+    "shots": [
+     {"desc": "{adrian} stands at the far end of {loc} between gilded portraits, lips closed.", "chars": ["adrian"], "plate": true,
+      "clip": "He takes a slow breath. The camera holds still."}
+    ]},
+   {"speaker": "adrian", "loc": "corridor",
+    "text": {"en": "Clara, you're shaking. Come away from that door. My mother will be back by noon.",
+             "tr": "Clara, titriyorsun. Çekil o kapının önünden. Annem öğlene kadar döner."},
+    "shots": [
+     {"desc": "{clara} on the left and {adrian} on the right, facing each other in {loc}.", "chars": ["clara", "adrian"], "plate": true}
+    ]},
+   {"speaker": "clara", "loc": "corridor",
+    "text": {"en": "I found her, Adrian. My mother. At the back of a drawer in your father's desk.",
+             "tr": "Onu buldum, Adrian. Annemi. Babanın masasında, bir çekmecenin en dibinde."},
+    "shots": [
+     {"desc": "{clara} in {loc}, looking straight ahead, eyes bright.", "chars": ["clara"], "plate": true}
+    ]},
+   {"speaker": "clara", "loc": "corridor",
+    "text": {"en": "I held out the photograph. He looked at it for a long time, and the colour left his face.",
+             "tr": "Fotoğrafı uzattım. Uzun uzun baktı, yüzünün rengi gitti."},
+    "shots": [
+     {"desc": "{adrian} in {loc} looking down at something below the frame, his face pale, lips closed.", "chars": ["adrian"], "plate": false,
+      "clip": "His eyes lower slowly. Slow camera push-in."}
+    ]},
+   {"speaker": "adrian", "loc": "corridor",
+    "text": {"en": "I've never seen this picture. I swear to you, Clara. I didn't know my father had it.",
+             "tr": "Bu fotoğrafı hiç görmedim. Yemin ederim, Clara. Babamda olduğunu bilmiyordum."},
+    "shots": [
+     {"desc": "{adrian} close up in {loc}, looking up from the photograph.", "chars": ["adrian"], "plate": false}
+    ]},
+   {"speaker": "clara", "loc": "corridor",
+    "text": {"en": "Look at her neck. Those are your mother's pearls. Tell me how that is possible.",
+             "tr": "Boynuna bak. Onlar annenin incileri. Bunun nasıl mümkün olduğunu söyle bana."},
+    "shots": [
+     {"desc": "{clara} close up in {loc}, her chin raised.", "chars": ["clara"], "plate": false}
+    ]},
+   {"speaker": "adrian", "loc": "corridor",
+    "text": {"en": "I don't know. She's worn them all my life. I always thought they were my grandmother's.",
+             "tr": "Bilmiyorum. Kendimi bildim bileli takıyor onları. Hep büyükannemden kaldı sanırdım."},
+    "shots": [
+     {"desc": "{adrian} in {loc}, shaking his head slightly, a gilded portrait behind him.", "chars": ["adrian"], "plate": true}
+    ]},
+   {"speaker": "clara", "loc": "corridor",
+    "text": {"en": "Then why did your father keep her picture hidden, Adrian? Men do not hide pictures of their secretaries.",
+             "tr": "O zaman baban neden onun fotoğrafını saklamış, Adrian? Kimse sekreterinin fotoğrafını çekmecenin dibine saklamaz."},
+    "shots": [
+     {"desc": "{clara} close up in {loc}, her eyes fixed on someone off frame.", "chars": ["clara"], "plate": false}
+    ]},
+   {"speaker": "clara", "loc": "corridor",
+    "text": {"en": "He was telling the truth. In one week I had learned his lies, and this was not one of them.",
+             "tr": "Doğruyu söylüyordu. Bir haftada yalanlarını öğrenmiştim, bu onlardan biri değildi."},
+    "shots": [
+     {"desc": "{clara} in {loc}, watching someone off frame, lips closed.", "chars": ["clara"], "plate": false}
+    ]},
+   {"speaker": "clara", "loc": "corridor",
+    "text": {"en": "For a moment we were just two people in a corridor, frightened of the same house.",
+             "tr": "Bir an için koridorda duran iki insandık sadece, aynı evden korkan iki insan."},
+    "shots": [
+     {"desc": "{clara} on the left and {adrian} on the right, both seen in profile in {loc}, lips closed.", "chars": ["clara", "adrian"], "plate": true,
+      "clip": "Light shifts slowly across the corridor. Slow camera push-in."}
+    ]},
+   {"speaker": "adrian", "loc": "corridor",
+    "text": {"en": "Whatever she did to your mother, I will find out. I promise you that much.",
+             "tr": "Annene ne yaptıysa öğreneceğim. Sana en azından bunun sözünü veriyorum."},
+    "shots": [
+     {"desc": "{adrian} close up in {loc}, his eyes steady.", "chars": ["adrian"], "plate": false}
+    ]},
+   {"speaker": "clara", "loc": "corridor",
+    "text": {"en": "You keep making promises, Adrian. To me, to Nora, to someone I have never met. I need you to keep just one.",
+             "tr": "Sürekli söz veriyorsun, Adrian. Bana, Nora'ya, hiç tanımadığım birine. Bir tanesini tutmana ihtiyacım var."},
+    "shots": [
+     {"desc": "{clara} close up in {loc}, a tired half smile.", "chars": ["clara"], "plate": false}
+    ]},
+   {"speaker": "adrian", "loc": "corridor",
+    "text": {"en": "I'm trying. That's the trouble, Clara. I'm trying to keep all of them at once.",
+             "tr": "Deniyorum. Bütün mesele de bu, Clara. Hepsini aynı anda tutmaya çalışıyorum."},
+    "shots": [
+     {"desc": "{adrian} in {loc}, lowering his eyes.", "chars": ["adrian"], "plate": true}
+    ]},
+   {"speaker": "clara", "loc": "corridor",
+    "text": {"en": "He stepped closer. I did not step back. I hated how much I did not want to.",
+             "tr": "Bir adım yaklaştı. Ben geri çekilmedim. Çekilmek istemediğim için kendimden nefret ettim."},
+    "shots": [
+     {"desc": "{clara} close up in {loc}, eyes half closed, lips closed.", "chars": ["clara"], "plate": false,
+      "clip": "Her eyes close slowly. The camera holds still."}
+    ]},
+   {"speaker": "clara", "loc": "corridor",
+    "text": {"en": "Then his phone rang. He looked at the name on the screen and turned away from me.",
+             "tr": "Sonra telefonu çaldı. Ekrandaki isme baktı ve bana arkasını döndü."},
+    "shots": [
+     {"desc": "{adrian} seen from behind in {loc}, one hand holding a phone to his ear.", "chars": ["adrian"], "plate": true}
+    ]},
+   {"speaker": "clara", "loc": "corridor",
+    "text": {"en": "I walked the other way. Slowly. Slowly enough to hear him say a name.",
+             "tr": "Ters yöne yürüdüm. Yavaşça. Bir isim söylediğini duyacak kadar yavaş."},
+    "shots": [
+     {"desc": "{clara} seen in profile in {loc}, listening, lips closed.", "chars": ["clara"], "plate": true}
+    ]},
+   {"speaker": "adrian", "loc": "corridor",
+    "text": {"en": "Thomas. No, she was in the library. She found an old photograph, that's all.",
+             "tr": "Thomas. Hayır, kütüphanedeydi. Eski bir fotoğraf bulmuş, o kadar."},
+    "shots": [
+     {"desc": "{adrian} seen in profile at the end of {loc}, a phone at his ear, his head bowed.", "chars": ["adrian"], "plate": true}
+    ]},
+   {"speaker": "adrian", "loc": "corridor",
+    "text": {"en": "Listen to me. She must not see the certificate. Not until Nora is safe.",
+             "tr": "Beni dinle. Doğum belgesini görmemeli. Nora güvende olana kadar görmemeli."},
+    "shots": [
+     {"desc": "{adrian} close up in {loc}, speaking low, his eyes on the floor.", "chars": ["adrian"], "plate": false,
+      "clip": "He lowers his head a little further. The camera holds still."}
+    ]},
+   {"speaker": "clara", "loc": "corridor",
+    "text": {"en": "Not until Nora is safe. Safe from what, I wondered. Or from whom?",
+             "tr": "Nora güvende olana kadar. Neyden güvende, diye düşündüm. Ya da kimden?"},
+    "shots": [
+     {"desc": "{clara} close up in {loc}, a gilded portrait blurred behind her, lips closed.", "chars": ["clara"], "plate": false,
+      "clip": "Slow camera push-in."}
+    ]}
+  ]},
+ {"number": 14,
+  "summary": "Clara goes to the hospital maternity corridor from the photograph and sits on the same bench. Nora comes out of a check-up with Leo asleep in a blanket and admits she asked for a copy of his birth certificate and was refused. The only copy, the hospital told her, was already collected and signed for by a man in a grey suit.",
+  "tags": ["hospital", "bench", "nora", "leo", "check-up", "birth certificate", "copy", "grey suit"],
+  "cliff_type": "question",
+  "youtube": {"en": {"line": "Someone took a newborn's birth certificate before his own mother could see it."},
+              "tr": {"line": "Biri, annesi daha göremeden yeni doğmuş bir bebeğin doğum belgesini almıştı."}},
+  "clock": {"story_day": 4, "time": "15:20"},
+  "state_changes": [
+   {"who": "clara", "where": "hospital"},
+   {"who": "nora", "where": "hospital", "outfit": "coat"}
+  ],
+  "beats": [
+   {"speaker": "clara", "loc": "hospital",
+    "text": {"en": "The bench from the photograph was real. I sat on it and waited, without knowing for what.",
+             "tr": "Fotoğraftaki bank gerçekti. Üstüne oturdum ve ne beklediğimi bilmeden bekledim."},
+    "shots": [
+     {"desc": "{clara} sits alone on a bench in {loc}, bright white light, lips closed.", "chars": ["clara"], "plate": true,
+      "clip": "She lifts her eyes slowly. The camera holds still."}
+    ]},
+   {"speaker": "clara", "loc": "hospital",
+    "text": {"en": "This was where Adrian had stood with a newborn in his arms, three weeks before our wedding.",
+             "tr": "Adrian düğünümüzden üç hafta önce kucağında yeni doğmuş bir bebekle burada durmuştu."},
+    "shots": [
+     {"desc": "An empty stretch of {loc} with a single bench against the wall, cold bright light.", "chars": [], "plate": true}
+    ]},
+   {"speaker": "clara", "loc": "hospital",
+    "text": {"en": "I had looked at that photograph a hundred times since my wedding day. I had never once looked at the bench.",
+             "tr": "Düğün günümden beri o fotoğrafa yüz kere bakmıştım. Banka ise bir kez bile bakmamıştım."},
+    "shots": [
+     {"desc": "{clara} seated on the bench in {loc}, seen in profile, staring at the empty corridor, lips closed.", "chars": ["clara"], "plate": true}
+    ]},
+   {"speaker": "clara", "loc": "hospital",
+    "text": {"en": "A door opened at the end of the corridor, and Nora came out carrying Leo.",
+             "tr": "Koridorun sonunda bir kapı açıldı ve Nora kucağında Leo'yla dışarı çıktı."},
+    "shots": [
+     {"desc": "{nora} stands by a door in {loc}, a sleeping baby wrapped in a pale blanket in her arms, lips closed.", "chars": ["nora"], "plate": true,
+      "clip": "She stops and her eyes widen. The camera holds still."}
+    ]},
+   {"speaker": "nora", "loc": "hospital",
+    "text": {"en": "Clara? What are you doing here? Did somebody send you after me?",
+             "tr": "Clara? Senin burada ne işin var? Seni peşimden biri mi gönderdi?"},
+    "shots": [
+     {"desc": "{nora} in {loc}, holding a sleeping baby in a pale blanket, her face anxious.", "chars": ["nora"], "plate": true}
+    ]},
+   {"speaker": "clara", "loc": "hospital",
+    "text": {"en": "Nobody sends me anywhere any more. I came to see the place where it all started.",
+             "tr": "Artık beni kimse bir yere göndermiyor. Her şeyin başladığı yeri görmeye geldim."},
+    "shots": [
+     {"desc": "{clara} seated on the bench in {loc}, looking up.", "chars": ["clara"], "plate": true}
+    ]},
+   {"speaker": "nora", "loc": "hospital",
+    "text": {"en": "He had his check-up. He's gaining weight. The doctor says he's perfect.",
+             "tr": "Kontrolü vardı. Kilo alıyor. Doktor mükemmel olduğunu söyledi."},
+    "shots": [
+     {"desc": "{nora} in {loc} looking down at a sleeping baby wrapped in a pale blanket.", "chars": ["nora"], "plate": false}
+    ]},
+   {"speaker": "clara", "loc": "hospital",
+    "text": {"en": "She said perfect very quietly, as if someone might overhear and take it back.",
+             "tr": "Mükemmel kelimesini çok sessiz söyledi, sanki biri duyup geri alacakmış gibi."},
+    "shots": [
+     {"desc": "{nora} close up in {loc}, eyes lowered to the baby in her arms, lips closed.", "chars": ["nora"], "plate": false,
+      "clip": "She lowers her eyes to the baby. Slow camera push-in."}
+    ]},
+   {"speaker": "clara", "loc": "hospital",
+    "text": {"en": "She sat down beside me. For a moment we were only two sisters in a waiting room.",
+             "tr": "Yanıma oturdu. Bir an için bekleme salonundaki iki kız kardeştik sadece."},
+    "shots": [
+     {"desc": "{clara} on the left and {nora} on the right, sitting side by side on a bench in {loc}, lips closed.", "chars": ["clara", "nora"], "plate": true,
+      "clip": "Light flickers softly overhead. The camera holds still."}
+    ]},
+   {"speaker": "clara", "loc": "hospital",
+    "text": {"en": "Nora, I need to see his papers. All of them. Today, before anyone else does.",
+             "tr": "Nora, onun belgelerini görmem lazım. Hepsini. Bugün, başkası görmeden."},
+    "shots": [
+     {"desc": "{clara} seen in profile in {loc}, turned towards someone beside her.", "chars": ["clara"], "plate": false}
+    ]},
+   {"speaker": "nora", "loc": "hospital",
+    "text": {"en": "So do I. That's why I came today. I asked them for a copy of his birth certificate.",
+             "tr": "Benim de. Bugün o yüzden geldim zaten. Doğum belgesinin bir kopyasını istedim."},
+    "shots": [
+     {"desc": "{nora} close up in {loc}, her voice low.", "chars": ["nora"], "plate": false}
+    ]},
+   {"speaker": "clara", "loc": "hospital",
+    "text": {"en": "And they gave it to you? Nora, look at me. Did they give it to you?",
+             "tr": "Peki verdiler mi? Nora, bana bak. Sana verdiler mi?"},
+    "shots": [
+     {"desc": "{clara} close up in {loc}, leaning forward.", "chars": ["clara"], "plate": false}
+    ]},
+   {"speaker": "nora", "loc": "hospital",
+    "text": {"en": "No. They said they couldn't. They said there was a problem with his file, and they would not tell me what.",
+             "tr": "Hayır. Veremeyiz dediler. Dosyasında bir sorun varmış, ne olduğunu da söylemediler."},
+    "shots": [
+     {"desc": "{nora} in {loc}, shaking her head slowly, the baby asleep in her arms.", "chars": ["nora"], "plate": false}
+    ]},
+   {"speaker": "clara", "loc": "hospital",
+    "text": {"en": "Her voice was steady. Her arms were not. She held Leo a little closer to her chest.",
+             "tr": "Sesi sakindi. Kolları öyle değildi. Leo'yu göğsüne biraz daha yakın tuttu."},
+    "shots": [
+     {"desc": "A sleeping baby wrapped in a pale blanket, held close against a white coat in {loc}.", "chars": [], "plate": false,
+      "clip": "The blanket rises gently with the baby's breathing. The camera holds still."}
+    ]},
+   {"speaker": "clara", "loc": "hospital",
+    "text": {"en": "What kind of problem? You're his mother. Nobody has more right to that paper than you.",
+             "tr": "Ne sorunu? Sen onun annesisin. O kâğıt üzerinde senden fazla kimsenin hakkı yok."},
+    "shots": [
+     {"desc": "{clara} in {loc}, her jaw set.", "chars": ["clara"], "plate": true}
+    ]},
+   {"speaker": "nora", "loc": "hospital",
+    "text": {"en": "That's what I told them. So the woman at the desk went away and looked again.",
+             "tr": "Ben de onlara bunu söyledim. Bunun üzerine masadaki kadın gidip bir daha baktı."},
+    "shots": [
+     {"desc": "{nora} in {loc}, looking down the corridor.", "chars": ["nora"], "plate": true}
+    ]},
+   {"speaker": "nora", "loc": "hospital",
+    "text": {"en": "She came back and said the only copy had already been collected. Signed for and taken away.",
+             "tr": "Döndü ve tek kopyanın çoktan alındığını söyledi. Biri imzasını atıp götürmüş."},
+    "shots": [
+     {"desc": "{nora} close up in {loc}, her eyes wet.", "chars": ["nora"], "plate": false}
+    ]},
+   {"speaker": "clara", "loc": "hospital",
+    "text": {"en": "Collected by whom? Who would want a baby's birth certificate before his own mother has seen it?",
+             "tr": "Kim almış? Kim bir bebeğin doğum belgesini, daha annesi bile görmeden ister?"},
+    "shots": [
+     {"desc": "{clara} close up in {loc}, her face hard.", "chars": ["clara"], "plate": false}
+    ]},
+   {"speaker": "nora", "loc": "hospital",
+    "text": {"en": "She didn't know his name. Only that he was a man in a grey suit.",
+             "tr": "Adını bilmiyordu. Sadece gri takım elbiseli bir adam olduğunu söyledi."},
+    "shots": [
+     {"desc": "{nora} in {loc}, holding the sleeping baby, lips parted.", "chars": ["nora"], "plate": false},
+     {"desc": "{clara} sits very still on the bench in {loc}, staring ahead, lips closed.", "chars": ["clara"], "plate": true,
+      "clip": "Slow camera push-in."}
+    ]}
+  ]}
+]}
